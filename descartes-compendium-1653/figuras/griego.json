@@ -1,0 +1,29 @@
+{
+ "2": {
+  "word": "τὸν μουσικόν",
+  "translit": "ton mousikón",
+  "lemma": "μουσικός",
+  "en": "the musician; a man of the Muses, i.e. a cultivated, learned person",
+  "note": "In Greek usage mousikós covered every art of the Muses (poetry, music, learning), so “a musician” meant an educated man.",
+  "es": "el músico; hombre de las Musas, es decir, una persona culta e instruida",
+  "note_es": "En griego, mousikós abarcaba todas las artes de las Musas (poesía, música, saber): «músico» equivalía a hombre instruido."
+ },
+ "3": {
+  "word": "μουσικώτατον",
+  "translit": "mousikṓtaton",
+  "lemma": "μουσικός (superlative)",
+  "en": "most musical; supremely cultivated",
+  "note": "Superlative of mousikós: the highest praise of a person’s learning and refinement.",
+  "es": "el más músico; culto en grado sumo",
+  "note_es": "Superlativo de mousikós: el mayor elogio de la cultura de una persona."
+ },
+ "4": {
+  "word": "μάω",
+  "translit": "máō",
+  "lemma": "μάω / μῶμαι",
+  "en": "to strive after; to seek eagerly",
+  "note": "The Stationer follows an old etymology that derived “music” and “Muse” from this verb. Modern dictionaries derive music from Greek mousikḗ (tékhnē), “the art of the Muses”, from Moûsa; the origin of Moûsa itself is uncertain.",
+  "es": "afanarse por algo; buscar con anhelo",
+  "note_es": "El editor sigue una etimología antigua que derivaba «música» y «Musa» de este verbo. Los diccionarios actuales derivan music del griego mousikḗ (tékhnē), «el arte de las Musas», de Moûsa; el origen de Moûsa es incierto."
+ }
+}

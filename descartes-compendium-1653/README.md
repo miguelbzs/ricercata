@@ -3,15 +3,20 @@
 Traducción inglesa del *Musicae Compendium* (escrito en 1618, publicado en Utrecht en 1650), con las *Animadversions* de William Brouncker.
 
 - `fuente/A35748-tcp.xml`: transcripción TEI de EEBO-TCP, tecleada y revisada (CC0 1.0).
-- `texto/index.html`: texto íntegro en ortografía original, secciones originales, sin paginación. Cada párrafo tiene un identificador estable (`lector-p1`, `cap-2-p6`, `animadversiones-p12`...).
-- `texto/facsimil/`: páginas del ejemplar de la Wellcome Collection (b30338293, Public Domain Mark) que contienen figuras, ejemplos musicales, expresiones matemáticas o griego que la transcripción no recoge.
+- `texto/index.html`: texto íntegro en ortografía original, secciones originales, sin paginación. Cada párrafo tiene un identificador estable (`reader-p1`, `ch-2-p6`, `animadversions-p12`...; siempre en inglés).
+- `figuras/svg/`: las 44 figuras redibujadas en SVG (generadas por `tools/figs_descartes.py`), con `meta.json`.
+- `figuras/leyendas.json`: leyendas en inglés y castellano; `figuras/griego.json`: palabras griegas y traducción; `figuras/formulas.json`: reglas de Brouncker; `figuras/recortes.json`: recortes del facsímil por figura.
+- `texto/facsimil/`: recortes del ejemplar de la Wellcome Collection (b30338293, Public Domain Mark) para la vista partida.
 - `texto/figuras.json`: índice de figuras → página del PDF.
+
+La web está en inglés por defecto, con versión en castellano seleccionable; el texto original no se traduce.
 
 ## Regenerar
 
 ```
 python3 tools/tei2html.py descartes-compendium-1653/fuente/A35748-tcp.xml descartes-compendium-1653/texto/_fragmento.html descartes-compendium-1653/texto/figuras.json
-python3 tools/build_texto.py descartes-compendium-1653/texto/_fragmento.html descartes-compendium-1653/texto/figuras.json tools/texto_tpl.html descartes-compendium-1653/texto/index.html
+python3 tools/figs_descartes.py descartes-compendium-1653/figuras/svg
+python3 tools/build_texto.py descartes-compendium-1653 tools/texto_tpl.html
 ```
 
 Los identificadores de párrafo dependen del orden del XML: no se debe editar `fuente/`, para que las anotaciones no pierdan su ancla.

@@ -3,6 +3,28 @@ import xml.etree.ElementTree as ET
 src, out_frag, out_figs = sys.argv[1:4]
 NS='{http://www.tei-c.org/ns/1.0}'
 tree=ET.parse(src); root=tree.getroot()
+
+# Signos de Brouncker (tabla de la p. 61), dibujados como en el original
+def _gsvg(d, t):
+    return (f'<svg class="gl" viewBox="0 0 12 14" role="img" aria-label="{t}"><title>{t}</title>'
+            f'<path d="{d}" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>')
+_M = "M1.5 12V6.5M1.5 7.5Q3 5 4.6 7V12M4.6 7.5Q6.2 5 7.8 7V12"
+GLYPH = {
+    "higherthan": ('<span class="sym" title="higher, or acuter">△</span>'),
+    "lowerthan": ('<span class="sym" title="lower, or graver">▽</span>'),
+    "higherterm": _gsvg("M2 10.5L6 3.5L10 10.5Z M1 13H11", "higher, or acuter term"),
+    "lowerterm": _gsvg("M1 1H11 M2 3.5L10 3.5L6 10.5Z", "lower, or graver term"),
+    "ration": '<span class="sym" title="ration">℞</span>',
+    "proportion2": '<span class="sym" title="continued proportion">∺</span>',
+    "multiplier": _gsvg(_M + " M7.8 4H11V6.5", "multiplyer, or multiplyed by"),
+    "divisor": _gsvg("M11 2H2.5V12H8", "divisor, or divided by"),
+    "product": _gsvg(_M + " M1 3H9 M9.5 6V12M9.5 9.5L11.5 7.5M9.8 9.2L11.5 12", "product"),
+    "quotient": _gsvg("M1 2H9.5V12H4", "quotient"),
+    "potestas": '<span class="sym" title="potestas">℘</span>',
+    "logarithm": '<span class="sym" title="logarithme">ʒ</span>',
+}
+GREEK = []
+
 def tag(e): return e.tag.replace(NS,'')
 HY='\u0001'
 state={'pb':-1,'sec':'','pc':{},'figs':[]}
@@ -16,7 +38,7 @@ def fig(kind,label):
     n=len(state['figs'])+1
     state['figs'].append({'n':n,'kind':kind,'label':label,'pdf':pdfpage(),'sec':state['sec']})
     return n
-SECNAMES={'title_page':'portada','to_the_reader':'lector','table_of_contents':'contenido','animadversions':'animadversiones','errata':'erratas','treatise':'tratado'}
+SECNAMES={'to_the_reader':'reader','table_of_contents':'contents','animadversions':'animadversions','errata':'errata','treatise':'treatise'}
 def kids(e):
     o=esc(e.text)
     for c in e:
@@ -34,9 +56,14 @@ def conv(e):
     if t=='g':
         r=e.get('ref','')
         if r in('char:EOLhyphen','char:EOLunhyphen'): return HY
+        if r[5:] in GLYPH: return GLYPH[r[5:]]
+        if r=='char:cmbAbbrStroke': return '\u0304'
+        if r=='char:punc': return '▪'
         return f'<span class="glyph" title="{r[5:]}">{esc(e.text) or "◊"}</span>'
     if t=='expan':
-        ex=e.find(NS+'ex'); return f'<abbr class="exp" title="expansión TCP">{esc(ex.text if ex is not None else "")}</abbr>'
+        ex=e.find(NS+'ex'); g=e.find('.//'+NS+'g'); r=(g.get('ref','') if g is not None else '')[5:]
+        if r in GLYPH: return GLYPH[r]
+        return f'<abbr class="exp" title="abreviatura">{esc(ex.text if ex is not None else "")}</abbr>'
     if t=='hi':
         r=e.get('rend')
         if r=='sup': return f'<sup>{kids(e)}</sup>'
@@ -47,28 +74,34 @@ def conv(e):
         r=e.get('reason','')
         if r in('music','math'):
             n=fig(r,'Ejemplo musical' if r=='music' else 'Expresión matemática')
-            return f'<a class="gap" href="#fig-{n}" data-fig="{n}">[{"♫" if r=="music" else "∑"} fig. {n}]</a>'
+            return f'%%FIG{n}%%'
         if r=='foreign':
             n=fig('foreign','Palabra en griego')
-            return f'<a class="gap" href="#fig-{n}" data-fig="{n}">〈griego, fig. {n}〉</a>'
+            return f'%%GREEK{n}%%'
         ext=e.get('extent','1 letter'); k=int(re.match(r'\d+',ext).group()) if re.match(r'\d+',ext) else 1
         return f'<span class="ill" title="ilegible: {esc(r)}">{"•"*k}</span>'
     if t=='milestone': return ''
     if t=='figure':
         cap=' '.join(re.sub(r'<[^>]+>','',conv(p)) for p in e.findall(NS+'p'))
         n=fig('figure',cap.strip() or 'Figura')
-        return f'\n<figure class="fac" id="fig-{n}" data-fig="{n}"><figcaption>{esc(cap.strip())}</figcaption></figure>\n'
+        return f'%%FIG{n}%%'
     if t=='head':
         return f'<h2>{kids(e)}</h2>\n'
     if t=='p':
-        return f'<p id="{nid("p")}">{kids(e)}</p>\n'
+        block=any(tag(c) in ('table','list','figure','lg') for c in e.iter() if c is not e)
+        el='div class="p"' if block else 'p'
+        return f'<{el} id="{nid("p")}">{kids(e)}</{el.split()[0]}>\n'
     if t=='opener': return f'<div class="opener">{kids(e)}</div>\n'
     if t in('trailer','salute','closer','signed','dateline'):
         return f'<p class="{t}" id="{nid(t[0])}">{kids(e)}</p>\n'
     if t=='note': return f'<span class="inter">{kids(e)}</span>'
     if t=='table': return f'<div class="tw"><table id="{nid("t")}">{kids(e)}</table></div>\n'
     if t=='row': return f'<tr>{kids(e)}</tr>'
-    if t=='cell': return f'<td>{kids(e)}</td>'
+    if t=='cell':
+        txt=''.join(e.itertext())
+        if re.search('[\ud100-\ud1ff\U0001D1B6-\U0001D1B9\U0001D15D-\U0001D164]',txt) or re.fullmatch(r'\s*[\uD100-\uD1FF \u1D00-\uFFFF]*',txt or 'x') and any(0xD100<=ord(ch)<=0xD1FF for ch in txt):
+            return '<td>%%NOTE%%</td>'
+        return f'<td>{kids(e)}</td>'
     if t=='list': return f'<ul id="{nid("l")}">{kids(e)}</ul>\n'
     if t=='item': return f'<li>{kids(e)}</li>'
     if t=='label': return f'<b class="lbl">{kids(e)}</b>'
@@ -77,8 +110,8 @@ def conv(e):
     if t in('am','ex','desc'): return ''
     if t=='div':
         ty=e.get('type'); prev=state['sec']
-        if ty=='chapter': state['sec']=f"cap-{e.get('n')}"
-        elif ty=='title_page': state['sec']='portada' if 'portada' not in state['pc'].get('_seen','') else 'portada-anim'
+        if ty=='chapter': state['sec']=f"ch-{e.get('n')}"
+        elif ty=='title_page': state['sec']='title' if ' title' not in state['pc'].get('_seen','') else 'title-anim'
         else: state['sec']=SECNAMES.get(ty,ty)
         state['pc']['_seen']=state['pc'].get('_seen','')+' '+state['sec']
         body=kids(e); sid=state['sec']; state['sec']=prev
@@ -88,9 +121,12 @@ def conv(e):
 txt=root.find(NS+'text')
 o=conv(txt)
 o=re.sub(HY+r'\s*','',o)
+names=['large','long','breve','semibreve','minim','crotchet','quaver','semiquaver']
+it=iter(names); o=re.sub('%%NOTE%%',lambda m:'%%NOTE-'+next(it,'x')+'%%',o)
 o=re.sub(r'[ \t]*\n[ \t]*',' ',o); o=re.sub(r' {2,}',' ',o)
 o=re.sub(r'\s*(<section|</section>|<figure|<h2|<p |<div|<ul|</ul>)',r'\n\1',o)
 o=re.sub(r'<p[^>]*>\s*</p>','',o)
+o=re.sub(r'\s*(%%FIG\d+%%)\s*(?=</(?:p|div)>)',r' \1',o)
 open(out_frag,'w').write(o.strip())
 json.dump(state['figs'],open(out_figs,'w'),ensure_ascii=False,indent=1)
 print(len(state['figs']),'figs; pbs',state['pb']+1)

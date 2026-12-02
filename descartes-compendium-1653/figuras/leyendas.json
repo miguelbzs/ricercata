@@ -1,0 +1,166 @@
+{
+ "5": {
+  "en": "Arithmetical proportion: lines of 2, 3 and 4 units.",
+  "es": "Proporción aritmética: líneas de 2, 3 y 4 unidades."
+ },
+ "6": {
+  "en": "Arithmetical proportion: lines of 2, 3 and 4 units.",
+  "es": "Proporción aritmética: líneas de 2, 3 y 4 unidades."
+ },
+ "7": {
+  "en": "Arithmetical proportion: lines of 2, 3 and 4 units.",
+  "es": "Proporción aritmética: líneas de 2, 3 y 4 unidades."
+ },
+ "8": {
+  "en": "Geometrical proportion: 2, √8 and 4; a, b, c mark 2, √8 and 4 on the last line.",
+  "es": "Proporción geométrica: 2, √8 y 4; a, b, c marcan 2, √8 y 4 sobre la última."
+ },
+ "9": {
+  "en": "Geometrical proportion: 2, √8 and 4; a, b, c mark 2, √8 and 4 on the last line.",
+  "es": "Proporción geométrica: 2, √8 y 4; a, b, c marcan 2, √8 y 4 sobre la última."
+ },
+ "10": {
+  "en": "Geometrical proportion: 2, √8 and 4; a, b, c mark 2, √8 and 4 on the last line.",
+  "es": "Proporción geométrica: 2, √8 y 4; a, b, c marcan 2, √8 y 4 sobre la última."
+ },
+ "11": {
+  "en": "A semibreve against a crotchet: the second is a fourth part of the first.",
+  "es": "Una semibreve contra una semimínima: la segunda es la cuarta parte de la primera."
+ },
+ "12": {
+  "en": "A semibreve followed by two crotchets: only the double proportion is multiplied.",
+  "es": "Semibreve seguida de dos semimínimas: sólo se multiplica la proporción doble."
+ },
+ "13": {
+  "en": "The string AB divided into 2, 3 and 4 equal parts (D, C, E).",
+  "es": "La cuerda AB dividida en 2, 3 y 4 partes iguales (D, C, E)."
+ },
+ "14": {
+  "en": "AB divided into three equal parts: AC is an eighth from AB; AD, AB a fifth.",
+  "es": "AB dividida en tres partes iguales: AC es una octava de AB; AD, AB una quinta."
+ },
+ "15": {
+  "en": "The eighth CB divided at D (fifth and fourth), and CD at E (major and minor third); F falls at 4½.",
+  "es": "La octava CB dividida en D (quinta y cuarta), y CD en E (tercera mayor y menor); F cae en 4½."
+ },
+ "16": {
+  "en": "Third Figure: the eighth as a circle. Each arc between two divisions of the string (1, 2, 3, 4, 5, 6, 8, 10) is a consonance.",
+  "es": "Tercera figura: la octava como círculo. Cada arco entre dos divisiones de la cuerda (1, 2, 3, 4, 5, 6, 8, 10) es una consonancia."
+ },
+ "17": {
+  "en": "AC (6), DB (4) and the resonance EF (3), an eighth higher: EF stands a fourth from DB.",
+  "es": "AC (6), DB (4) y su resonancia EF (3), una octava más aguda: EF dista de DB una cuarta."
+ },
+ "18": {
+  "en": "AB (1) fits exactly five times into CD (5): e, f, g, h.",
+  "es": "AB (1) cabe exactamente cinco veces en CD (5): e, f, g, h."
+ },
+ "19": {
+  "en": "From A to B a fifth, from A to C a minor sixth; from B to C, their difference. The crossing lines join D–G and F–E.",
+  "es": "De A a B una quinta, de A a C una sexta menor; de B a C, su diferencia. Las líneas cruzadas unen D–G y F–E."
+ },
+ "21": {
+  "en": "To rise from A to B, the degree C is set between them to moderate the inequality.",
+  "es": "Para subir de A a B se intercala C, un grado, que modera la desigualdad."
+ },
+ "22": {
+  "en": "The eighth (288–576) as a circle: C 360, D 324, E 288/576, F 540, G 486/480, A 432, b 405. The schism separates G 486 from G 480.",
+  "es": "La octava (288–576) en círculo: C 360, D 324, E 288/576, F 540, G 486/480, A 432, b 405. El cisma separa G 486 de G 480."
+ },
+ "23": {
+  "en": "Second division: the semitone between A 432 and C 360 passes through b 405 and ♮ 384 (minor semitone + schism).",
+  "es": "Segunda división: el semitono entre A 432 y C 360 pasa por b 405 y ♮ 384 (semitono menor + cisma)."
+ },
+ "24": {
+  "en": "Figure the Sixth: the three hexachords (voice in b flat, natural, in ♮) on the eighth, with the syllables ut re mi fa sol la.",
+  "es": "Figura sexta: los tres hexacordos (voz en b, natural y en ♮) sobre la octava, con las sílabas ut re mi fa sol la."
+ },
+ "25": {
+  "en": "The changes of a single voice in three orders (b flat, natural, ♮). Heights follow the logarithmic scale of the string, as in the original.",
+  "es": "Los cambios de una sola voz en tres órdenes (voz en b, natural, en ♮). Las alturas siguen la escala logarítmica de la cuerda, como en el original."
+ },
+ "26": {
+  "en": "The three orders of the scale over three eighths (72–540), with the G, C and F clefs and the voices in b flat and ♮ sharp.",
+  "es": "Los tres órdenes de la escala en tres octavas (72–540), con las claves de sol, do y fa, y las voces en b y en ♮."
+ },
+ "27": {
+  "en": "Superius and Tenor: each line and space with its letter and string number.",
+  "es": "Superius y Tenor: cada línea y espacio con su letra y su número de cuerda."
+ },
+ "28": {
+  "en": "Contra Tenor and Bassus.",
+  "es": "Contratenor y Bassus."
+ },
+ "29": {
+  "en": "Diminution: four notes of the Superius against each note of the Bass; the first consonant, the second may be dissonant if it moves by degree. Syncopa: the end of one note sounds with the beginning of another in the opposite part.",
+  "es": "Disminución: contra cada nota del bajo, cuatro del superius; la primera consonante, la segunda puede disonar si va por grado. Síncopa: el final de una nota suena con el comienzo de otra en la voz contraria."
+ },
+ "31": {
+  "en": "Counting exclusively, the fifth is 4 notes higher (1 + 4) and the eighth 7; counting inclusively, fifth + fourth = eighth.",
+  "es": "Contando exclusivamente, la quinta está 4 notas por encima (1 + 4) y la octava 7; contando inclusivamente, quinta + cuarta = octava."
+ },
+ "32": {
+  "en": "Anim. 10: the space AB actually divided into 2, 3, 4, 5 and 6 equal parts; below, the string lengths (out of 540) and the intervals between them.",
+  "es": "Anim. 10: el espacio AB dividido realmente en 2, 3, 4, 5 y 6 partes iguales; debajo, las longitudes de cuerda (sobre 540) y los intervalos entre ellas."
+ },
+ "33": {
+  "en": "The four strings of 12 parts that accompany the examples, drawn in simplified form: ¾ · ⅔ = ½ (fourth + fifth = eighth) and ⅔ : ¾ = 8/9 (fifth − fourth = major tone).",
+  "es": "Las cuatro cuerdas de 12 partes que acompañan a los ejemplos, dibujadas de forma simplificada: ¾ · ⅔ = ½ (cuarta + quinta = octava) y ⅔ : ¾ = 8/9 (quinta − cuarta = tono mayor)."
+ },
+ "34": {
+  "en": "Anim. 17: the eighth from 6 to 3 turned into a circle and divided into three equal parts at 4 and 5.",
+  "es": "Anim. 17: la octava de 6 a 3 convertida en círculo y dividida en tres partes iguales en 4 y 5."
+ },
+ "35": {
+  "en": "Anim. 51: the eighth CB divided at D and E, then subdivided (pp. 14 and 27).",
+  "es": "Anim. 51: la octava CB dividida en D y E y luego subdividida (pp. 14 y 27)."
+ },
+ "36": {
+  "en": "Anim. 54: the eighth first divided into three equal parts, then subdivided; it begins a fourth away from the previous one.",
+  "es": "Anim. 54: la octava dividida primero en tres partes iguales y luego subdividida; empieza una cuarta más allá que la anterior."
+ },
+ "37": {
+  "en": "Anim. 55: the same figure turned about its centre; the schism now lies between 324 and 320.",
+  "es": "Anim. 55: la misma figura girada sobre su centro; el cisma queda entre 324 y 320."
+ },
+ "38": {
+  "en": "Anim. 56: two eighths, divided as CB (p. 14) and as CI (An. 10); positions on a logarithmic scale.",
+  "es": "Anim. 56: dos octavas, divididas como CB (p. 14) y como CI (An. 10); las posiciones, en escala logarítmica."
+ },
+ "44": {
+  "en": "SA divided into 17 equal semitones (geometrical positions from Z): SN 5, NI 4, IF 3, FA 5; NA 12, IA 8, SI 9, NF 7.",
+  "es": "SA dividida en 17 semitonos iguales (posiciones geométricas desde Z): SN 5, NI 4, IF 3, FA 5; NA 12, IA 8, SI 9, NF 7."
+ },
+ "1": {
+  "en": "Woodcut on the title page (printer’s device). A decorative print: shown in facsimile, not redrawn.",
+  "es": "Grabado de la portada (marca del impresor). Es decorativo: se reproduce el facsímil, no un dibujo."
+ },
+ "30": {
+  "en": "Woodcut on the title page of the Animadversions. Shown in facsimile.",
+  "es": "Grabado de la portada de las Animadversions. Se reproduce el facsímil."
+ },
+ "laud": {
+  "en": "Plate on p. 66. Fig. 1: the neck of a lute with the divisions of the string beside the table of proportions; Figs. 2–4: three strings. Shown in facsimile; the table is transcribed below.",
+  "es": "Lámina de la p. 66. Fig. 1: el mástil de un laúd con las divisiones de la cuerda junto a la tabla de proporciones; Figs. 2–4: tres cuerdas. Se reproduce el facsímil; la tabla sigue transcrita debajo."
+ },
+ "39": {
+  "en": "First Rule, in natural numbers (Brouncker’s signs).",
+  "es": "Primera regla, en números naturales (signos de Brouncker)."
+ },
+ "40": {
+  "en": "Second Rule, in natural numbers.",
+  "es": "Segunda regla, en números naturales."
+ },
+ "41": {
+  "en": "First Rule, in logarithms.",
+  "es": "Primera regla, en logaritmos."
+ },
+ "42": {
+  "en": "Second Rule, in logarithms.",
+  "es": "Segunda regla, en logaritmos."
+ },
+ "43": {
+  "en": "Note on the notation of the rules.",
+  "es": "Nota sobre la notación de las reglas."
+ }
+}

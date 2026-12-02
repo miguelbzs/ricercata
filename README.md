@@ -21,6 +21,7 @@ Una carpeta por texto:
   texto/       texto íntegro en HTML + facsímiles de figuras
   conceptos/   (próximamente) anotaciones y fichas
 tools/         scripts de conversión compartidos
+logo/          propuestas de logo (SVG)
 ```
 
 ## Textos

@@ -4,307 +4,307 @@
   "kind": "figure",
   "label": "Figura",
   "pdf": 9,
-  "sec": "portada"
+  "sec": "title"
  },
  {
   "n": 2,
   "kind": "foreign",
   "label": "Palabra en griego",
   "pdf": 14,
-  "sec": "lector"
+  "sec": "reader"
  },
  {
   "n": 3,
   "kind": "foreign",
   "label": "Palabra en griego",
   "pdf": 15,
-  "sec": "lector"
+  "sec": "reader"
  },
  {
   "n": 4,
   "kind": "foreign",
   "label": "Palabra en griego",
   "pdf": 15,
-  "sec": "lector"
+  "sec": "reader"
  },
  {
   "n": 5,
   "kind": "music",
   "label": "Ejemplo musical",
   "pdf": 27,
-  "sec": "cap-2"
+  "sec": "ch-2"
  },
  {
   "n": 6,
   "kind": "music",
   "label": "Ejemplo musical",
   "pdf": 27,
-  "sec": "cap-2"
+  "sec": "ch-2"
  },
  {
   "n": 7,
   "kind": "music",
   "label": "Ejemplo musical",
   "pdf": 27,
-  "sec": "cap-2"
+  "sec": "ch-2"
  },
  {
   "n": 8,
   "kind": "music",
   "label": "Ejemplo musical",
   "pdf": 27,
-  "sec": "cap-2"
+  "sec": "ch-2"
  },
  {
   "n": 9,
   "kind": "music",
   "label": "Ejemplo musical",
   "pdf": 27,
-  "sec": "cap-2"
+  "sec": "ch-2"
  },
  {
   "n": 10,
   "kind": "music",
   "label": "Ejemplo musical",
   "pdf": 27,
-  "sec": "cap-2"
+  "sec": "ch-2"
  },
  {
   "n": 11,
   "kind": "music",
   "label": "Ejemplo musical",
   "pdf": 28,
-  "sec": "cap-3"
+  "sec": "ch-3"
  },
  {
   "n": 12,
   "kind": "music",
   "label": "Ejemplo musical",
   "pdf": 28,
-  "sec": "cap-3"
+  "sec": "ch-3"
  },
  {
   "n": 13,
   "kind": "figure",
   "label": "Figura",
   "pdf": 33,
-  "sec": "cap-5"
+  "sec": "ch-5"
  },
  {
   "n": 14,
   "kind": "figure",
   "label": "Figura",
   "pdf": 36,
-  "sec": "cap-6"
+  "sec": "ch-6"
  },
  {
   "n": 15,
   "kind": "figure",
   "label": "Figura",
   "pdf": 38,
-  "sec": "cap-6"
+  "sec": "ch-6"
  },
  {
   "n": 16,
   "kind": "figure",
   "label": "Third Figure.",
   "pdf": 41,
-  "sec": "cap-6"
+  "sec": "ch-6"
  },
  {
   "n": 17,
   "kind": "figure",
   "label": "Figura",
   "pdf": 45,
-  "sec": "cap-8"
+  "sec": "ch-8"
  },
  {
   "n": 18,
   "kind": "figure",
   "label": "Figura",
   "pdf": 47,
-  "sec": "cap-9"
+  "sec": "ch-9"
  },
  {
   "n": 19,
   "kind": "music",
   "label": "Ejemplo musical",
   "pdf": 50,
-  "sec": "cap-10"
+  "sec": "ch-10"
  },
  {
   "n": 20,
   "kind": "music",
   "label": "Ejemplo musical",
   "pdf": 50,
-  "sec": "cap-10"
+  "sec": "ch-10"
  },
  {
   "n": 21,
   "kind": "music",
   "label": "Ejemplo musical",
   "pdf": 53,
-  "sec": "cap-10"
+  "sec": "ch-10"
  },
  {
   "n": 22,
   "kind": "figure",
   "label": "Figura",
   "pdf": 56,
-  "sec": "cap-10"
+  "sec": "ch-10"
  },
  {
   "n": 23,
   "kind": "figure",
   "label": "Figura",
   "pdf": 56,
-  "sec": "cap-10"
+  "sec": "ch-10"
  },
  {
   "n": 24,
   "kind": "figure",
   "label": "Figure the Sixth.",
   "pdf": 59,
-  "sec": "cap-10"
+  "sec": "ch-10"
  },
  {
   "n": 25,
   "kind": "figure",
   "label": "Figura",
   "pdf": 62,
-  "sec": "cap-10"
+  "sec": "ch-10"
  },
  {
   "n": 26,
   "kind": "figure",
   "label": "Figura",
   "pdf": 65,
-  "sec": "cap-10"
+  "sec": "ch-10"
  },
  {
   "n": 27,
   "kind": "figure",
   "label": "SUPERIUS. TENOR.",
   "pdf": 66,
-  "sec": "cap-10"
+  "sec": "ch-10"
  },
  {
   "n": 28,
   "kind": "figure",
   "label": "CONTRA TENOR. BASSUS.",
   "pdf": 66,
-  "sec": "cap-10"
+  "sec": "ch-10"
  },
  {
   "n": 29,
   "kind": "music",
   "label": "Ejemplo musical",
   "pdf": 77,
-  "sec": "cap-12"
+  "sec": "ch-12"
  },
  {
   "n": 30,
   "kind": "figure",
   "label": "Figura",
   "pdf": 83,
-  "sec": "portada-anim"
+  "sec": "title-anim"
  },
  {
   "n": 31,
   "kind": "figure",
   "label": "Figura",
   "pdf": 88,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 32,
   "kind": "figure",
   "label": "Figura",
   "pdf": 92,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 33,
   "kind": "math",
   "label": "Expresión matemática",
   "pdf": 93,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 34,
   "kind": "figure",
   "label": "Figura",
   "pdf": 94,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 35,
   "kind": "figure",
   "label": "Figura",
   "pdf": 98,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 36,
   "kind": "figure",
   "label": "Figura",
   "pdf": 99,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 37,
   "kind": "figure",
   "label": "Figura",
   "pdf": 100,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 38,
   "kind": "figure",
   "label": "Figura",
   "pdf": 101,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 39,
   "kind": "math",
   "label": "Expresión matemática",
   "pdf": 110,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 40,
   "kind": "math",
   "label": "Expresión matemática",
   "pdf": 110,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 41,
   "kind": "math",
   "label": "Expresión matemática",
   "pdf": 111,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 42,
   "kind": "math",
   "label": "Expresión matemática",
   "pdf": 111,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 43,
   "kind": "math",
   "label": "Expresión matemática",
   "pdf": 111,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  },
  {
   "n": 44,
   "kind": "figure",
   "label": "Figura",
   "pdf": 111,
-  "sec": "animadversiones"
+  "sec": "animadversions"
  }
 ]

@@ -5,88 +5,166 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Descartes, Compendium of Musick (1653)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wdth,wght@62.5..100,400..700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Music&display=swap" rel="stylesheet">
 <style>
 /* VOICE: edición de lectura, sobria y fiel
-   IDEA: el libro de 1653 como texto continuo con anclas estables para anotar
-   PICTURE: los facsímiles de las figuras y ejemplos musicales, en su sitio
-   COLOUR and TYPE: fondo #F2F0EF, tinta casi negra, acento carmín; Lora
-   LAYOUT: columna de lectura, índice de secciones arriba, identificador de párrafo en el margen */
-:root{color-scheme:light dark;--bg:light-dark(#F2F0EF,#1b1a19);--ink:light-dark(#1d1b19,#e9e6e3);--mute:light-dark(#6b645e,#a39b94);--rule:light-dark(#d8d3cf,#3a3633);--acc:light-dark(#9e1b24,#e07a7f);--card:light-dark(#e9e6e3,#252321)}
+   IDEA: el libro de 1653 entero, con sus figuras redibujadas y el original siempre a un clic
+   PICTURE: las figuras en SVG; vista partida dibujo | facsímil
+   COLOUR and TYPE: fondo #F2F0EF, tinta casi negra, acento carmín; Noto Serif (texto, griego), Noto Sans condensada (títulos)
+   LAYOUT: columna de lectura, índice arriba, identificador de párrafo en el margen */
+:root{color-scheme:light dark;--bg:light-dark(#F2F0EF,#1b1a19);--ink:light-dark(#1d1b19,#e9e6e3);--mute:light-dark(#6b645e,#a39b94);--rule:light-dark(#d8d3cf,#3a3633);--acc:light-dark(#9e1b24,#e07a7f);--card:light-dark(#ebe8e6,#242220);--serif:"Noto Serif","Noto Music",Georgia,serif;--sans:"Noto Sans",system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Lora,Georgia,serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--serif);overflow-x:clip}
 main{max-width:780px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 96px}
-header h1{font-weight:700;font-size:clamp(32px,5vw,46px);line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h1,h2,nav,.ed h2{font-family:var(--sans);font-stretch:75%}
+header h1{font-weight:700;font-size:clamp(34px,5.5vw,50px);line-height:1.05;margin:0 0 12px;text-wrap:balance}
 header p{margin:0 0 8px;color:var(--mute);font-size:15px}
 header a,.ed a{color:var(--acc)}
-nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14.5px;padding:12px 0;margin:22px 0 10px;border-block:1px solid var(--rule);background:var(--bg)}
+nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px;padding:12px 0;margin:22px 0 10px;border-block:1px solid var(--rule);background:var(--bg)}
 nav a{color:var(--ink);text-decoration:none;white-space:nowrap}
 nav a:hover{color:var(--acc)}
 @media(min-width:900px){nav{position:sticky;top:0;z-index:2}}
 section{padding-top:28px}
 section+section{border-top:1px solid var(--rule);margin-top:36px}
-h2{font-weight:700;font-size:25px;line-height:1.25;margin:0 0 18px;text-wrap:balance}
+h2{font-weight:700;font-size:27px;line-height:1.2;margin:0 0 18px;text-wrap:balance}
 section.title_page{text-align:center}section.title_page p{font-size:19px}
-p{margin:0 0 1em;position:relative}
-p[id]:hover::before,li:hover::before{color:var(--mute)}
-p[id]::before{content:attr(id);position:absolute;right:calc(100% + 14px);top:.35em;font-size:11px;line-height:1;color:transparent;white-space:nowrap;font-family:system-ui,sans-serif;letter-spacing:0}
+p,.p{margin:0 0 1em;position:relative}
+p[id]::before,.p[id]::before{content:attr(id);position:absolute;right:calc(100% + 14px);top:.35em;font:11px/1 var(--sans);color:transparent;white-space:nowrap}
+p[id]:hover::before,.p[id]:hover::before{color:var(--mute)}
 .ini{font-size:2.6em;float:left;line-height:.85;margin:.08em .08em 0 0;font-weight:600}
 .opener,.salute,.trailer{font-style:italic}
-.tw{overflow-x:auto;margin:0 0 1.2em}
+.tw{overflow-x:auto;margin:.4em 0 1.2em}
 table{border-collapse:collapse;font-size:15px}
 td{border-bottom:1px solid var(--rule);padding:4px 12px 4px 0;vertical-align:top}
 ul{padding-left:1.3em;margin:0 0 1em}
 .verse .l{display:block}
 .lbl{font-weight:600;margin-right:.3em}
 .inter{font-size:.85em;vertical-align:super}
-.glyph{color:var(--acc)}
+.glyph,.sym{color:var(--acc)}
+svg.gl{width:.85em;height:1em;vertical-align:-.12em;color:var(--acc)}
+svg.mn{width:22px;height:24px;vertical-align:middle}
 abbr.exp{text-decoration:none;border-bottom:1px dotted var(--mute)}
 .ill{color:var(--mute);letter-spacing:.1em}
-a.gap{color:var(--acc);text-decoration:none;font-size:.9em;white-space:nowrap;border-bottom:1px dotted var(--acc)}
-figure.fac{margin:1.2em 0 1.6em;background:var(--card);border-radius:6px;padding:12px}
-.fb{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
-.fb img{display:block;max-width:100%;max-height:420px;margin:0 auto;border-radius:3px}
-figcaption{font-size:14px;color:var(--mute);margin-top:8px}
-figcaption .src{font-style:italic}
+/* figuras */
+.fi{display:inline-block;vertical-align:middle;cursor:zoom-in;line-height:0;margin:0 .15em;border-radius:3px}
+.fi svg{overflow:visible;vertical-align:middle}
+.fi:hover,.fm:hover,.fg:hover{outline:1px solid var(--rule);outline-offset:3px}
+.fm{display:inline-block;cursor:zoom-in;padding:0 .2em;border-radius:3px;white-space:nowrap}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.82em;line-height:1.15;margin:0 .15em}
+.fr>span:first-child{border-bottom:1px solid currentColor;padding:0 .15em}
+.fg{display:block;margin:1.4em 0 1.8em;padding:16px;background:var(--card);border-radius:6px;cursor:zoom-in;text-align:center}
+.fg>svg{width:100%;max-width:620px;height:auto;max-height:640px;display:block;margin:0 auto}
+.fg.wood img{max-width:100%;max-height:520px;display:block;margin:0 auto;border-radius:3px}
+.fg figcaption{font-size:14px;color:var(--mute);margin-top:10px;text-align:left}
+.fg figcaption b{color:var(--ink);font-family:var(--sans);font-stretch:75%}
+.eqs{font-size:16px;text-align:left;margin:0 auto 12px;max-width:520px}
+.eqs p{margin:.25em 0}
+.eqs p::before{display:none}
+a.ref{color:var(--acc);text-decoration:none;white-space:nowrap}
+button.gr{font:inherit;color:inherit;background:none;border:0;border-bottom:1px dotted var(--acc);padding:0;cursor:help}
+button.gr:hover{color:var(--acc)}
+/* vista partida */
+dialog{border:0;padding:0;width:min(1200px,96vw);max-height:94vh;background:var(--bg);color:var(--ink);border-radius:8px;overflow:hidden}
+dialog::backdrop{background:rgb(0 0 0/.7)}
+.dh{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 18px;border-bottom:1px solid var(--rule)}
+.dh b{font:600 17px/1.2 var(--sans);font-stretch:75%;flex:1}
+.dh button{width:44px;height:44px;border-radius:22px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer}
+.split{display:grid;grid-template-columns:1fr 1fr;max-height:calc(94vh - 66px);overflow:auto}
+.split>div{padding:18px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;min-height:200px}
+.split>div+div{border-left:1px solid var(--rule);background:var(--card)}
+.split .lab{font:12px/1 var(--sans);color:var(--mute);align-self:flex-start;text-transform:none}
+.split>div>svg:not(.gl){width:100%;height:auto;max-height:76vh}
+.split>div>svg.inl{width:min(100%,520px)!important;height:auto!important}
+.grp{display:flex;flex-direction:column;gap:18px;align-self:stretch;padding:10px 20px}.grp>div{display:flex;align-items:center;gap:16px;font-size:22px}.grp>div>span{width:2em;text-align:right}.grp svg{font-size:34px}
+.split .zoomfm{font-size:30px}
+.split img{max-width:100%;max-height:76vh;object-fit:contain;border-radius:3px}
+.gw{font-size:44px;line-height:1.2}
+.gt{color:var(--mute);font-style:italic}
+.ge{font-size:20px;text-align:center;max-width:32ch}
+.gn{font-size:14.5px;color:var(--mute);max-width:46ch}
+.dcap{font-size:14px;color:var(--mute);max-width:60ch;text-align:left}
+@media(max-width:760px){.split{grid-template-columns:1fr}.split>div+div{border-left:0;border-top:1px solid var(--rule)}}
 .ed{font-size:14.5px;color:var(--mute);margin-top:56px;border-top:1px solid var(--rule);padding-top:18px}
-.ed h2{font-size:18px;color:var(--ink);margin-bottom:8px}
-dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh}
-dialog::backdrop{background:rgb(0 0 0/.75)}
-dialog img{display:block;max-width:96vw;max-height:90vh}
-dialog button{position:fixed;top:12px;right:12px;width:44px;height:44px;border-radius:22px;border:0;font-size:22px;background:var(--bg);color:var(--ink);cursor:pointer}
+.ed h2{font-size:20px;color:var(--ink);margin-bottom:8px}
+:root:not([data-lang=es]) .es,:root[data-lang=es] .en{display:none}
+.lang{display:flex;gap:4px;margin:0 0 14px}.lang button{font:600 13px/1 var(--sans);font-stretch:75%;min-width:44px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--mute);border-radius:18px;cursor:pointer}.lang button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-@media(max-width:1000px){p[id]::before{display:none}}
+@media(max-width:1000px){p[id]::before,.p[id]::before{display:none}}
 </style>
 </head>
 <body>
 <main>
 <header>
+<div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div>
 <h1>Renatus Des-Cartes Excellent Compendium of Musick</h1>
-<p>London, Thomas Harper for Humphrey Moseley, 1653. Traducción inglesa del <i>Musicae Compendium</i> (1618; Utrecht, 1650), con las <i>Animadversions</i> de William Brouncker («a Person of Honour»).</p>
-<p>Texto íntegro en su ortografía original, según la transcripción de EEBO-TCP (A35748, CC0). Facsímiles: Wellcome Collection, b30338293 (Public Domain Mark).</p>
+<p class="en">London: Thomas Harper for Humphrey Moseley, 1653. English translation of the <i>Musicae Compendium</i> (written 1618; Utrecht, 1650), with the <i>Animadversions</i> of William Brouncker (“a Person of Honour”).</p>
+<p class="es" lang="es">Londres: Thomas Harper para Humphrey Moseley, 1653. Traducción inglesa del <i>Musicae Compendium</i> (escrito en 1618; Utrecht, 1650), con las <i>Animadversions</i> de William Brouncker («a Person of Honour»).</p>
+<p class="en">Complete text in its original spelling, from the EEBO-TCP transcription (A35748, CC0). Figures redrawn as SVG from the Wellcome Collection copy (b30338293, Public Domain Mark); click any figure to compare it with the original.</p>
+<p class="es" lang="es">Texto íntegro en su ortografía original, según la transcripción de EEBO-TCP (A35748, CC0). Figuras redibujadas en SVG a partir del ejemplar de la Wellcome Collection (b30338293, Public Domain Mark); haz clic en cualquier figura para compararla con el original.</p>
 </header>
-<nav aria-label="Secciones">%%NAV%%</nav>
+<nav aria-label="Sections">%%NAV%%</nav>
 <article id="texto">
 %%TEXT%%
 </article>
-<section class="ed" id="edicion">
-<h2>Criterios de esta edición</h2>
-<p>Se reproduce sin modernizar la transcripción tecleada y revisada del Text Creation Partnership (EEBO-TCP A35748), que transcribe la ſ larga como <i>s</i> y resuelve los guiones de fin de línea. Se conservan las secciones originales; se omite la paginación. Las figuras, los ejemplos musicales, las expresiones matemáticas y las palabras griegas que la transcripción no recoge se remiten al facsímil de su página («fig. n»). Los caracteres especiales de Brouncker aparecen en <span class="glyph">color</span>; las abreviaturas expandidas por TCP, subrayadas con puntos. Los puntos grises (<span class="ill">•</span>) marcan letras ilegibles en el original.</p>
-<p>Cada párrafo tiene un identificador estable (visible al pasar el ratón por el margen en pantallas anchas, p. ej. <code>cap-2-p6</code>), que es el que usarán las anotaciones y las fichas de concepto para citar el texto.</p>
+<section class="ed" id="edition">
+<h2><span class="en">Editorial principles</span><span class="es" lang="es">Criterios de esta edición</span></h2>
+<div class="en">
+<p>The keyed and proofread transcription of the Text Creation Partnership (EEBO-TCP A35748) is reproduced without modernisation; it prints long ſ as <i>s</i> and joins words broken at line ends. The original sections are kept; page breaks are not shown.</p>
+<p>Figures, musical examples and mathematical expressions omitted by the transcription have been redrawn from the facsimile. Where the original measures something (divisions of a string, scales of pitch), positions are computed from the numbers the book itself gives. The two decorative woodcuts and the lute plate are shown in facsimile. Clicking opens a split view: the drawing on the left, the original page on the right.</p>
+<p>The Greek words in the preface are transcribed from the original; click one to see its translation into present-day English. Brouncker’s own signs (table at the start of the <i>Animadversions</i>) are shown in <span class="sym">colour</span>.</p>
+<p>Every paragraph has a stable identifier (shown in the margin on hover on wide screens, e.g. <code>ch-2-p6</code>); annotations and concept pages will cite the text by it.</p>
+</div>
+<div class="es" lang="es">
+<p>Se reproduce sin modernizar la transcripción tecleada y revisada del Text Creation Partnership (EEBO-TCP A35748), que transcribe la ſ larga como <i>s</i> y une las palabras partidas a final de línea. Se conservan las secciones originales; se omite la paginación.</p>
+<p>Las figuras, ejemplos musicales y expresiones matemáticas que la transcripción omite se han redibujado leyendo el facsímil. Donde el original mide algo (divisiones de una cuerda, escalas de alturas), las posiciones se calculan con los números que da el propio libro. Los dos grabados decorativos y la lámina del laúd se reproducen en facsímil. Al hacer clic se abre una vista partida: a la izquierda, el dibujo; a la derecha, la página original.</p>
+<p>Las palabras griegas del prefacio se transcriben del original; al hacer clic se muestra su traducción al inglés actual. Los signos propios de Brouncker (tabla al comienzo de las <i>Animadversions</i>) aparecen en <span class="sym">color</span>.</p>
+<p>Cada párrafo tiene un identificador estable (visible al pasar el ratón por el margen en pantallas anchas, p. ej. <code>ch-2-p6</code>), que es el que usarán las anotaciones y las fichas de concepto para citar el texto.</p>
+</div>
 </section>
 </main>
-<dialog id="dlg"><button type="button" aria-label="Cerrar">×</button><img alt="Facsímil ampliado"></dialog>
+<dialog id="dlg" aria-labelledby="dlgT"><div class="dh"><b id="dlgT"></b><button type="button" aria-label="Close">×</button></div><div class="split"><div id="dL"></div><div id="dR"></div></div></dialog>
 <script>
 {
-const F=%%FIGS%%;
-const d=document.getElementById('dlg'),im=d.querySelector('img');
-function open(n){im.src=F[n];if(d.showModal)d.showModal();else location.href=F[n]}
+const D=%%DATA%%;
+const d=document.getElementById('dlg'),L=document.getElementById('dL'),R=document.getElementById('dR'),T=document.getElementById('dlgT');
+const U={en:{orig:'Original (1653)',draw:'Drawing',fac:'Facsimile',trans:'Transcription',gr:'Greek',grt:'Translation into present-day English',plate:'Plate, p. 66'},es:{orig:'Original (1653)',draw:'Dibujo',fac:'Facsímil',trans:'Transcripción',gr:'Griego',grt:'Traducción al inglés actual',plate:'Lámina, p. 66'}};
+let lang='en';try{lang=localStorage.getItem('lang')||'en'}catch(e){}
+function setLang(l){lang=l==='es'?'es':'en';document.documentElement.dataset.lang=lang;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===lang)));try{localStorage.setItem('lang',lang)}catch(e){}}
+setLang(lang);
+const u=k=>U[lang][k];
+const capOf=n=>{const c=D.caps[n];return c?c[lang]:''};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function show(){if(d.showModal)d.showModal();else d.setAttribute('open','')}
+function orig(n){return `<span class="lab">${u('orig')}</span><img src="facsimil/fig-${n==='laud'?'lute':n}.jpg" alt="Facsímil de la figura ${esc(n)}">`}
+function openFig(el){
+ const n=el.dataset.fig;
+ T.textContent=n==='laud'?u('plate'):`Fig. ${n}`;
+ let left;
+ if(el.classList.contains('wood')){left=`<span class="lab">${u('fac')}</span><p class="dcap">${esc(capOf(n))}</p>`}
+ else if(el.classList.contains('fm')){left=`<span class="lab">${u('trans')}</span><div class="zoomfm">${el.innerHTML}</div><p class="dcap">${esc(capOf(n))}</p>`}
+ else if(D.groups[n]){left=`<span class="lab">${u('draw')}</span><div class="grp">`+D.groups[n].map(([k,l])=>{const s=document.querySelector(`#fig-${k} svg`);return `<div><span>${esc(l)}</span>${s?s.outerHTML:''}</div>`}).join('')+`</div><p class="dcap">${esc(capOf(n))}</p>`}
+ else{const s=el.querySelector('svg:not(.mn)');left=`<span class="lab">${u('draw')}</span>${s?s.outerHTML.replace(/ id="(t\d+\w)"/g,' id="z$1"').replace(/href="#(t\d+\w)"/g,'href="#z$1"'):''}<p class="dcap">${esc(capOf(n))}</p>`}
+ L.innerHTML=left;R.innerHTML=orig(n);show();
+}
+function openGr(el){
+ const g=D.greek[el.dataset.gr];
+ T.textContent=u('gr');
+ const es=lang==='es';
+ L.innerHTML=`<span class="lab">${u('grt')}</span><div class="gw" lang="grc">${esc(g.word)}</div><div class="gt">${esc(g.translit)} · ${esc(g.lemma)}</div><div class="ge" lang="en">“${esc(g.en)}”</div>${es?`<div class="gt" lang="es">(${esc(g.es)})</div>`:''}<p class="gn">${esc(es?g.note_es:g.note)}</p>`;
+ R.innerHTML=orig(el.dataset.gr);show();
+}
 document.addEventListener('click',e=>{
- const t=e.target.closest('[data-fig]');
- if(t){e.preventDefault();open(t.dataset.fig);return}
- if(e.target===d||e.target.closest('dialog button'))d.close();
+ const lb=e.target.closest('.lang button');if(lb){setLang(lb.dataset.l);return}
+ const g=e.target.closest('button.gr');if(g){openGr(g);return}
+ const r=e.target.closest('a.ref');if(r){return}
+ const f=e.target.closest('[data-fig]');if(f&&!e.target.closest('dialog')){e.preventDefault();openFig(f);return}
+ if(e.target===d||e.target.closest('.dh button'))d.close();
+});
+document.addEventListener('keydown',e=>{
+ if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-fig]')){e.preventDefault();openFig(e.target)}
 });
 }
 </script>

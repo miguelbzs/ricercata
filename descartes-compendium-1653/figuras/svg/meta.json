@@ -1,0 +1,168 @@
+{
+ "13": {
+  "mode": "block",
+  "caption": "La cuerda AB dividida en 2, 3 y 4 partes iguales (D, C, E).",
+  "alt": "Línea AB con divisiones en D=2, C=3, E=4 sobre 6"
+ },
+ "14": {
+  "mode": "block",
+  "caption": "AB dividida en tres partes iguales: AC es una octava de AB; AD, AB una quinta.",
+  "alt": "Línea AB dividida en tres partes por C y D"
+ },
+ "15": {
+  "mode": "block",
+  "caption": "La octava CB dividida en D (quinta y cuarta) y CD en E (terceras); F según el texto.",
+  "alt": "Línea AB con los puntos C=4, F, E=5, D=6, B=8"
+ },
+ "17": {
+  "mode": "block",
+  "caption": "AC (6), DB (4) y su resonancia EF (3), una octava más aguda: EF dista de DB una cuarta.",
+  "alt": "Tres líneas: AC de 6 partes, DB de 4, EF punteada de 3"
+ },
+ "18": {
+  "mode": "block",
+  "caption": "AB (1) cabe exactamente cinco veces en CD (5): e, f, g, h.",
+  "alt": "Línea AB de una unidad y CD de cinco con divisiones e, f, g, h"
+ },
+ "5": {
+  "mode": "inline",
+  "caption": "Proporción aritmética: líneas de 2, 3 y 4 unidades.",
+  "alt": "Línea de 2 unidades"
+ },
+ "6": {
+  "mode": "inline",
+  "caption": "Proporción aritmética: líneas de 2, 3 y 4 unidades.",
+  "alt": "Línea de 3 unidades"
+ },
+ "7": {
+  "mode": "inline",
+  "caption": "Proporción aritmética: líneas de 2, 3 y 4 unidades.",
+  "alt": "Línea de 4 unidades"
+ },
+ "8": {
+  "mode": "inline",
+  "caption": "Proporción geométrica: 2, √8 y 4; a, b, c marcan 2, √8 y 4 sobre la última.",
+  "alt": "Línea de 2 unidades"
+ },
+ "9": {
+  "mode": "inline",
+  "caption": "Proporción geométrica: 2, √8 y 4; a, b, c marcan 2, √8 y 4 sobre la última.",
+  "alt": "Línea de raíz de 8 unidades"
+ },
+ "10": {
+  "mode": "inline",
+  "caption": "Proporción geométrica: 2, √8 y 4; a, b, c marcan 2, √8 y 4 sobre la última.",
+  "alt": "Línea de 4 unidades con a, b, c"
+ },
+ "11": {
+  "mode": "inline",
+  "caption": "Una semibreve contra una semimínima: la segunda es la cuarta parte de la primera.",
+  "alt": "Pentagrama con una semibreve y una semimínima"
+ },
+ "12": {
+  "mode": "inline",
+  "caption": "Semibreve seguida de dos semimínimas: sólo se multiplica la proporción doble.",
+  "alt": "Pentagrama con una semibreve y dos semimínimas"
+ },
+ "19": {
+  "mode": "block",
+  "caption": "De A a B una quinta, de A a C una sexta menor; de B a C, su diferencia. Las líneas cruzadas unen D–G y F–E.",
+  "alt": "Dos pentagramas: arriba B, C | E, G; abajo A | D, F, con líneas cruzadas"
+ },
+ "21": {
+  "mode": "block",
+  "caption": "Para subir de A a B se intercala C, un grado, que modera la desigualdad.",
+  "alt": "Pentagrama con tres semibreves A, C, B"
+ },
+ "22": {
+  "mode": "block",
+  "caption": "La octava (288–576) en círculo: C 360, D 324, E 288/576, F 540, G 486/480, A 432, b 405. El cisma separa G 486 de G 480.",
+  "alt": "Círculo dividido en tonos mayores, menores, semitonos y un cisma"
+ },
+ "23": {
+  "mode": "block",
+  "caption": "Segunda división: el semitono entre A 432 y C 360 pasa por b 405 y ♮ 384 (semitono menor + cisma).",
+  "alt": "Círculo con la octava dividida incluyendo b 405 y ♮ 384"
+ },
+ "35": {
+  "mode": "block",
+  "caption": "Anim. 51: la octava CB dividida en D y E y luego subdividida (pp. 14 y 27).",
+  "alt": "Círculo con tonos y semitonos; radios discontinuos en 324, 540, 480, 405"
+ },
+ "36": {
+  "mode": "block",
+  "caption": "Anim. 54: la octava dividida primero en tres partes iguales y luego subdividida; empieza una cuarta más allá que la anterior.",
+  "alt": "Círculo con radios en 360, 320, 288/576, 540, 480, 432, 384"
+ },
+ "37": {
+  "mode": "block",
+  "caption": "Anim. 55: la misma figura girada sobre su centro; el cisma queda entre 324 y 320.",
+  "alt": "Círculo con el cisma entre 324 y 320"
+ },
+ "16": {
+  "mode": "block",
+  "caption": "Tercera figura: la octava como círculo. Cada arco entre dos divisiones de la cuerda (1, 2, 3, 4, 5, 6, 8, 10) es una consonancia.",
+  "alt": "Círculos concéntricos con los nombres de las consonancias sobre los arcos"
+ },
+ "24": {
+  "mode": "block",
+  "caption": "Figura sexta: los tres hexacordos (voz en b, natural y en ♮) sobre la octava, con las sílabas ut re mi fa sol la.",
+  "alt": "Tres anillos concéntricos con las sílabas de los hexacordos"
+ },
+ "25": {
+  "mode": "block",
+  "caption": "Los cambios de una sola voz en tres órdenes (voz en b, natural, en ♮). Las alturas siguen la escala logarítmica de la cuerda, como en el original.",
+  "alt": "Cuadrícula de sílabas por columnas y alturas numeradas"
+ },
+ "26": {
+  "mode": "block",
+  "caption": "Los tres órdenes de la escala en tres octavas (72–540), con las claves de sol, do y fa, y las voces en b y en ♮.",
+  "alt": "Tabla de líneas con letras de notas, números y sílabas"
+ },
+ "27": {
+  "mode": "block",
+  "caption": "Superius y Tenor: cada línea y espacio con su letra y su número de cuerda.",
+  "alt": "Dos pentagramas con letras y números"
+ },
+ "28": {
+  "mode": "block",
+  "caption": "Contratenor y Bassus.",
+  "alt": "Dos pentagramas con letras y números"
+ },
+ "29": {
+  "mode": "block",
+  "caption": "Disminución: contra cada nota del bajo, cuatro del superius; la primera consonante, la segunda puede disonar si va por grado. Síncopa: el final de una nota suena con el comienzo de otra en la voz contraria.",
+  "alt": "Ejemplo a dos voces de disminución y síncopa"
+ },
+ "31": {
+  "mode": "block",
+  "caption": "Contando exclusivamente, la quinta está 4 notas por encima (1 + 4) y la octava 7; contando inclusivamente, quinta + cuarta = octava.",
+  "alt": "Ocho puntos con arcos exclusivos arriba e inclusivos abajo"
+ },
+ "32": {
+  "mode": "block",
+  "caption": "Anim. 10: el espacio AB dividido realmente en 2, 3, 4, 5 y 6 partes iguales; debajo, las longitudes de cuerda (sobre 540) y los intervalos entre ellas.",
+  "alt": "Diagrama de cajas: divisiones de una cuerda con los nombres de las consonancias"
+ },
+ "33": {
+  "mode": "block",
+  "caption": "Las cuatro cuerdas de 12 partes que acompañan a los ejemplos: ¾ · ⅔ = ½ (cuarta + quinta = octava), y ⅔ : ¾ = 8/9 (quinta − cuarta = tono mayor). Ver las ecuaciones en el texto.",
+  "alt": "Cuatro cuerdas de 12 partes con las divisiones 12, 9, 8 y 6",
+  "html": "<div class=\"eqs\"><p><span class=\"fr\"><sup>3</sup><sub>4</sub></span> + <span class=\"fr\"><sup>2</sup><sub>3</sub></span> = <span class=\"fr\"><sup>6</sup><sub>12</sub></span> = <span class=\"fr\"><sup>1</sup><sub>2</sub></span>, i.e. ▽4 + ▽5 = ▽8.</p><p><span class=\"fr\"><sup>4</sup><sub>3</sub></span> + <span class=\"fr\"><sup>3</sup><sub>2</sub></span> = <span class=\"fr\"><sup>12</sup><sub>6</sub></span> = <span class=\"fr\"><sup>2</sup><sub>1</sub></span>, i.e. △4 + △5 = △8.</p><p><span class=\"fr\"><sup>2</sup><sub>3</sub></span> − <span class=\"fr\"><sup>3</sup><sub>4</sub></span> = <span class=\"fr\"><sup>8</sup><sub>9</sub></span>, i.e. ▽5 − ▽4 = ▽2 Major.</p><p><span class=\"fr\"><sup>3</sup><sub>2</sub></span> − <span class=\"fr\"><sup>4</sup><sub>3</sub></span> = <span class=\"fr\"><sup>9</sup><sub>8</sub></span>, i.e. △5 − △4 = △2 Major.</p></div>"
+ },
+ "34": {
+  "mode": "block",
+  "caption": "Anim. 17: la octava de 6 a 3 convertida en círculo y dividida en tres partes iguales en 4 y 5.",
+  "alt": "Círculos concéntricos con tres radios en 4, 5 y 3·6"
+ },
+ "38": {
+  "mode": "block",
+  "caption": "Anim. 56: dos octavas, divididas como CB (p. 14) y como CI (An. 10); las posiciones, en escala logarítmica.",
+  "alt": "Dos líneas divididas con números arriba y abajo"
+ },
+ "44": {
+  "mode": "block",
+  "caption": "SA dividida en 17 semitonos iguales (posiciones geométricas desde Z): SN 5, NI 4, IF 3, FA 5; NA 12, IA 8, SI 9, NF 7.",
+  "alt": "Línea ZA con puntos S, N, I, F, A y segmentos medidos en semitonos"
+ }
+}
