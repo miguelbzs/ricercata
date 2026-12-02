@@ -1,0 +1,17 @@
+# Descartes, *Excellent Compendium of Musick* (1653)
+
+Traducción inglesa del *Musicae Compendium* (escrito en 1618, publicado en Utrecht en 1650), con las *Animadversions* de William Brouncker.
+
+- `fuente/A35748-tcp.xml`: transcripción TEI de EEBO-TCP, tecleada y revisada (CC0 1.0).
+- `texto/index.html`: texto íntegro en ortografía original, secciones originales, sin paginación. Cada párrafo tiene un identificador estable (`lector-p1`, `cap-2-p6`, `animadversiones-p12`...).
+- `texto/facsimil/`: páginas del ejemplar de la Wellcome Collection (b30338293, Public Domain Mark) que contienen figuras, ejemplos musicales, expresiones matemáticas o griego que la transcripción no recoge.
+- `texto/figuras.json`: índice de figuras → página del PDF.
+
+## Regenerar
+
+```
+python3 tools/tei2html.py descartes-compendium-1653/fuente/A35748-tcp.xml descartes-compendium-1653/texto/_fragmento.html descartes-compendium-1653/texto/figuras.json
+python3 tools/build_texto.py descartes-compendium-1653/texto/_fragmento.html descartes-compendium-1653/texto/figuras.json tools/texto_tpl.html descartes-compendium-1653/texto/index.html
+```
+
+Los identificadores de párrafo dependen del orden del XML: no se debe editar `fuente/`, para que las anotaciones no pierdan su ancla.

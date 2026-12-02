@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Descartes, Compendium of Musick (1653)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: edición de lectura, sobria y fiel
+   IDEA: el libro de 1653 como texto continuo con anclas estables para anotar
+   PICTURE: los facsímiles de las figuras y ejemplos musicales, en su sitio
+   COLOUR and TYPE: fondo #F2F0EF, tinta casi negra, acento carmín; Lora
+   LAYOUT: columna de lectura, índice de secciones arriba, identificador de párrafo en el margen */
+:root{color-scheme:light dark;--bg:light-dark(#F2F0EF,#1b1a19);--ink:light-dark(#1d1b19,#e9e6e3);--mute:light-dark(#6b645e,#a39b94);--rule:light-dark(#d8d3cf,#3a3633);--acc:light-dark(#9e1b24,#e07a7f);--card:light-dark(#e9e6e3,#252321)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Lora,Georgia,serif;overflow-x:clip}
+main{max-width:780px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 96px}
+header h1{font-weight:700;font-size:clamp(32px,5vw,46px);line-height:1.08;margin:0 0 10px;text-wrap:balance}
+header p{margin:0 0 8px;color:var(--mute);font-size:15px}
+header a,.ed a{color:var(--acc)}
+nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14.5px;padding:12px 0;margin:22px 0 10px;border-block:1px solid var(--rule);background:var(--bg)}
+nav a{color:var(--ink);text-decoration:none;white-space:nowrap}
+nav a:hover{color:var(--acc)}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:2}}
+section{padding-top:28px}
+section+section{border-top:1px solid var(--rule);margin-top:36px}
+h2{font-weight:700;font-size:25px;line-height:1.25;margin:0 0 18px;text-wrap:balance}
+section.title_page{text-align:center}section.title_page p{font-size:19px}
+p{margin:0 0 1em;position:relative}
+p[id]:hover::before,li:hover::before{color:var(--mute)}
+p[id]::before{content:attr(id);position:absolute;right:calc(100% + 14px);top:.35em;font-size:11px;line-height:1;color:transparent;white-space:nowrap;font-family:system-ui,sans-serif;letter-spacing:0}
+.ini{font-size:2.6em;float:left;line-height:.85;margin:.08em .08em 0 0;font-weight:600}
+.opener,.salute,.trailer{font-style:italic}
+.tw{overflow-x:auto;margin:0 0 1.2em}
+table{border-collapse:collapse;font-size:15px}
+td{border-bottom:1px solid var(--rule);padding:4px 12px 4px 0;vertical-align:top}
+ul{padding-left:1.3em;margin:0 0 1em}
+.verse .l{display:block}
+.lbl{font-weight:600;margin-right:.3em}
+.inter{font-size:.85em;vertical-align:super}
+.glyph{color:var(--acc)}
+abbr.exp{text-decoration:none;border-bottom:1px dotted var(--mute)}
+.ill{color:var(--mute);letter-spacing:.1em}
+a.gap{color:var(--acc);text-decoration:none;font-size:.9em;white-space:nowrap;border-bottom:1px dotted var(--acc)}
+figure.fac{margin:1.2em 0 1.6em;background:var(--card);border-radius:6px;padding:12px}
+.fb{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.fb img{display:block;max-width:100%;max-height:420px;margin:0 auto;border-radius:3px}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+figcaption .src{font-style:italic}
+.ed{font-size:14.5px;color:var(--mute);margin-top:56px;border-top:1px solid var(--rule);padding-top:18px}
+.ed h2{font-size:18px;color:var(--ink);margin-bottom:8px}
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh}
+dialog::backdrop{background:rgb(0 0 0/.75)}
+dialog img{display:block;max-width:96vw;max-height:90vh}
+dialog button{position:fixed;top:12px;right:12px;width:44px;height:44px;border-radius:22px;border:0;font-size:22px;background:var(--bg);color:var(--ink);cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(max-width:1000px){p[id]::before{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Renatus Des-Cartes Excellent Compendium of Musick</h1>
+<p>London, Thomas Harper for Humphrey Moseley, 1653. Traducción inglesa del <i>Musicae Compendium</i> (1618; Utrecht, 1650), con las <i>Animadversions</i> de William Brouncker («a Person of Honour»).</p>
+<p>Texto íntegro en su ortografía original, según la transcripción de EEBO-TCP (A35748, CC0). Facsímiles: Wellcome Collection, b30338293 (Public Domain Mark).</p>
+</header>
+<nav aria-label="Secciones">%%NAV%%</nav>
+<article id="texto">
+%%TEXT%%
+</article>
+<section class="ed" id="edicion">
+<h2>Criterios de esta edición</h2>
+<p>Se reproduce sin modernizar la transcripción tecleada y revisada del Text Creation Partnership (EEBO-TCP A35748), que transcribe la ſ larga como <i>s</i> y resuelve los guiones de fin de línea. Se conservan las secciones originales; se omite la paginación. Las figuras, los ejemplos musicales, las expresiones matemáticas y las palabras griegas que la transcripción no recoge se remiten al facsímil de su página («fig. n»). Los caracteres especiales de Brouncker aparecen en <span class="glyph">color</span>; las abreviaturas expandidas por TCP, subrayadas con puntos. Los puntos grises (<span class="ill">•</span>) marcan letras ilegibles en el original.</p>
+<p>Cada párrafo tiene un identificador estable (visible al pasar el ratón por el margen en pantallas anchas, p. ej. <code>cap-2-p6</code>), que es el que usarán las anotaciones y las fichas de concepto para citar el texto.</p>
+</section>
+</main>
+<dialog id="dlg"><button type="button" aria-label="Cerrar">×</button><img alt="Facsímil ampliado"></dialog>
+<script>
+{
+const F=%%FIGS%%;
+const d=document.getElementById('dlg'),im=d.querySelector('img');
+function open(n){im.src=F[n];if(d.showModal)d.showModal();else location.href=F[n]}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-fig]');
+ if(t){e.preventDefault();open(t.dataset.fig);return}
+ if(e.target===d||e.target.closest('dialog button'))d.close();
+});
+}
+</script>
+</body>
+</html>
