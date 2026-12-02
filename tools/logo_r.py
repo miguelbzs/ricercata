@@ -1,23 +1,43 @@
-import re, math
-D='/usr/local/lib/python3.13/site-packages/verovio/data'
-def g(font,code):
-    s=open(f'{D}/{font}/{code}.xml').read(); return re.search(r' d="([^"]+)"',s).group(1)
-TIP={'Leipzig':(179,646),'Bravura':(238,790),'Leland':(180,640)}
-def logo(font, bsx=1.15, bsy=0.6, close=40, leg_s=0.8, leg_skew=-14, stem=900, color="#1d1b19"):
-    head=g(font,'E0A4'); flag=g(font,'E240')
-    sw=28; sx=300; top=-stem; left=sx-sw/2
-    tx,ty=TIP[font]
-    tipx,tipy=tx*bsx, ty*bsy
-    sk=math.degrees(math.atan2(close-tipx,tipy))
-    bowl=f'<g transform="translate({left} {top}) skewX({sk:.1f}) scale({bsx} {bsy})"><path transform="scale(1,-1)" d="{flag}"/></g>'
-    ly=top+tipy
-    leg=f'<g transform="translate({left+close-6} {ly-20}) skewX({leg_skew}) scale({leg_s*1.1} {leg_s})"><path transform="scale(1,-1)" d="{flag}"/></g>'
-    body=f'<path transform="scale(1,-1)" d="{head}"/><rect x="{left}" y="{top}" width="{sw}" height="{stem+10}"/>'+bowl+leg
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 {top-60} 720 {stem+220}" fill="{color}">{body}</svg>'
-V={}
-for f in ['Leipzig','Bravura','Leland']:
-    V[f'{f.lower()}-1']=logo(f)
-    V[f'{f.lower()}-2']=logo(f,bsx=1.3,bsy=.55,close=70,leg_s=.85,leg_skew=-22)
-for k,s in V.items(): open(f'R3-{k}.svg','w').write(s)
-h='<html><body style="margin:0;background:#F2F0EF;display:flex;flex-wrap:wrap;gap:16px;padding:16px">'+''.join(f'<div style="text-align:center;font:13px sans-serif">{s.replace("<svg ","<svg width=\"200\" height=\"260\" ")}<div style="display:flex;gap:10px;justify-content:center;align-items:end">{s.replace("<svg ","<svg width=\"48\" height=\"62\" ")}{s.replace("<svg ","<svg width=\"18\" height=\"24\" ")}</div>{k}</div>' for k,s in V.items())+'</body></html>'
-open('p3.html','w').write(h)
+import math
+C="#9e1b24"
+def head_geom(cx,cy,rx,ry,rot):
+    # extremo derecho de la elipse girada
+    t=math.radians(rot)
+    best=max(((cx+rx*math.cos(a)*math.cos(t)-ry*math.sin(a)*math.sin(t), cy+rx*math.cos(a)*math.sin(t)+ry*math.sin(a)*math.cos(t)) for a in [i/720*2*math.pi for i in range(720)]))
+    return best
+def logo(v):
+    cx,cy,rx,ry,rot=v['head']
+    xr,yr=head_geom(cx,cy,rx,ry,rot)
+    sw=v['sw']; x2=xr; x1=xr-sw; top=v['top']
+    head=f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" transform="rotate({rot} {cx} {cy})"/>'
+    stem=f'<path d="M{x1:.2f} {yr-1:.2f} L{x1:.2f} {top+v.get("stemcap",0)} Q{x1:.2f} {top} {x1+1:.2f} {top} L{x2:.2f} {top} L{x2:.2f} {yr-0.3:.2f} Z"/>'
+    X=lambda d:x2+d
+    r=v['r']
+    P=r(X,top)
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {v.get("w",100)} {v.get("h",130)}" fill="{v.get("c",C)}">{head}{stem}<path fill-rule="evenodd" d="{P}"/></svg>'
+
+def R1(X,t):
+    return (f"M{X(-1)} {t} L{X(0)} {t} C{X(22)} {t+1} {X(38)} {t+12} {X(38)} {t+27} "
+            f"C{X(38)} {t+40} {X(28)} {t+47} {X(15)} {t+50} "
+            f"C{X(30)} {t+57} {X(41)} {t+74} {X(43)} {t+95} "
+            f"C{X(33)} {t+80} {X(19)} {t+64} {X(-1)} {t+60} Z "
+            f"M{X(0)} {t+13} C{X(15)} {t+13} {X(25)} {t+18} {X(25)} {t+27} C{X(25)} {t+36} {X(15)} {t+42} {X(0)} {t+43} Z")
+def R2(X,t):  # pierna con remate hacia fuera, como el final de un corchete
+    return (f"M{X(-1)} {t} L{X(0)} {t} C{X(24)} {t+2} {X(40)} {t+13} {X(40)} {t+28} "
+            f"C{X(40)} {t+41} {X(29)} {t+48} {X(16)} {t+51} "
+            f"C{X(30)} {t+58} {X(38)} {t+70} {X(39)} {t+84} "
+            f"C{X(40)} {t+92} {X(45)} {t+97} {X(50)} {t+99} "
+            f"C{X(42)} {t+100} {X(32)} {t+94} {X(29)} {t+84} "
+            f"C{X(26)} {t+72} {X(16)} {t+63} {X(-1)} {t+60} Z "
+            f"M{X(0)} {t+13} C{X(16)} {t+13} {X(27)} {t+19} {X(27)} {t+28} C{X(27)} {t+37} {X(16)} {t+42} {X(0)} {t+43} Z")
+def R3(X,t):  # ojo más redondo, pierna recta y afilada
+    return (f"M{X(-1)} {t} L{X(0)} {t} C{X(26)} {t} {X(39)} {t+12} {X(39)} {t+26} "
+            f"C{X(39)} {t+39} {X(29)} {t+46} {X(14)} {t+48} "
+            f"L{X(44)} {t+96} L{X(31)} {t+96} L{X(4)} {t+56} L{X(-1)} {t+56} Z "
+            f"M{X(0)} {t+12} C{X(17)} {t+12} {X(26)} {t+17} {X(26)} {t+26} C{X(26)} {t+35} {X(17)} {t+40} {X(0)} {t+40} Z")
+base=dict(head=(30,109,16.5,11.5,-22),sw=6.2,top=8)
+V={'R2':logo({**base,'r':R2}),'R1':logo({**base,'r':R1}),'R3':logo({**base,'r':R3}),'R2-icono':logo({**base,'sw':8.5,'head':(29,108,18,12.5,-22),'r':R2})}
+for k,s in V.items(): open(f'{k}.svg','w').write(s)
+def sz(s,w):return s.replace('<svg ',f'<svg width="{w}" height="{w*1.3:.0f}" ')
+h='<html><body style="margin:0;background:#F2F0EF;display:flex;gap:40px;padding:20px;font:13px sans-serif">'+''.join(f'<div style="text-align:center">{sz(s,220)}<div style="display:flex;gap:14px;justify-content:center;align-items:end;margin-top:8px">{sz(s,48)}{sz(s,24)}{sz(s,14)}</div><p>{k}</p></div>' for k,s in V.items())+'</body></html>'
+open('p.html','w').write(h)
