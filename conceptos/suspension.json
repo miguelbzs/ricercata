@@ -1,0 +1,48 @@
+{
+ "id": "suspension",
+ "label": {
+  "en": "Suspension (syncopation)",
+  "es": "Retardo (síncopa)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Syncopa",
+   "latin": "syncopa",
+   "related": [
+    "dissonance",
+    "expectation",
+    "cadence",
+    "diminution"
+   ],
+   "body": [
+    {
+     "en": "A syncopation occurs when the end of a note in one voice sounds together with the beginning of a note in the other: in Descartes’s example the last part of note B is dissonant with the beginning of C. It is admitted because the ear still remembers note A, with which B was consonant, so B relates to C only as a voice “in relation” (<a href='#ch-12-p20'>ch-12-p20</a>; fig. 29).",
+     "es": "Hay síncopa cuando el final de una nota en una voz suena junto con el comienzo de una nota en la otra: en el ejemplo de Descartes la última parte de la nota B es disonante con el comienzo de C. Se admite porque el oído aún recuerda la nota A, con la que B era consonante, de modo que B se relaciona con C solo como una voz «en relación» (<a href='#ch-12-p20'>ch-12-p20</a>; fig. 29)."
+    },
+    {
+     "fig": "suspension",
+     "cap": {
+      "en": "A suspension in Descartes’s terms (A, B, C, D), on a step grid.",
+      "es": "Un retardo en los términos de Descartes (A, B, C, D), en una rejilla de grados."
+     }
+    },
+    {
+     "en": "Far from being a defect, the dissonance makes the surrounding consonances heard more distinctly and holds attention: it increases the ear’s expectation and suspends its judgement until the music reaches D, and more perfectly E and F, where an octave satisfies it. Hence cadences use it (<a href='#ch-12-p20'>ch-12-p20</a>). The concept joins memory, dissonance and expectation, the aspects Raz and Cohen identify in the treatise’s account of hearing.",
+     "es": "Lejos de ser un defecto, la disonancia hace que las consonancias que la rodean se oigan con más claridad y mantiene la atención: aumenta la espera del oído y suspende su juicio hasta que la música llega a D, y con más perfección a E y F, donde una octava lo satisface. Por eso la usan las cadencias (<a href='#ch-12-p20'>ch-12-p20</a>). El concepto une memoria, disonancia y espera, los aspectos que Raz y Cohen identifican en la explicación de la escucha del tratado."
+    }
+   ],
+   "refs": [
+    {
+     "src": "razcohen2025",
+     "loc": ""
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

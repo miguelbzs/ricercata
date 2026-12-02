@@ -1,0 +1,37 @@
+{
+ "id": "semitone",
+ "label": {
+  "en": "Semitone (major and minor)",
+  "es": "Semitono (mayor y menor)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Semitone majus; Semitone minus",
+   "latin": "semitonium maius; minus",
+   "related": [
+    "whole-tone",
+    "degree",
+    "hexachord",
+    "staff-notation"
+   ],
+   "body": [
+    {
+     "en": "Of the two semitones that arise from the inequality of consonances (<a href='#ch-10-p2'>ch-10-p2</a>), only the major one is a legitimate degree: a minor third divides into a major tone and a major semitone, so the semitone is 6/5 ÷ 9/8 = 16 : 15 (<a href='#ch-10-p5'>ch-10-p5</a>). The minor semitone is excluded because it does not divide a consonance directly, only a minor tone; joined to a major tone it would make the very unpleasant interval 64 : 75 (from which the minor semitone works out at 25 : 24).",
+     "es": "De los dos semitonos que nacen de la desigualdad de las consonancias (<a href='#ch-10-p2'>ch-10-p2</a>), solo el mayor es un grado legítimo: una tercera menor se divide en un tono mayor y un semitono mayor, de modo que el semitono vale 6/5 ÷ 9/8 = 16 : 15 (<a href='#ch-10-p5'>ch-10-p5</a>). El semitono menor se excluye porque no divide directamente ninguna consonancia, solo un tono menor; unido a un tono mayor daría el desagradabilísimo intervalo 64 : 75 (de donde el semitono menor resulta 25 : 24)."
+    },
+    {
+     "en": "In solmization the major semitone is always mi–fa (<a href='#ch-10-p18'>ch-10-p18</a>, <a href='#ch-10-p20'>ch-10-p20</a>). The minor semitone returns in practice through the dieses, which raise a single note by a minor semitone while the rest of the piece stays unchanged; Descartes admits he does not remember well enough how and why this is done (<a href='#ch-10-p24'>ch-10-p24</a>).",
+     "es": "En la solmisación el semitono mayor es siempre mi–fa (<a href='#ch-10-p18'>ch-10-p18</a>, <a href='#ch-10-p20'>ch-10-p20</a>). El semitono menor vuelve en la práctica con las diesis, que elevan una sola nota un semitono menor mientras el resto de la pieza queda igual; Descartes admite que no recuerda bien cómo y por qué se hace (<a href='#ch-10-p24'>ch-10-p24</a>)."
+    }
+   ],
+   "refs": [
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

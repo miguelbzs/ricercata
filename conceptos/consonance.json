@@ -14,7 +14,14 @@
     "pitch",
     "degree",
     "dissonance",
-    "proportion"
+    "unison",
+    "string-division",
+    "consonance-generation",
+    "octave",
+    "fifth",
+    "fourth",
+    "third",
+    "sixth"
    ],
    "body": [
     {
@@ -33,12 +40,12 @@
      "es": "La primera regla se sigue de los preliminares: en las consonancias la diversidad de los sonidos debe ser menor que en los grados, porque los sonidos simultáneos cansan más al oído que los sucesivos. La simultaneidad hace la comparación más difícil y por eso exige una proporción más simple."
     },
     {
-     "en": "Chapter V develops the concept, beginning with the remark that the unison is not a consonance, since it has no difference of acute and grave, but stands to consonances as unity to numbers (<a href='#ch-5-p1'>ch-5-p1</a>). Sepper notes that Descartes finds the consonant relations by successively bisecting a single string. The treatment follows Zarlino’s system, with consonant thirds of ratio 5 : 4 — Cohen calls the treatise “Zarlino <i>more geometrico</i>”.",
-     "es": "El capítulo V desarrolla el concepto, empezando por la observación de que el unísono no es una consonancia, porque no hay en él diferencia de agudo y grave, sino que es a las consonancias lo que la unidad a los números (<a href='#ch-5-p1'>ch-5-p1</a>). Sepper señala que Descartes encuentra las relaciones consonantes bisecando sucesivamente una sola cuerda. El tratamiento sigue el sistema de Zarlino, con terceras consonantes de razón 5 : 4; Cohen llama al tratado «Zarlino <i>more geometrico</i>»."
+     "en": "Chapters V–IX develop the concept. Consonances are found by dividing a string (see <i>Division of the string</i>); the unison is not one of them but their unity (<a href='#ch-5-p1'>ch-5-p1</a>). Only three are generated <i>per se</i> — octave, fifth and major third — and the rest by accident (<a href='#ch-6-p14'>ch-6-p14</a>). They come in three species, simple or compounded with one or two octaves (<a href='#ch-6-p3'>ch-6-p3</a>), and the Second Figure sets them out in order of perfection (<a href='#ch-6-p4'>ch-6-p4</a>, <a href='#ch-9-p1'>ch-9-p1</a>). Chapters VII–IX then treat each in turn: the fifth as the most pleasing, the fourth as its shadow, and the thirds and sixths as the source of variety.",
+     "es": "Los capítulos V–IX desarrollan el concepto. Las consonancias se hallan dividiendo una cuerda (véase <i>División de la cuerda</i>); el unísono no es una de ellas, sino su unidad (<a href='#ch-5-p1'>ch-5-p1</a>). Solo tres se generan <i>per se</i> —octava, quinta y tercera mayor— y las demás por accidente (<a href='#ch-6-p14'>ch-6-p14</a>). Se dan en tres especies, simples o compuestas con una o dos octavas (<a href='#ch-6-p3'>ch-6-p3</a>), y la segunda figura las ordena por perfección (<a href='#ch-6-p4'>ch-6-p4</a>, <a href='#ch-9-p1'>ch-9-p1</a>). Los capítulos VII–IX tratan después cada una: la quinta como la más grata, la cuarta como su sombra, y las terceras y sextas como fuente de variedad."
     },
     {
-     "en": "<i>The annotation of chapter V and following is in preparation.</i>",
-     "es": "<i>La anotación del capítulo V y siguientes está en preparación.</i>"
+     "en": "Sepper notes that Descartes finds the consonant relations by successively bisecting a single string. The treatment follows Zarlino’s system, with consonant thirds of ratio 5 : 4 — Cohen calls the treatise “Zarlino <i>more geometrico</i>”.",
+     "es": "Sepper señala que Descartes encuentra las relaciones consonantes bisecando sucesivamente una sola cuerda. El tratamiento sigue el sistema de Zarlino, con terceras consonantes de razón 5 : 4; Cohen llama al tratado «Zarlino <i>more geometrico</i>»."
     }
    ],
    "refs": [

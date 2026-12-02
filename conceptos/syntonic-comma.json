@@ -1,0 +1,52 @@
+{
+ "id": "syntonic-comma",
+ "label": {
+  "en": "Syntonic comma",
+  "es": "Coma sintónica"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Schism",
+   "latin": "schisma",
+   "related": [
+    "whole-tone",
+    "diatonic-scale",
+    "dissonance",
+    "hexachord"
+   ],
+   "body": [
+    {
+     "en": "An octave contains two major semitones and two minor tones; for each semitone to have a major tone on each side, and each minor tone to form a major third with a major tone, the octave would need four major tones, but it has only three. Somewhere, then, a small fraction must be used: the difference between the major and the minor tone, which Descartes calls the “Schism”, so that one major tone becomes movable and serves as two (<a href='#ch-10-p7'>ch-10-p7</a>, <a href='#ch-10-p8'>ch-10-p8</a>).",
+     "es": "Una octava contiene dos semitonos mayores y dos tonos menores; para que cada semitono tenga un tono mayor a cada lado y cada tono menor forme una tercera mayor con un tono mayor, la octava necesitaría cuatro tonos mayores, pero solo tiene tres. En algún punto hay que usar, pues, una pequeña fracción: la diferencia entre el tono mayor y el menor, que Descartes llama «cisma», de modo que un tono mayor se vuelve movible y sirve por dos (<a href='#ch-10-p7'>ch-10-p7</a>, <a href='#ch-10-p8'>ch-10-p8</a>)."
+    },
+    {
+     "fig": "scale-schism",
+     "cap": {
+      "en": "Descartes’s order of tones (fig. 22) on a logarithmic line; G is movable by a schism.",
+      "es": "El orden de tonos de Descartes (fig. 22) en una línea logarítmica; G es movible un cisma."
+     }
+    },
+    {
+     "en": "In practice the movable note is sung slightly “tremulous”: G is 480 against one neighbour and 486 against the other, and the difference is too small to be heard as a dissonance (<a href='#ch-10-p10'>ch-10-p10</a>). In the second figure one note cannot serve both ways, because 384 and 405 differ too much; so the schism is applied where it is needed: G becomes 486 when the melody passes through 405, and D becomes 320 instead of 324 when it passes through 384 (<a href='#ch-10-p11'>ch-10-p11</a>). The intervals that differ from a consonance by a schism form the second kind of dissonance: they borrow the sweetness of the consonance they nearly are, because consonances do not consist “in indivisibili” (<a href='#ch-11-p6'>ch-11-p6</a>, <a href='#ch-11-p7'>ch-11-p7</a>).",
+     "es": "En la práctica la nota movible se canta algo «trémula»: G es 480 frente a un vecino y 486 frente al otro, y la diferencia es demasiado pequeña para oírse como disonancia (<a href='#ch-10-p10'>ch-10-p10</a>). En la segunda figura una sola nota no puede servir a ambos lados, porque 384 y 405 difieren demasiado; así que el cisma se aplica donde hace falta: G pasa a 486 cuando la melodía pasa por 405, y D pasa de 324 a 320 cuando pasa por 384 (<a href='#ch-10-p11'>ch-10-p11</a>). Los intervalos que difieren de una consonancia en un cisma forman la segunda clase de disonancias: toman la dulzura de la consonancia que casi son, porque las consonancias no consisten «en un indivisible» (<a href='#ch-11-p6'>ch-11-p6</a>, <a href='#ch-11-p7'>ch-11-p7</a>)."
+    },
+    {
+     "en": "The ratio 81 : 80 (9/8 ÷ 10/9) is what is now called the syntonic comma; in modern usage “schisma” names a different, far smaller interval. Muzzulini identifies Descartes’s “Schisma” with the syntonic comma and shows the two movable tones, g (480/486) and d (320/324), clearly distinguished in his diagrams.",
+     "es": "La razón 81 : 80 (9/8 ÷ 10/9) es lo que hoy se llama coma sintónica; en el uso moderno «schisma» nombra otro intervalo, mucho menor. Muzzulini identifica el «cisma» de Descartes con la coma sintónica y muestra los dos tonos movibles, g (480/486) y d (320/324), claramente distinguidos en sus diagramas."
+    }
+   ],
+   "refs": [
+    {
+     "src": "muzzulini2015",
+     "loc": "pp. 196–198"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

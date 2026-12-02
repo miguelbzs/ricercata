@@ -1,0 +1,60 @@
+{
+ "id": "string-division",
+ "label": {
+  "en": "Division of the string",
+  "es": "División de la cuerda"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Division",
+   "latin": "divisio",
+   "related": [
+    "consonance",
+    "proportion",
+    "consonance-generation",
+    "sympathetic-resonance"
+   ],
+   "body": [
+    {
+     "en": "Descartes finds every consonance by dividing a string. The reasoning is in <a href='#ch-5-p2'>ch-5-p2</a>: a longer string contains all the shorter ones, so the graver sound in some way contains the acuter, and the acute term must be found by dividing the grave. By the sixth praeconsiderable the division must be arithmetical, into equal parts.",
+     "es": "Descartes encuentra cada consonancia dividiendo una cuerda. El razonamiento está en <a href='#ch-5-p2'>ch-5-p2</a>: una cuerda más larga contiene todas las más cortas, de modo que el sonido más grave contiene de algún modo al más agudo, y el término agudo debe hallarse dividiendo el grave. Por el sexto preliminar la división debe ser aritmética, en partes iguales."
+    },
+    {
+     "en": "Dividing AB by 2 gives the octave; by 3, the twelfth and the fifth; by 4, 5 and 6, the rest — but no further, because beyond six parts the ear cannot distinguish the differences without a labour that “must drown the pleasure” (<a href='#ch-5-p3'>ch-5-p3</a>). The First Figure lists what each division yields: one new consonance from the first, two from the second, three from the third (<a href='#ch-5-p4'>ch-5-p4</a>, <a href='#ch-5-p5'>ch-5-p5</a>).",
+     "es": "Dividir AB por 2 da la octava; por 3, la duodécima y la quinta; por 4, 5 y 6, el resto; pero no más, porque más allá de seis partes el oído no distingue las diferencias sin un trabajo que «ahoga el placer» (<a href='#ch-5-p3'>ch-5-p3</a>). La primera figura enumera lo que da cada división: una consonancia nueva la primera, dos la segunda, tres la tercera (<a href='#ch-5-p4'>ch-5-p4</a>, <a href='#ch-5-p5'>ch-5-p5</a>)."
+    },
+    {
+     "en": "Chapter VI repeats the procedure inside the octave. The octave between AC and AB is the segment CB; halving it at D gives the fifth AC–AD directly and the fourth AD–AB as a remainder; halving CD at E gives the major third; halving again at F would give only tones and semitones, intervals admitted in succession but not as consonances (<a href='#ch-6-p7'>ch-6-p7</a>, <a href='#ch-6-p8'>ch-6-p8</a>).",
+     "es": "El capítulo VI repite el procedimiento dentro de la octava. La octava entre AC y AB es el segmento CB; partirlo por la mitad en D da directamente la quinta AC–AD y, como resto, la cuarta AD–AB; partir CD en E da la tercera mayor; partir de nuevo en F daría solo tonos y semitonos, intervalos admitidos en sucesión pero no como consonancias (<a href='#ch-6-p7'>ch-6-p7</a>, <a href='#ch-6-p8'>ch-6-p8</a>)."
+    },
+    {
+     "fig": "bisection",
+     "cap": {
+      "en": "Successive bisection of one string (after Sepper’s fig. 3). Lengths measured from A; ratios of the sounding lengths.",
+      "es": "Bisección sucesiva de una cuerda (según la fig. 3 de Sepper). Longitudes medidas desde A; razones de las longitudes que suenan."
+     }
+    },
+    {
+     "en": "Sepper identifies this as Descartes’s own contribution to the old mathematics of consonance: all the consonant relations are found, and pictured, in a single line bisected again and again, and the relations depending on the last bisection lead to dissonances. Muzzulini stresses that the numbers are string lengths on the monochord, not frequencies.",
+     "es": "Sepper identifica aquí la aportación propia de Descartes a la vieja matemática de la consonancia: todas las relaciones consonantes se encuentran, y se representan, en una sola línea bisecada una y otra vez, y las relaciones que dependen de la última bisección llevan a disonancias. Muzzulini subraya que los números son longitudes de cuerda en el monocordio, no frecuencias."
+    }
+   ],
+   "refs": [
+    {
+     "src": "sepper1996",
+     "loc": "pp. 42–43"
+    },
+    {
+     "src": "muzzulini2015",
+     "loc": "p. 197"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

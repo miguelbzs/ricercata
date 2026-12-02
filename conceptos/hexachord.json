@@ -1,0 +1,52 @@
+{
+ "id": "hexachord",
+ "label": {
+  "en": "Hexachord and solmization",
+  "es": "Hexacordo y solmisación"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Voyce (ut, re, mi, fa, sol, la); the Hand",
+   "latin": "voces (vt, re, mi, fa, sol, la); manus",
+   "related": [
+    "diatonic-scale",
+    "semitone",
+    "staff-notation",
+    "tritone"
+   ],
+   "body": [
+    {
+     "en": "Descartes shows that the “Hand” of practising musicians — the traditional order of tones — contains all the ways of arranging the degrees, and draws it as a circle beginning on F, the gravest term (fig. 24; <a href='#ch-10-p13'>ch-10-p13</a>). Divisions can begin in only two places of the octave, with two tones first and three after the semitone, or the reverse; F represents both, depending on whether one proceeds by b or by ♮ (<a href='#ch-10-p16'>ch-10-p16</a>).",
+     "es": "Descartes muestra que la «mano» de los músicos prácticos —el orden tradicional de los tonos— contiene todas las maneras de ordenar los grados, y la dibuja como un círculo que empieza en F, el término más grave (fig. 24; <a href='#ch-10-p13'>ch-10-p13</a>). Las divisiones solo pueden empezar en dos lugares de la octava, con dos tonos primero y tres tras el semitono, o al revés; F representa ambos, según se proceda por b o por ♮ (<a href='#ch-10-p16'>ch-10-p16</a>)."
+    },
+    {
+     "en": "Only five intervals can be sung without a movable term, so six syllables — ut, re, mi, fa, sol, la — were found to express them (<a href='#ch-10-p17'>ch-10-p17</a>), always with the same steps: minor tone, major tone, semitone, major tone, minor tone (<a href='#ch-10-p18'>ch-10-p18</a>). There are only two “artificial” voices, b soft and ♮ hard, since the space A–C can be divided in only two ways (<a href='#ch-10-p19'>ch-10-p19</a>); the syllables repeat in them because only mi–fa names a semitone (<a href='#ch-10-p20'>ch-10-p20</a>). Changes from one voice to another pass through common terms; the voices stand a fifth apart; b soft is the gravest and the “soft” one, ♮ the most acute and less sweet, because it divides the octave into a tritone and a false fifth (<a href='#ch-10-p21'>ch-10-p21</a>).",
+     "es": "Solo cinco intervalos pueden cantarse sin término movible, así que se hallaron seis sílabas —ut, re, mi, fa, sol, la— para expresarlos (<a href='#ch-10-p17'>ch-10-p17</a>), siempre con los mismos pasos: tono menor, tono mayor, semitono, tono mayor, tono menor (<a href='#ch-10-p18'>ch-10-p18</a>). Solo hay dos voces «artificiales», b blando y ♮ duro, porque el espacio A–C solo puede dividirse de dos maneras (<a href='#ch-10-p19'>ch-10-p19</a>); en ellas se repiten las sílabas porque solo mi–fa nombra un semitono (<a href='#ch-10-p20'>ch-10-p20</a>). Los cambios de una voz a otra pasan por términos comunes; las voces distan una quinta; b blando es la más grave y «blanda», ♮ la más aguda y menos dulce, porque divide la octava en un tritono y una quinta falsa (<a href='#ch-10-p21'>ch-10-p21</a>)."
+    },
+    {
+     "fig": "hexachords",
+     "cap": {
+      "en": "The three hexachords (fig. 24) with Descartes’s string numbers, on one logarithmic scale.",
+      "es": "Los tres hexacordos (fig. 24) con los números de cuerda de Descartes, en una misma escala logarítmica."
+     }
+    },
+    {
+     "en": "Further orders are rejected: in a fourth order no term of the original would remain and the piece would no longer be the same (<a href='#ch-10-p24'>ch-10-p24</a>). Six syllables rather than four are justified by the difference between grave and acute (<a href='#ch-10-p25'>ch-10-p25</a>). Muzzulini describes the system as three congruent hexachords on F, C and G, separated by 3 : 2 fifths, with relative solmization.",
+     "es": "Se rechazan más órdenes: en un cuarto orden no quedaría ningún término del original y la pieza ya no sería la misma (<a href='#ch-10-p24'>ch-10-p24</a>). Seis sílabas en lugar de cuatro se justifican por la diferencia entre grave y agudo (<a href='#ch-10-p25'>ch-10-p25</a>). Muzzulini describe el sistema como tres hexacordos congruentes en F, C y G, separados por quintas 3 : 2, con solmisación relativa."
+    }
+   ],
+   "refs": [
+    {
+     "src": "muzzulini2015",
+     "loc": "pp. 197–198"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

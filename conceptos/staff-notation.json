@@ -1,0 +1,40 @@
+{
+ "id": "staff-notation",
+ "label": {
+  "en": "Staff, clefs and string numbers",
+  "es": "Pentagrama, claves y números de cuerda"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "five lines; Cliffs",
+   "latin": "quinque lineae; claves",
+   "related": [
+    "hexachord",
+    "voice-parts",
+    "diatonic-scale"
+   ],
+   "body": [
+    {
+     "en": "To connect theory with written music, Descartes describes the staff: five lines, more if the tune goes further, each line two degrees from the next, with the intervening degree understood. Because equally spaced lines stand for unequal steps, the signs b and ♮ mark the place of B fa ♮ mi; and because the parts are written separately, three clefs (F, C, G) show which part is higher (<a href='#ch-10-p26'>ch-10-p26</a>).",
+     "es": "Para conectar la teoría con la música escrita, Descartes describe el pentagrama: cinco líneas, más si la melodía se extiende, cada una a dos grados de la siguiente, con el grado intermedio sobrentendido. Como líneas igualmente espaciadas representan pasos desiguales, los signos b y ♮ marcan el lugar de B fa ♮ mi; y como las partes se escriben por separado, tres claves (F, C, G) indican cuál es más aguda (<a href='#ch-10-p26'>ch-10-p26</a>)."
+    },
+    {
+     "en": "His figure redraws the staff with the lines spaced according to the real size of the steps, double, for b and for ♮ (fig. 26). Pieces cannot pass from one to the other without transposition by a fourth or fifth (<a href='#ch-10-p26'>ch-10-p26</a>). The range is three octaves, enough for all consonances and for practice (<a href='#ch-10-p28'>ch-10-p28</a>). Each line carries a number: the length of string that sounds that note if the whole string is 540 for F, so that the proportions of all the notes can be read off (<a href='#ch-10-p32'>ch-10-p32</a>); figs. 27–28 place the clefs of the four parts (<a href='#ch-10-p33'>ch-10-p33</a>). Notes altered by dieses need other numbers, taken from the parts they make consonances with (<a href='#ch-10-p34'>ch-10-p34</a>).",
+     "es": "Su figura redibuja el pentagrama con las líneas espaciadas según el tamaño real de los pasos, doble, para b y para ♮ (fig. 26). Las piezas no pueden pasar de una a otra sin transportarse una cuarta o una quinta (<a href='#ch-10-p26'>ch-10-p26</a>). La extensión es de tres octavas, suficiente para todas las consonancias y para la práctica (<a href='#ch-10-p28'>ch-10-p28</a>). Cada línea lleva un número: la longitud de cuerda que da esa nota si la cuerda entera vale 540 para F, de modo que se pueden leer las proporciones de todas las notas (<a href='#ch-10-p32'>ch-10-p32</a>); las figs. 27–28 sitúan las claves de las cuatro partes (<a href='#ch-10-p33'>ch-10-p33</a>). Las notas alteradas por diesis necesitan otros números, tomados de las partes con las que forman consonancia (<a href='#ch-10-p34'>ch-10-p34</a>)."
+    }
+   ],
+   "refs": [
+    {
+     "src": "muzzulini2015",
+     "loc": "p. 197"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

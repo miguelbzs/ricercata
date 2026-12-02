@@ -1,0 +1,45 @@
+{
+ "id": "voice-parts",
+ "label": {
+  "en": "The four voice parts",
+  "es": "Las cuatro voces"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Bassus, Tenor, Contra-tenor, Superius",
+   "latin": "bassus, tenor, contratenor, superius",
+   "related": [
+    "counterpoint",
+    "contrary-motion",
+    "pitch",
+    "degree"
+   ],
+   "body": [
+    {
+     "en": "Four-part writing is the most perfect and usual (<a href='#ch-12-p12'>ch-12-p12</a>). Descartes explains each part by the physics of pitch already established: graver sounds need less breath, strike the ear more weakly and more slowly, and the gravest term is the chief one, containing the others (<a href='#ch-5-p2'>ch-5-p2</a>).",
+     "es": "La escritura a cuatro voces es la más perfecta y usual (<a href='#ch-12-p12'>ch-12-p12</a>). Descartes explica cada parte por la física de la altura ya establecida: los sonidos más graves necesitan menos aliento, hieren el oído más débil y lentamente, y el término más grave es el principal y contiene a los demás (<a href='#ch-5-p2'>ch-5-p2</a>)."
+    },
+    {
+     "en": "The <b>bass</b> is the chief part, to which all the others refer; it may move by leaps because leaps cost it less effort and make it stand out more (<a href='#ch-12-p13'>ch-12-p13</a>). The <b>tenor</b> carries the subject, “the Nerve” that holds the piece together, and so moves by degrees as far as possible (<a href='#ch-12-p14'>ch-12-p14</a>). The <b>contratenor</b> exists for variety, moving against the tenor, and may leap for convenience (<a href='#ch-12-p15'>ch-12-p15</a>). The <b>superius</b>, the most acute, must move by degrees, since large leaps at the top would cost most effort; in diminished music it moves fastest and the bass slowest, because a graver sound strikes the ear more slowly (<a href='#ch-12-p16'>ch-12-p16</a>).",
+     "es": "El <b>bajo</b> es la parte principal, a la que se refieren todas las demás; puede moverse por saltos porque le cuestan menos esfuerzo y lo hacen destacar más (<a href='#ch-12-p13'>ch-12-p13</a>). El <b>tenor</b> lleva el sujeto, «el nervio» que mantiene unida la pieza, y por eso se mueve por grados en lo posible (<a href='#ch-12-p14'>ch-12-p14</a>). El <b>contratenor</b> existe para la variedad, moviéndose contra el tenor, y puede saltar por conveniencia (<a href='#ch-12-p15'>ch-12-p15</a>). El <b>superius</b>, la más aguda, debe moverse por grados, porque los grandes saltos arriba costarían más esfuerzo; en la música disminuida es la que va más rápida y el bajo la más lenta, porque un sonido más grave hiere el oído más despacio (<a href='#ch-12-p16'>ch-12-p16</a>)."
+    },
+    {
+     "en": "Raz and Cohen call this factor aural exertion, one of the three aspects of perception they find throughout the treatise.",
+     "es": "Raz y Cohen llaman a este factor esfuerzo auditivo, uno de los tres aspectos de la percepción que encuentran en todo el tratado."
+    }
+   ],
+   "refs": [
+    {
+     "src": "razcohen2025",
+     "loc": ""
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

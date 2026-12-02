@@ -1,0 +1,49 @@
+{
+ "id": "sympathetic-resonance",
+ "label": {
+  "en": "Sympathetic resonance",
+  "es": "Resonancia por simpatía"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "tremble and resound of their own accord",
+   "latin": "sponte tremunt et resonant",
+   "related": [
+    "string-division",
+    "octave",
+    "consonance-generation",
+    "pitch"
+   ],
+   "body": [
+    {
+     "en": "Experience with the lute supports the claim that the grave sound contains the acute: when a string is struck, the strings an octave or a fifth higher tremble and sound of their own accord, while graver strings do not, or not perceptibly (<a href='#ch-5-p2'>ch-5-p2</a>). Pipes give a second sign: blown harder, they leap at once to the octave, which suggests that every sound resounds faintly an octave higher; this is why the lute doubles its bass courses with strings an octave above (<a href='#ch-6-p1'>ch-6-p1</a>).",
+     "es": "La experiencia con el laúd apoya la tesis de que el sonido grave contiene al agudo: cuando se pulsa una cuerda, las cuerdas una octava o una quinta más agudas tiemblan y suenan por sí solas, mientras que las más graves no lo hacen, o no de forma perceptible (<a href='#ch-5-p2'>ch-5-p2</a>). Los tubos dan un segundo indicio: soplados con más fuerza saltan enseguida a la octava, lo que sugiere que todo sonido resuena débilmente una octava más arriba; por eso el laúd dobla sus órdenes graves con cuerdas una octava más agudas (<a href='#ch-6-p1'>ch-6-p1</a>)."
+    },
+    {
+     "en": "The same test separates the consonances generated directly from those that only follow: a struck string makes the strings a fifth or a major third above sound, but not those a fourth above (<a href='#ch-6-p9'>ch-6-p9</a>). The major seventeenth (1 : 5) even makes a trembling visible to the eye (<a href='#ch-9-p2'>ch-9-p2</a>).",
+     "es": "La misma prueba separa las consonancias generadas directamente de las que solo se siguen de otras: una cuerda pulsada hace sonar las cuerdas una quinta o una tercera mayor por encima, pero no las que están una cuarta por encima (<a href='#ch-6-p9'>ch-6-p9</a>). La decimoséptima mayor (1 : 5) llega a hacer visible el temblor (<a href='#ch-9-p2'>ch-9-p2</a>)."
+    },
+    {
+     "en": "Van Wymeersch notes that the containment of the acute in the grave, illustrated by the lute, is the physical basis of Descartes’s account. De Buzon recalls the context: Beeckman, before meeting Descartes in 1618, was renewing the experiments and physical hypotheses about sound, especially about vibrating strings, and led Descartes to pursue them.",
+     "es": "Van Wymeersch señala que la inclusión del agudo en el grave, ilustrada por el laúd, es la base física de la explicación de Descartes. De Buzon recuerda el contexto: Beeckman, antes de conocer a Descartes en 1618, estaba renovando los experimentos y las hipótesis físicas sobre el sonido, sobre todo sobre las cuerdas vibrantes, y llevó a Descartes a proseguirlos."
+    }
+   ],
+   "refs": [
+    {
+     "src": "vanwymeersch1996",
+     "loc": "p. 275"
+    },
+    {
+     "src": "buzon2019",
+     "loc": "abstract"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

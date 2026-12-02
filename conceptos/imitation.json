@@ -1,0 +1,40 @@
+{
+ "id": "imitation",
+ "label": {
+  "en": "Imitation and artificial counterpoint",
+  "es": "Imitación y contrapunto artificioso"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Consequence, Imitation",
+   "latin": "imitatio, consequentia",
+   "related": [
+    "cadence",
+    "counterpoint",
+    "musical-affects"
+   ],
+   "body": [
+    {
+     "en": "Imitation appears twice. The contratenor may occasionally cross below the tenor, which brings novelty only “in imitation, consequence, and the like artificiall counter-poynts” (<a href='#ch-12-p15'>ch-12-p15</a>). And at the end of chapter XII imitation is placed among the figures of music, comparable to the figures of rhetoric: two parts sing the same thing, or its contrary, at different times (<a href='#ch-12-p21'>ch-12-p21</a>).",
+     "es": "La imitación aparece dos veces. El contratenor puede cruzar a veces por debajo del tenor, lo que solo aporta novedad «en imitación, consecuencia y otros contrapuntos artificiosos semejantes» (<a href='#ch-12-p15'>ch-12-p15</a>). Y al final del capítulo XII la imitación se sitúa entre las figuras de la música, comparables a las figuras de la retórica: dos partes cantan lo mismo, o su contrario, en momentos distintos (<a href='#ch-12-p21'>ch-12-p21</a>)."
+    },
+    {
+     "en": "Used in some parts of a piece, imitation helps; but compositions that keep the artifice from beginning to end belong no more to music than acrostics or retrograde verses belong to poetry, which, like music, was invented to move the mind to passions (<a href='#ch-12-p21'>ch-12-p21</a>). The judgement follows from the end of music set out in chapter I: delight and passion, not ingenuity for its own sake.",
+     "es": "Usada en algunas partes de la pieza, la imitación ayuda; pero las composiciones que mantienen el artificio de principio a fin no pertenecen a la música más de lo que los acrósticos o los versos retrógrados pertenecen a la poesía, que, como la música, se inventó para mover el ánimo a las pasiones (<a href='#ch-12-p21'>ch-12-p21</a>). El juicio se sigue del fin de la música expuesto en el capítulo I: deleite y pasión, no ingenio por sí mismo."
+    }
+   ],
+   "refs": [
+    {
+     "src": "buzon2015",
+     "loc": ""
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

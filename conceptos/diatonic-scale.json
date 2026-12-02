@@ -1,0 +1,50 @@
+{
+ "id": "diatonic-scale",
+ "label": {
+  "en": "Diatonic scale (order of tones)",
+  "es": "Escala diatónica (orden de tonos)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Order of Tones",
+   "latin": "tonorum ordo",
+   "related": [
+    "degree",
+    "whole-tone",
+    "semitone",
+    "syntonic-comma",
+    "hexachord",
+    "pitch-circle"
+   ],
+   "body": [
+    {
+     "en": "Since all octaves are alike, it is enough to divide one octave into degrees; and since the octave is already divided into a major third, a minor third and a fourth, the degrees must divide those (<a href='#ch-10-p4'>ch-10-p4</a>). The result: the octave consists of three major tones, two minor tones and two major semitones (<a href='#ch-10-p5'>ch-10-p5</a>).",
+     "es": "Como todas las octavas son iguales, basta dividir una octava en grados; y como la octava ya está dividida en una tercera mayor, una tercera menor y una cuarta, los grados deben dividir esas (<a href='#ch-10-p4'>ch-10-p4</a>). El resultado: la octava consta de tres tonos mayores, dos tonos menores y dos semitonos mayores (<a href='#ch-10-p5'>ch-10-p5</a>)."
+    },
+    {
+     "fig": "scale",
+     "cap": {
+      "en": "The order of tones with Descartes’s string numbers (F = 540 … F = 270).",
+      "es": "El orden de tonos con los números de cuerda de Descartes (F = 540 … F = 270)."
+     }
+    },
+    {
+     "en": "Their order is fixed by consonance: each major semitone must have a major tone beside it (with which it makes a minor third), and so on; this cannot be achieved without the movable tone of the schism (<a href='#ch-10-p7'>ch-10-p7</a>). Once that is corrected, all the steps a single voice can take are contained in the First Figure (<a href='#ch-10-p12'>ch-10-p12</a>), and only five spaces can be sung “naturally”, without any movable term (<a href='#ch-10-p17'>ch-10-p17</a>). Muzzulini describes the resulting system as two diatonic scales centred on F and C, with the pitch classes c, d, e, f, g, a, b♭ and b, and two ambiguous tones, d and g.",
+     "es": "Su orden lo fija la consonancia: cada semitono mayor debe tener al lado un tono mayor (con el que forma una tercera menor), y así sucesivamente; esto no puede lograrse sin el tono movible del cisma (<a href='#ch-10-p7'>ch-10-p7</a>). Corregido eso, todos los pasos que puede dar una voz sola están en la primera figura (<a href='#ch-10-p12'>ch-10-p12</a>), y solo cinco espacios pueden cantarse «naturalmente», sin ningún término movible (<a href='#ch-10-p17'>ch-10-p17</a>). Muzzulini describe el sistema resultante como dos escalas diatónicas centradas en F y C, con las clases de altura c, d, e, f, g, a, si♭ y si, y dos tonos ambiguos, d y g."
+    }
+   ],
+   "refs": [
+    {
+     "src": "muzzulini2015",
+     "loc": "p. 197"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

@@ -162,5 +162,8 @@ bib = "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in rows)
 out = open(tpl_p).read().replace("%%BIB%%", bib).replace("%%AUTHOR%%", f'{E(md["author"]["name"])} ({E(md["author"]["dates"])})').replace(
     "%%TITLE%%", E(ed["title"])).replace("%%PAGETITLE%%", E(f'{md["author"]["name"].split()[-1]}, {md["work"]["title"]}')).replace("%%NAV%%", nav).replace("%%TEXT%%", frag).replace(
     "%%DATA%%", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
+# un <p> no puede contener <figure>: el navegador cerraría el párrafo antes de la figura
+out = re.sub(r'<p id="([^"]+)">((?:(?!</p>).)*?<figure\b.*?)</p>',
+             lambda m: f'<div class="p" id="{m.group(1)}">{m.group(2)}</div>', out, flags=re.S)
 open(f"{book}/texto/index.html", "w").write(out)
 print("ok", len(out))

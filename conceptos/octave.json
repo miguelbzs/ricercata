@@ -1,0 +1,50 @@
+{
+ "id": "octave",
+ "label": {
+  "en": "Octave",
+  "es": "Octava"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Eighth (Diapason)",
+   "latin": "octava, diapasson",
+   "related": [
+    "unison",
+    "compound-interval",
+    "pitch-circle",
+    "fifth",
+    "string-division"
+   ],
+   "body": [
+    {
+     "en": "The octave is the first consonance: the first division of the string, by 2, produces it (<a href='#ch-5-p3'>ch-5-p3</a>), and it is the most easily perceived after the unison. Overblown pipes confirm this, since they jump to the octave rather than to any other note (<a href='#ch-6-p1'>ch-6-p1</a>).",
+     "es": "La octava es la primera consonancia: la primera división de la cuerda, por 2, la produce (<a href='#ch-5-p3'>ch-5-p3</a>), y es la que se percibe con más facilidad después del unísono. Los tubos soplados con fuerza lo confirman, pues saltan a la octava y no a otra nota (<a href='#ch-6-p1'>ch-6-p1</a>)."
+    },
+    {
+     "en": "Two properties follow. First, a sound consonant with one term of an octave cannot be dissonant with the other (<a href='#ch-6-p1'>ch-6-p1</a>): what we call octave equivalence. Second, the octave is the greatest consonance, since all others are contained in it or composed of it and of what it contains: a twelfth is an octave plus a fifth. It is also the only consonance that can be doubled without leaving the first six numbers (2 → 4 → 8), whereas a doubled fifth already needs 9 (<a href='#ch-6-p2'>ch-6-p2</a>).",
+     "es": "De ahí se siguen dos propiedades. Primera: un sonido consonante con un término de la octava no puede ser disonante con el otro (<a href='#ch-6-p1'>ch-6-p1</a>): lo que llamamos equivalencia de octava. Segunda: la octava es la mayor de las consonancias, pues todas las demás están contenidas en ella o compuestas de ella y de lo que contiene: una duodécima es una octava más una quinta. Es además la única consonancia que puede duplicarse sin salir de los seis primeros números (2 → 4 → 8), mientras que una quinta duplicada ya necesita el 9 (<a href='#ch-6-p2'>ch-6-p2</a>)."
+    },
+    {
+     "en": "Turning the octave into a circle shows that it holds all the simple consonances, which explains its Greek name <i>diapason</i>, “through all” (<a href='#ch-6-p10'>ch-6-p10</a>, <a href='#ch-6-p13'>ch-6-p13</a>). Because it contains the unison, two voices an octave apart sound almost as one, so the octave can be sustained without variety, unlike the fifth (<a href='#ch-7-p3'>ch-7-p3</a>); for the same reason two octaves must not follow each other directly (<a href='#ch-12-p7'>ch-12-p7</a>).",
+     "es": "Convertir la octava en un círculo muestra que contiene todas las consonancias simples, lo que explica su nombre griego, <i>diapasón</i>, «a través de todas» (<a href='#ch-6-p10'>ch-6-p10</a>, <a href='#ch-6-p13'>ch-6-p13</a>). Como contiene el unísono, dos voces a distancia de octava suenan casi como una, así que la octava puede sostenerse sin variedad, a diferencia de la quinta (<a href='#ch-7-p3'>ch-7-p3</a>); por la misma razón no deben sucederse directamente dos octavas (<a href='#ch-12-p7'>ch-12-p7</a>)."
+    },
+    {
+     "en": "Muzzulini points out that Descartes insists on studying intervals by bringing them within one octave, and that his circles, closing after a doubling, treat notes an octave apart as the same pitch class.",
+     "es": "Muzzulini señala que Descartes insiste en estudiar los intervalos llevándolos dentro de una octava, y que sus círculos, que se cierran tras una duplicación, tratan las notas a distancia de octava como una misma clase de altura."
+    }
+   ],
+   "refs": [
+    {
+     "src": "muzzulini2015",
+     "loc": "pp. 197, 200–201"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

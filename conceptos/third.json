@@ -1,0 +1,50 @@
+{
+ "id": "third",
+ "label": {
+  "en": "Thirds (ditone and minor third)",
+  "es": "Terceras (dítono y tercera menor)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Ditone; Third Minor",
+   "latin": "ditonus; tertia minor",
+   "related": [
+    "five-limit",
+    "sixth",
+    "consonance-generation",
+    "consonance-perfection",
+    "musical-affects"
+   ],
+   "body": [
+    {
+     "en": "The major third — the “Ditone” — is generated per se by halving the space CD within the octave (<a href='#ch-6-p8'>ch-6-p8</a>). Its ratio is 5 : 4, which only the admission of 5 among the sonorous numbers makes consonant. Chapter IX argues that it is far more perfect than the fourth, once a consonance is judged together with its compounds (<a href='#ch-9-p1'>ch-9-p1</a>), and that its third species, the seventeenth (1 : 5), is the most perfect because its proportion is multiple (<a href='#ch-9-p2'>ch-9-p2</a>).",
+     "es": "La tercera mayor —el «dítono»— se genera per se al partir el espacio CD dentro de la octava (<a href='#ch-6-p8'>ch-6-p8</a>). Su razón es 5 : 4, que solo la admisión del 5 entre los números sonoros hace consonante. El capítulo IX sostiene que es mucho más perfecta que la cuarta cuando una consonancia se juzga junto con sus compuestos (<a href='#ch-9-p1'>ch-9-p1</a>), y que su tercera especie, la decimoséptima (1 : 5), es la más perfecta porque su proporción es múltiple (<a href='#ch-9-p2'>ch-9-p2</a>)."
+    },
+    {
+     "en": "The minor third arises from the major third as the fourth arises from the fifth, and is correspondingly less perfect. It is nevertheless necessary: the fifth needs variation, the octave cannot supply it, and the major third alone cannot either, since variety needs at least two; so the minor third is associated with it, distinguishing pieces rich in major thirds from those rich in minor ones (<a href='#ch-9-p4'>ch-9-p4</a>).",
+     "es": "La tercera menor nace de la mayor como la cuarta de la quinta y es, en proporción, menos perfecta. Sin embargo, es necesaria: la quinta necesita variación, la octava no puede dársela y la tercera mayor sola tampoco, porque la variedad requiere al menos dos; así que se le asocia la tercera menor, que distingue las piezas ricas en terceras mayores de las ricas en menores (<a href='#ch-9-p4'>ch-9-p4</a>)."
+    },
+    {
+     "en": "The thirds and sixths are the main source of variety and of character: the major third and major sixth are more cheerful and lively than the minor third and minor sixth, as practising musicians observe (<a href='#ch-9-p7'>ch-9-p7</a>). Unlike fifths and octaves, thirds may be repeated in succession without loss (<a href='#ch-12-p7'>ch-12-p7</a>). Muzzulini notes that taking 5 : 4 thirds as consonant places Descartes with Zarlino.",
+     "es": "Las terceras y las sextas son la principal fuente de variedad y de carácter: la tercera mayor y la sexta mayor son más alegres y vivas que la tercera menor y la sexta menor, como observan los músicos prácticos (<a href='#ch-9-p7'>ch-9-p7</a>). A diferencia de quintas y octavas, las terceras pueden repetirse en sucesión sin pérdida (<a href='#ch-12-p7'>ch-12-p7</a>). Muzzulini señala que tomar como consonantes las terceras 5 : 4 sitúa a Descartes junto a Zarlino."
+    }
+   ],
+   "refs": [
+    {
+     "src": "muzzulini2015",
+     "loc": "p. 194"
+    },
+    {
+     "src": "vanwymeersch1996",
+     "loc": "p. 277, n. 15–16"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

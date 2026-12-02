@@ -1,0 +1,44 @@
+{
+ "id": "parallel-fifths",
+ "label": {
+  "en": "Parallel fifths and octaves",
+  "es": "Quintas y octavas paralelas"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "two Eights, or two Fifths",
+   "latin": "duae octavae vel duae quintae",
+   "related": [
+    "counterpoint",
+    "fifth",
+    "octave",
+    "expectation"
+   ],
+   "body": [
+    {
+     "en": "The second rule forbids two octaves or two fifths in immediate succession (<a href='#ch-12-p7'>ch-12-p7</a>). Descartes’s reason is psychological rather than grammatical: these are the most perfect consonances, so when one is heard the ear is fully satisfied, and unless attention is moved at once to another consonance it is wholly occupied by its pleasantness and hardly notices the variety and the rather cold harmony of the piece. Thirds and other consonances can be repeated, because they keep attention alive and increase the desire for a more perfect consonance.",
+     "es": "La segunda regla prohíbe dos octavas o dos quintas inmediatamente seguidas (<a href='#ch-12-p7'>ch-12-p7</a>). La razón de Descartes es psicológica más que gramatical: son las consonancias más perfectas, de modo que cuando se oye una el oído queda plenamente satisfecho y, si la atención no pasa enseguida a otra consonancia, queda absorbida por su agrado y apenas atiende a la variedad y a la armonía, algo fría, de la pieza. Las terceras y demás consonancias pueden repetirse, porque mantienen viva la atención y aumentan el deseo de una consonancia más perfecta."
+    },
+    {
+     "fig": "motions",
+     "cap": {
+      "en": "Two voices on a step grid: parallel fifths against contrary motion.",
+      "es": "Dos voces en una rejilla de grados: quintas paralelas frente a movimiento contrario."
+     }
+    }
+   ],
+   "refs": [
+    {
+     "src": "razcohen2025",
+     "loc": ""
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "compound-interval",
+ "label": {
+  "en": "Compound intervals",
+  "es": "Intervalos compuestos"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Compound",
+   "latin": "consonantiae compositae",
+   "related": [
+    "octave",
+    "consonance",
+    "consonance-perfection"
+   ],
+   "body": [
+    {
+     "en": "Because every consonance wider than an octave is an octave added to a smaller one, there are only three species of consonance: simple, compound of a simple and one octave, and compound of a simple and two octaves. Three octaves is the limit, since beyond it the numbers would grow excessively (<a href='#ch-6-p3'>ch-6-p3</a>). The Second Figure sets them out as a table (<a href='#ch-6-p4'>ch-6-p4</a>); the practice of musicians, Descartes adds, rarely exceeds this range of three octaves (<a href='#ch-10-p28'>ch-10-p28</a>).",
+     "es": "Como toda consonancia mayor que una octava es una octava sumada a otra menor, solo hay tres especies de consonancia: simple, compuesta de una simple y una octava, y compuesta de una simple y dos octavas. Tres octavas son el límite, porque más allá los números crecerían en exceso (<a href='#ch-6-p3'>ch-6-p3</a>). La segunda figura las ordena en una tabla (<a href='#ch-6-p4'>ch-6-p4</a>); la práctica de los músicos, añade Descartes, rara vez excede esa extensión de tres octavas (<a href='#ch-10-p28'>ch-10-p28</a>)."
+    },
+    {
+     "en": "Compounds also change how consonances are ranked. A consonance is never heard “jejune and empty”: the octave resonance of its lower term always sounds with it, so its perfection must be judged together with its compounds. Judged in this way the major third, which in its compound forms is expressed in smaller numbers, is more perfect than the fourth (<a href='#ch-9-p1'>ch-9-p1</a>). The same logic extends to the dissonances: ninths are degrees compounded with an octave (<a href='#ch-11-p3'>ch-11-p3</a>).",
+     "es": "Los compuestos cambian también el orden de las consonancias. Una consonancia nunca se oye «escueta y vacía»: con ella suena siempre la resonancia a la octava de su término grave, así que su perfección debe juzgarse junto con sus compuestos. Juzgada así, la tercera mayor, que en sus formas compuestas se expresa con números menores, es más perfecta que la cuarta (<a href='#ch-9-p1'>ch-9-p1</a>). La misma lógica se extiende a las disonancias: las novenas son grados compuestos con una octava (<a href='#ch-11-p3'>ch-11-p3</a>)."
+    }
+   ],
+   "refs": [
+    {
+     "src": "vanwymeersch1996",
+     "loc": "p. 277, n. 15–16"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

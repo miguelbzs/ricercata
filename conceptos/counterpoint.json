@@ -1,0 +1,51 @@
+{
+ "id": "counterpoint",
+ "label": {
+  "en": "Counterpoint (rules of composition)",
+  "es": "Contrapunto (reglas de composición)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Counter-poynt; 3 axioms",
+   "latin": "contrapunctus",
+   "related": [
+    "parallel-fifths",
+    "contrary-motion",
+    "expectation",
+    "cadence",
+    "voice-parts",
+    "mode"
+   ],
+   "body": [
+    {
+     "en": "Chapter XII draws the practical consequences. Music can be composed without serious error by observing three axioms: simultaneous sounds may stand at any consonance except a fourth against the bass; a single voice moves only by degrees or by consonances; tritone and false fifth are excluded, even in relation (<a href='#ch-12-p1'>ch-12-p1</a>–<a href='#ch-12-p4'>ch-12-p4</a>).",
+     "es": "El capítulo XII saca las consecuencias prácticas. Se puede componer sin errores graves observando tres axiomas: los sonidos simultáneos pueden estar a cualquier consonancia salvo una cuarta contra el bajo; una voz sola se mueve solo por grados o por consonancias; se excluyen el tritono y la quinta falsa, incluso en relación (<a href='#ch-12-p1'>ch-12-p1</a>–<a href='#ch-12-p4'>ch-12-p4</a>)."
+    },
+    {
+     "en": "For elegance, six rules follow (<a href='#ch-12-p5'>ch-12-p5</a>): begin with a perfect consonance, or with one voice entering after another’s rest, whose novelty commands attention (<a href='#ch-12-p6'>ch-12-p6</a>); never two octaves or two fifths in succession (<a href='#ch-12-p7'>ch-12-p7</a>); prefer contrary motion and steps to leaps (<a href='#ch-12-p8'>ch-12-p8</a>); move from an imperfect consonance to the nearest perfect one (<a href='#ch-12-p9'>ch-12-p9</a>); end with a cadence that leaves nothing to expect (<a href='#ch-12-p10'>ch-12-p10</a>); keep the piece within a mode (<a href='#ch-12-p11'>ch-12-p11</a>). Each rule is given a reason drawn from the praeconsiderables: variety, attention, expectation, satisfaction.",
+     "es": "Para la elegancia siguen seis reglas (<a href='#ch-12-p5'>ch-12-p5</a>): empezar con una consonancia perfecta, o con una voz que entra tras el silencio de otra, cuya novedad atrae la atención (<a href='#ch-12-p6'>ch-12-p6</a>); nunca dos octavas ni dos quintas seguidas (<a href='#ch-12-p7'>ch-12-p7</a>); preferir el movimiento contrario y los grados a los saltos (<a href='#ch-12-p8'>ch-12-p8</a>); pasar de una consonancia imperfecta a la perfecta más cercana (<a href='#ch-12-p9'>ch-12-p9</a>); terminar con una cadencia que no deje nada que esperar (<a href='#ch-12-p10'>ch-12-p10</a>); mantener la pieza dentro de un modo (<a href='#ch-12-p11'>ch-12-p11</a>). Cada regla recibe una razón tomada de los preliminares: variedad, atención, espera, satisfacción."
+    },
+    {
+     "en": "These rules hold strictly in plain counterpoint, not in diminished or “Figurate” music, where many are relaxed (<a href='#ch-12-p12'>ch-12-p12</a>). Descartes defers to Zarlino for the details of cadences and successions, claiming only that better reasons can be drawn from his own foundations (<a href='#ch-12-p10'>ch-12-p10</a>); de Buzon notes that Zarlino is the only theorist he names.",
+     "es": "Estas reglas rigen estrictamente en el contrapunto llano, no en la música disminuida o «figurada», donde muchas se relajan (<a href='#ch-12-p12'>ch-12-p12</a>). Descartes remite a Zarlino para los detalles de cadencias y sucesiones, y solo pretende que de sus propios fundamentos pueden sacarse razones mejores (<a href='#ch-12-p10'>ch-12-p10</a>); de Buzon señala que Zarlino es el único teórico al que nombra."
+    }
+   ],
+   "refs": [
+    {
+     "src": "buzon2015",
+     "loc": ""
+    },
+    {
+     "src": "razcohen2025",
+     "loc": ""
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

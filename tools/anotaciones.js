@@ -3,7 +3,7 @@ const KIND={definition:['Definition','Definición'],axiom:['Axiom','Axioma'],pro
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const bi=(en,es,tag='span')=>`<${tag} class="en">${en}</${tag}><${tag} class="es" lang="es">${es}</${tag}>`;
 const biO=(o,tag)=>bi(o.en,o.es,tag);
-const SKIP='svg,sup.fn,style,template,figcaption,script';
+const SKIP='svg,sup.fn,style,template,figcaption,figure,script';
 function texts(root){
  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(SKIP)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
  const a=[];let n;while(n=w.nextNode())a.push(n);return a;
@@ -29,6 +29,7 @@ function wrap(root,a,b,cls,mi){
 const marks=A.marks;
 marks.forEach((m,i)=>{
  const p=document.getElementById(m.para);if(!p)return;
+ if(m.block){p.classList.add('bmk');p.dataset.m=i;p.tabIndex=0;p.setAttribute('role','button');m.el=[p];return}
  const a=find(p,m.quote,m.occ||1);if(a<0){console.warn('cita no encontrada',m);return}
  const b=a+m.quote.length;
  m.el=m.style==='term'?wrap(p,a,b,'mt',i):wrap(p,a,b,'mk',i);

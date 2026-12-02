@@ -1,0 +1,56 @@
+{
+ "id": "consonance-perfection",
+ "label": {
+  "en": "Perfection of consonances (coincidence)",
+  "es": "Perfección de las consonancias (coincidencia)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Perfection; percussions or verberations",
+   "latin": "perfectio; ictus",
+   "related": [
+    "third",
+    "compound-interval",
+    "consonance",
+    "proportion"
+   ],
+   "body": [
+    {
+     "en": "Why is the seventeenth (1 : 5) the most perfect form of the major third, more than the third (4 : 5) or the tenth (2 : 5)? Because its proportion is multiple, while the others are superparticular or mixed (<a href='#ch-9-p2'>ch-9-p2</a>). Descartes’s demonstration measures one sound by the other: the shorter string AB fits exactly five times into CD, with no remainder, while Cf applied to CD leaves a remainder hD, which must be reflected on to know the proportion — a harder operation (fig. 18; <a href='#ch-9-p3'>ch-9-p3</a>).",
+     "es": "¿Por qué la decimoséptima (1 : 5) es la forma más perfecta de la tercera mayor, más que la tercera (4 : 5) o la décima (2 : 5)? Porque su proporción es múltiple, mientras que las otras son superparticulares o mixtas (<a href='#ch-9-p2'>ch-9-p2</a>). La demostración de Descartes mide un sonido con el otro: la cuerda más corta AB cabe exactamente cinco veces en CD, sin resto, mientras que Cf aplicada a CD deja un resto hD, sobre el que hay que reflexionar para conocer la proporción, una operación más difícil (fig. 18; <a href='#ch-9-p3'>ch-9-p3</a>)."
+    },
+    {
+     "en": "He then restates the argument for anyone who thinks that sound strikes the ear by many percussions, faster the more acute it is: AB returns to agreement with CD after five strokes of its own and one of CD, while Cf meets CD again only after the second stroke of CD (<a href='#ch-9-p3'>ch-9-p3</a>). This is the coincidence theory of consonance: the simpler the ratio, the more often the pulses of the two sounds coincide.",
+     "es": "Después reformula el argumento para quien piense que el sonido hiere el oído con muchas percusiones, tanto más rápidas cuanto más agudo es: AB vuelve a concordar con CD tras cinco golpes propios y uno de CD, mientras que Cf solo se reencuentra con CD tras el segundo golpe de CD (<a href='#ch-9-p3'>ch-9-p3</a>). Es la teoría de la coincidencia de la consonancia: cuanto más simple es la razón, más a menudo coinciden los pulsos de los dos sonidos."
+    },
+    {
+     "fig": "coincidence",
+     "cap": {
+      "en": "The pulse version of ch-9-p3: 1 : 5 coincides at every stroke of CD; 2 : 5 only every second stroke.",
+      "es": "La versión de los pulsos de ch-9-p3: 1 : 5 coincide en cada golpe de CD; 2 : 5, solo cada dos golpes."
+     }
+    },
+    {
+     "en": "Muzzulini notes that a pulse theory of sound had been developed independently by Beeckman in 1614, and that relating pitch to frequency was not yet established. Royal, reviewing Wardhaugh, explains the coincidence theory as giving a mechanical basis to the old preference for small-integer ratios, and records the difficulty it later met: it would require perfectly tuned intervals and waves in phase.",
+     "es": "Muzzulini señala que Beeckman había desarrollado por su cuenta una teoría del sonido como pulsos en 1614, y que relacionar la altura con la frecuencia aún no era habitual. Royal, en su reseña de Wardhaugh, explica que la teoría de la coincidencia daba una base mecánica a la vieja preferencia por las razones de enteros pequeños, y recoge la dificultad que encontró después: exigiría intervalos perfectamente afinados y ondas en fase."
+    }
+   ],
+   "refs": [
+    {
+     "src": "muzzulini2015",
+     "loc": "p. 197, n. 15"
+    },
+    {
+     "src": "royal2010",
+     "loc": ""
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

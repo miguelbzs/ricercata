@@ -31,5 +31,20 @@
     "short": "Descartes, <i>Compendium musicae</i> (Latin)",
     "full": "René Descartes, <i>Musicae compendium</i>, Utrecht, 1650; Latin text in <i>Œuvres de Descartes</i>, ed. C. Adam and P. Tannery, vol. X.",
     "url": "https://fenyx.me/browse/DESCOM"
+  },
+  "royal2010": {
+    "short": "Royal 2010",
+    "full": "Matthew S. Royal, review of Benjamin Wardhaugh, <i>Music, Experiment and Mathematics in England, 1653–1705</i> (Ashgate, 2008), <i>Music Theory Online</i> 16/4 (2010).",
+    "url": "https://mtosmt.org/issues/mto.10.16.4/mto.10.16.4.royal.html"
+  },
+  "razcohen2025": {
+    "short": "Raz and Cohen 2025",
+    "full": "Carmel Raz and David E. Cohen, “Exertion, Expectation, Synthesis: Aspects of Aural Perception in Descartes’s <i>Compendium musicae</i>”, <i>Journal of Music Theory</i> 69/2 (2025), 241–261.",
+    "url": "https://doi.org/10.1215/00222909-11931853"
+  },
+  "buzon2019": {
+    "short": "de Buzon 2019",
+    "full": "Frédéric de Buzon, “The <i>Compendium Musicae</i> and Descartes’s Aesthetics”, in <i>The Oxford Handbook of Descartes and Cartesianism</i>, Oxford: Oxford University Press, 2019, 254–268.",
+    "url": "https://doi.org/10.1093/oxfordhb/9780198796909.013.15"
   }
 }

@@ -1,0 +1,46 @@
+{
+ "id": "fifth",
+ "label": {
+  "en": "Fifth",
+  "es": "Quinta"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Fifth",
+   "latin": "quinta",
+   "related": [
+    "octave",
+    "fourth",
+    "mode",
+    "parallel-fifths",
+    "consonance-generation"
+   ],
+   "body": [
+    {
+     "en": "The fifth comes from the division of the string into three (<a href='#ch-5-p3'>ch-5-p3</a>) and is the consonance generated per se when the octave is halved (<a href='#ch-6-p7'>ch-6-p7</a>). Chapter VII makes it the most pleasing of all consonances and the ruling one in every piece; the modes themselves proceed from it (<a href='#ch-7-p1'>ch-7-p1</a>).",
+     "es": "La quinta procede de la división de la cuerda en tres (<a href='#ch-5-p3'>ch-5-p3</a>) y es la consonancia generada per se cuando se parte la octava (<a href='#ch-6-p7'>ch-6-p7</a>). El capítulo VII la declara la más grata de todas las consonancias y la que rige toda pieza; de ella proceden incluso los modos (<a href='#ch-7-p1'>ch-7-p1</a>)."
+    },
+    {
+     "en": "The argument applies the seventh praeconsiderable. Among the three consonances per se — octave, fifth, major third — the fifth holds the middle place: less sharp than the major third, less languid than the octave. Of its three species, the twelfth is the middle and so the most perfect. Only the eighth praeconsiderable, the need for variety, prevents music from using fifths alone (<a href='#ch-7-p1'>ch-7-p1</a>).",
+     "es": "El argumento aplica el séptimo preliminar. Entre las tres consonancias per se —octava, quinta, tercera mayor— la quinta ocupa el lugar medio: menos aguda que la tercera mayor, menos lánguida que la octava. De sus tres especies, la duodécima es la media y, por tanto, la más perfecta. Solo el octavo preliminar, la necesidad de variedad, impide que la música use únicamente quintas (<a href='#ch-7-p1'>ch-7-p1</a>)."
+    },
+    {
+     "en": "To the objection that the octave, not the fifth, can be sustained alone, Descartes answers that this confirms his point: the octave contains the unison and sounds as one, while the more different terms of the fifth occupy the ear more fully and would cloy without variety, as sugar tires sooner than bread (<a href='#ch-7-p2'>ch-7-p2</a>, <a href='#ch-7-p3'>ch-7-p3</a>). The fifth’s perfection also explains why two fifths must not follow each other (<a href='#ch-12-p7'>ch-12-p7</a>) and why the tritone, heard against it, sounds so harsh (<a href='#ch-11-p9'>ch-11-p9</a>).",
+     "es": "A la objeción de que es la octava, y no la quinta, la que puede sostenerse sola, Descartes responde que eso confirma su tesis: la octava contiene el unísono y suena como una sola voz, mientras que los términos más diferentes de la quinta ocupan más el oído y empalagarían sin variedad, como el azúcar cansa antes que el pan (<a href='#ch-7-p2'>ch-7-p2</a>, <a href='#ch-7-p3'>ch-7-p3</a>). La perfección de la quinta explica también por qué no deben sucederse dos quintas (<a href='#ch-12-p7'>ch-12-p7</a>) y por qué el tritono, oído frente a ella, suena tan áspero (<a href='#ch-11-p9'>ch-11-p9</a>)."
+    }
+   ],
+   "refs": [
+    {
+     "src": "vanwymeersch1996",
+     "loc": "p. 274"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

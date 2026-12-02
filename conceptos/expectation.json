@@ -1,0 +1,46 @@
+{
+ "id": "expectation",
+ "label": {
+  "en": "Expectation",
+  "es": "Espera (expectativa)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "expectation",
+   "latin": "expectatio",
+   "related": [
+    "cadence",
+    "suspension",
+    "parallel-fifths",
+    "degree",
+    "sensory-pleasure"
+   ],
+   "body": [
+    {
+     "en": "Several rules of chapter XII rest on what the ear expects. An imperfect consonance makes the ear expect a more perfect one, and it is carried towards it “by a certain naturall violence”; so one should move to the nearest perfect consonance, the one the hearing desires. After a perfect consonance, by contrast, no imperfect one is expected (<a href='#ch-12-p9'>ch-12-p9</a>). Repeated thirds keep attention alive and increase the desire for perfection (<a href='#ch-12-p7'>ch-12-p7</a>).",
+     "es": "Varias reglas del capítulo XII se basan en lo que el oído espera. Una consonancia imperfecta hace que el oído espere otra más perfecta, y es llevado hacia ella «por una cierta violencia natural»; por eso hay que ir a la consonancia perfecta más cercana, la que desea el oído. Tras una consonancia perfecta, en cambio, no se espera ninguna imperfecta (<a href='#ch-12-p9'>ch-12-p9</a>). Las terceras repetidas mantienen viva la atención y aumentan el deseo de perfección (<a href='#ch-12-p7'>ch-12-p7</a>)."
+    },
+    {
+     "en": "Dissonance exploits the same mechanism: in a syncopation the dissonance increases the ear’s expectation and suspends its judgement until the music reaches a consonance, and what has been expected longer pleases more when it comes (<a href='#ch-12-p20'>ch-12-p20</a>). Even the degrees work this way: a single degree leaves the hearing unsatisfied until a second completes a consonance (<a href='#ch-10-p6'>ch-10-p6</a>).",
+     "es": "La disonancia explota el mismo mecanismo: en una síncopa la disonancia aumenta la espera del oído y suspende su juicio hasta que la música llega a una consonancia, y lo que se ha esperado más tiempo agrada más cuando llega (<a href='#ch-12-p20'>ch-12-p20</a>). Incluso los grados funcionan así: un solo grado deja el oído insatisfecho hasta que un segundo completa una consonancia (<a href='#ch-10-p6'>ch-10-p6</a>)."
+    },
+    {
+     "en": "Raz and Cohen single out this “syntactical expectation” as one of three interacting aspects of perception in the <i>Compendium</i>, with aural exertion and synthetic apprehension, and read the treatise as an early, processive account of music in time.",
+     "es": "Raz y Cohen destacan esta «espera sintáctica» como uno de los tres aspectos de la percepción que interactúan en el <i>Compendium</i>, junto con el esfuerzo auditivo y la aprehensión sintética, y leen el tratado como una explicación temprana y procesual de la música en el tiempo."
+    }
+   ],
+   "refs": [
+    {
+     "src": "razcohen2025",
+     "loc": ""
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

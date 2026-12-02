@@ -9,7 +9,7 @@ Traducción inglesa del *Musicae Compendium* (escrito en 1618, publicado en Utre
 - `figuras/leyendas.json`: leyendas en inglés y castellano; `figuras/recortes.json`: recortes del facsímil por figura.
 - `texto/facsimil/`: recortes del ejemplar de la Wellcome Collection (b30338293, Public Domain Mark) para la vista partida.
 - `texto/figuras.json`: índice de figuras → página del PDF.
-- `anotaciones/anotaciones.json`: marcas de anotación (párrafo, cita literal, concepto, clase, nota en/es; figuras marcadas). Anotados: caps. I–IV. Las explicaciones están en `../conceptos/<id>.json`.
+- `anotaciones/anotaciones.json`: marcas de anotación (párrafo, cita literal, concepto, clase, nota en/es; figuras marcadas). Anotados: caps. I–XIII. Las explicaciones están en `../conceptos/<id>.json`.
 - `anotaciones/index.html`: el texto con las marcas y el panel de conceptos.
 
 La web está en inglés por defecto, con versión en castellano seleccionable; el texto original no se traduce.

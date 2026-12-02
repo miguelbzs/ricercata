@@ -1,0 +1,52 @@
+{
+ "id": "fourth",
+ "label": {
+  "en": "Fourth",
+  "es": "Cuarta"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Fourth",
+   "latin": "quarta",
+   "related": [
+    "fifth",
+    "consonance-generation",
+    "voice-parts",
+    "counterpoint"
+   ],
+   "body": [
+    {
+     "en": "The fourth is a consonance only by accident: it is the remainder left when the octave is divided to make the fifth (<a href='#ch-6-p7'>ch-6-p7</a>), and in the First Figure it appears from the number 4 as “a certain Monster”, a defective product of the octave (<a href='#ch-6-p14'>ch-6-p14</a>). Lute strings a fourth above a struck string do not resound (<a href='#ch-6-p9'>ch-6-p9</a>).",
+     "es": "La cuarta es consonancia solo por accidente: es el resto que queda cuando se divide la octava para obtener la quinta (<a href='#ch-6-p7'>ch-6-p7</a>), y en la primera figura aparece desde el número 4 como «una especie de monstruo», un producto defectuoso de la octava (<a href='#ch-6-p14'>ch-6-p14</a>). Las cuerdas del laúd una cuarta por encima de la pulsada no resuenan (<a href='#ch-6-p9'>ch-6-p9</a>)."
+    },
+    {
+     "en": "Chapter VIII calls it the most unhappy of consonances, not because it is less perfect than the minor third or the sixths, but because it lies so close to the fifth that its grace is drowned in the fifth’s sweetness. Every fifth is heard with an acuter fourth: the octave resonance of its lower term forms a fourth with its upper term. The fourth is therefore the “shadow of a Fifth”, and placed directly above the bass it would sound like the image offered in place of the thing (<a href='#ch-8-p1'>ch-8-p1</a>).",
+     "es": "El capítulo VIII la llama la más desdichada de las consonancias, no porque sea menos perfecta que la tercera menor o las sextas, sino porque está tan cerca de la quinta que su gracia se ahoga en la dulzura de esta. Toda quinta se oye con una cuarta más aguda: la resonancia a la octava de su término grave forma una cuarta con su término agudo. La cuarta es, pues, la «sombra de la quinta», y colocada directamente sobre el bajo sonaría como la imagen ofrecida en lugar de la cosa (<a href='#ch-8-p1'>ch-8-p1</a>)."
+    },
+    {
+     "fig": "fourth-shadow",
+     "cap": {
+      "en": "Fig. 17 reinterpreted on a pitch axis: string lengths 6, 4 and 3.",
+      "es": "La fig. 17 reinterpretada sobre un eje de alturas: longitudes de cuerda 6, 4 y 3."
+     }
+    },
+    {
+     "en": "Hence the first axiom of composition: any consonance may sound between simultaneous parts except a fourth against the bass (<a href='#ch-12-p2'>ch-12-p2</a>). Between upper parts the fourth is useful, “perfected by the adjunct” of other voices (<a href='#ch-9-p5'>ch-9-p5</a>). Van Wymeersch observes that ranking by simple ratios favours the fourth over the third, while practice favours the third; Descartes’s compounds and his shadow argument are ways of justifying practice.",
+     "es": "De ahí el primer axioma de la composición: entre partes simultáneas puede sonar cualquier consonancia salvo una cuarta contra el bajo (<a href='#ch-12-p2'>ch-12-p2</a>). Entre las partes superiores la cuarta es útil, «perfeccionada por el añadido» de otras voces (<a href='#ch-9-p5'>ch-9-p5</a>). Van Wymeersch observa que ordenar por razones simples favorece la cuarta frente a la tercera, mientras que la práctica favorece la tercera; los compuestos de Descartes y su argumento de la sombra son maneras de justificar la práctica."
+    }
+   ],
+   "refs": [
+    {
+     "src": "vanwymeersch1996",
+     "loc": "p. 277, n. 15–16"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

@@ -13,7 +13,11 @@
    "related": [
     "pitch",
     "consonance",
-    "dissonance"
+    "dissonance",
+    "whole-tone",
+    "semitone",
+    "diatonic-scale",
+    "expectation"
    ],
    "body": [
     {
@@ -28,15 +32,23 @@
      }
     },
     {
-     "en": "Chapter X develops the concept: degrees are needed to pass from one consonance to another with variety, and to divide the whole range of the voice into intervals easier to sing than consonances (<a href='#ch-10-p1'>ch-10-p1</a>).",
-     "es": "El capítulo X desarrolla el concepto: los grados son necesarios para pasar de una consonancia a otra con variedad, y para dividir toda la extensión de la voz en intervalos más fáciles de cantar que las consonancias (<a href='#ch-10-p1'>ch-10-p1</a>)."
+     "en": "Chapter X gives two reasons for degrees: to pass from one consonance to another with variety, and to divide the whole range of the voice into intervals easier to sing than consonances (<a href='#ch-10-p1'>ch-10-p1</a>). In the first sense there are four kinds — major and minor tone, major and minor semitone — because they arise from the inequality between consonances; this is what lets the next sound of one voice stay consonant, “in relation”, with the previous sound of another (<a href='#ch-10-p2'>ch-10-p2</a>, <a href='#ch-10-p3'>ch-10-p3</a>, fig. 19).",
+     "es": "El capítulo X da dos razones de los grados: pasar de una consonancia a otra con variedad, y dividir toda la extensión de la voz en intervalos más fáciles de cantar que las consonancias (<a href='#ch-10-p1'>ch-10-p1</a>). En el primer sentido hay cuatro clases —tono mayor y menor, semitono mayor y menor— porque nacen de la desigualdad entre consonancias; eso permite que el sonido siguiente de una voz siga siendo consonante, «en relación», con el sonido anterior de otra (<a href='#ch-10-p2'>ch-10-p2</a>, <a href='#ch-10-p3'>ch-10-p3</a>, fig. 19)."
     },
     {
-     "en": "<i>The annotation of chapter X is in preparation.</i>",
-     "es": "<i>La anotación del capítulo X está en preparación.</i>"
+     "en": "In the second sense only the degrees that divide consonances immediately are legitimate: major tone, minor tone and major semitone, so that the octave holds three major tones, two minor tones and two major semitones (<a href='#ch-10-p4'>ch-10-p4</a>, <a href='#ch-10-p5'>ch-10-p5</a>). The deeper reason is physical: an acuter sound needs more breath or a stronger stroke and strikes the ear more strongly, so a leap between the terms of a consonance would demand an unequal effort that tires singer and listener. Degrees are a medium set between those terms to moderate the inequality (fig. 21); they have no sweetness of their own, and a single degree leaves the ear unsatisfied until a second one completes a consonance (<a href='#ch-10-p6'>ch-10-p6</a>).",
+     "es": "En el segundo sentido solo son legítimos los grados que dividen inmediatamente las consonancias: tono mayor, tono menor y semitono mayor, de modo que la octava contiene tres tonos mayores, dos menores y dos semitonos mayores (<a href='#ch-10-p4'>ch-10-p4</a>, <a href='#ch-10-p5'>ch-10-p5</a>). La razón de fondo es física: un sonido más agudo exige más aliento o un golpe más fuerte y hiere el oído con más fuerza, así que un salto entre los términos de una consonancia exigiría un esfuerzo desigual que cansa a cantores y oyentes. Los grados son un medio puesto entre esos términos para moderar la desigualdad (fig. 21); no tienen dulzura propia, y un solo grado deja el oído insatisfecho hasta que un segundo completa una consonancia (<a href='#ch-10-p6'>ch-10-p6</a>)."
+    },
+    {
+     "en": "The same reason explains why sevenths and ninths, though some are expressed in smaller numbers than degrees, are not admitted in a single voice: their terms lie further apart than those of consonances (<a href='#ch-11-p5'>ch-11-p5</a>). Hence the second axiom of composition: a voice moves only by degrees or by consonances (<a href='#ch-12-p3'>ch-12-p3</a>). Raz and Cohen call this factor aural exertion.",
+     "es": "La misma razón explica por qué las séptimas y novenas, aunque algunas se expresen con números menores que los grados, no se admiten en una sola voz: sus términos están más alejados que los de las consonancias (<a href='#ch-11-p5'>ch-11-p5</a>). De ahí el segundo axioma de la composición: una voz se mueve solo por grados o por consonancias (<a href='#ch-12-p3'>ch-12-p3</a>). Raz y Cohen llaman a este factor esfuerzo auditivo."
     }
    ],
    "refs": [
+    {
+     "src": "razcohen2025",
+     "loc": ""
+    },
     {
      "src": "descartes-latin",
      "loc": ""

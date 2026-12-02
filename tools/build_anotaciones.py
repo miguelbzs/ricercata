@@ -22,13 +22,15 @@ def para_text(pid):
     if not m:
         sys.exit(f"falta el párrafo {pid}")
     t = m.group(2)
-    for pat in (r"<svg\b.*?</svg>", r"<style\b.*?</style>", r'<sup class="fn">.*?</sup>', r"<figcaption\b.*?</figcaption>", r"<template\b.*?</template>"):
+    for pat in (r"<figure\b.*?</figure>", r"<svg\b.*?</svg>", r"<style\b.*?</style>", r'<sup class="fn">.*?</sup>', r"<figcaption\b.*?</figcaption>", r"<template\b.*?</template>"):
         t = re.sub(pat, "", t, flags=re.S)
     return html.unescape(re.sub(r"<[^>]+>", "", t))
 
 errs = []
 for i, mk in enumerate(ann["marks"]):
     t = para_text(mk["para"])
+    if mk.get("block"):
+        continue
     n = t.count(mk["quote"])
     if n < mk.get("occ", 1):
         errs.append(f"[{i}] {mk['para']}: no aparece «{mk['quote']}» (x{mk.get('occ',1)})")
@@ -66,18 +68,9 @@ out = out.replace('src="facsimil/', 'src="../texto/facsimil/').replace("src=\"fa
 out = out.replace("`<span class=\"lab\">${u('orig')}</span><img src=\"facsimil/", "`<span class=\"lab\">${u('orig')}</span><img src=\"../texto/facsimil/")
 assert "../texto/facsimil/" in out, "no se encontró la ruta del facsímil"
 
-TABS = ('<p class="stg" aria-label="Stages"><a href="../texto/"><span class="en">Base text</span><span class="es" lang="es">Texto base</span></a>'
-        '<a aria-current="page"><span class="en">Annotation</span><span class="es" lang="es">Anotación</span> '
-        f'<small>{ann["scope"]["en"]}</small></a></p>')
-out = re.sub(r"(<h1>.*?</h1>)", lambda m: m.group(1) + TABS, out, count=1, flags=re.S)
-
-LEGEND = """<aside class="leg" id="legend">
-<div class="en"><p><b>How to read the annotations.</b> <span class="hl">Highlighted</span> words name a central concept; <span class="ul">underlined</span> passages define or explain a concept, or relate it to another. Hover for a preview; click to open the concept in the side panel, where the arrows follow the concept to the later passages that develop it. Marked figures open the same panel.</p>
-<p class="sm">Annotated so far: chapters I–IV. Each panel ends with its sources: expert studies and the Latin original. Kinds of mark: definition, axiom, proposition, relation, example.</p></div>
-<div class="es" lang="es"><p><b>Cómo leer las anotaciones.</b> Las palabras <span class="hl">resaltadas</span> nombran un concepto central; los pasajes <span class="ul">subrayados</span> definen o explican un concepto, o lo relacionan con otro. Pasa el ratón para ver un avance; haz clic para abrir el concepto en el panel lateral, cuyas flechas siguen el concepto hasta los pasajes posteriores que lo desarrollan. Las figuras marcadas abren el mismo panel.</p>
-<p class="sm">Anotado por ahora: capítulos I–IV. Cada panel termina con sus fuentes: estudios especializados y el original latino. Clases de marca: definición, axioma, proposición, relación, ejemplo.</p></div>
-</aside>"""
-out = out.replace('<article id="texto">', LEGEND + '\n<article id="texto">', 1)
+out = out.replace('data-st="text" aria-current="page"', 'data-st="text"', 1)
+out = out.replace('<a href="../anotaciones/" data-st="annotation">', '<a href="../anotaciones/" data-st="annotation" aria-current="page">', 1)
+assert 'data-st="annotation" aria-current' in out, "falta la navegación de etapas en el texto base"
 
 ED = """<section class="ed" id="edition">
 <h2><span class="en">About these annotations</span><span class="es" lang="es">Sobre estas anotaciones</span></h2>

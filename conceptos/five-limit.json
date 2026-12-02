@@ -1,0 +1,44 @@
+{
+ "id": "five-limit",
+ "label": {
+  "en": "The numbers 2, 3 and 5",
+  "es": "Los números 2, 3 y 5"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "sonorous Numbers",
+   "latin": "numeri sonori",
+   "related": [
+    "consonance-generation",
+    "string-division",
+    "third"
+   ],
+   "body": [
+    {
+     "en": "Only three numbers are “sonorous” in their own right: 2, 3 and 5. The numbers 4 and 6 are compounded of them and produce new consonances only “in a transvers line”, by accident: 4 gives the fourth, which Descartes calls a monster, a defective product of the octave (<a href='#ch-6-p14'>ch-6-p14</a>). At the end of the discussion of pitch he generalises: all variety of acute and grave arises from 2, 3 and 5, and all numbers expressing degrees and dissonances are compounded of these three and can be reduced to unity by dividing by them (<a href='#ch-11-p10'>ch-11-p10</a>).",
+     "es": "Solo tres números son «sonoros» por sí mismos: 2, 3 y 5. El 4 y el 6 se componen de ellos y producen consonancias nuevas solo «en línea transversal», por accidente: el 4 da la cuarta, que Descartes llama un monstruo, un producto defectuoso de la octava (<a href='#ch-6-p14'>ch-6-p14</a>). Al terminar con la altura, generaliza: toda la variedad de agudo y grave nace de 2, 3 y 5, y todos los números que expresan grados y disonancias se componen de esos tres y pueden reducirse a la unidad dividiendo por ellos (<a href='#ch-11-p10'>ch-11-p10</a>)."
+    },
+    {
+     "en": "This is what is now called five-limit just intonation. Admitting 5 is the decisive step: it makes the major third 5 : 4 a consonance. Muzzulini notes that Descartes thereby follows Zarlino’s diatonic with 5 : 4 thirds, whereas Fludd, writing at the same time, still defended the Pythagorean ditone 81 : 64, built from 2 and 3 alone. Sepper observes that the proportions produced by successive bisection are exactly those based on 2, 3 and 5 or their multiples.",
+     "es": "Es lo que hoy se llama entonación justa de límite 5. Admitir el 5 es el paso decisivo: convierte la tercera mayor 5 : 4 en consonancia. Muzzulini señala que Descartes sigue así el diatónico de Zarlino con terceras 5 : 4, mientras que Fludd, en las mismas fechas, aún defendía el dítono pitagórico 81 : 64, construido solo con 2 y 3. Sepper observa que las proporciones que produce la bisección sucesiva son precisamente las basadas en 2, 3 y 5 o sus múltiplos."
+    }
+   ],
+   "refs": [
+    {
+     "src": "muzzulini2015",
+     "loc": "p. 194"
+    },
+    {
+     "src": "sepper1996",
+     "loc": "p. 43"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

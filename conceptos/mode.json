@@ -1,0 +1,46 @@
+{
+ "id": "mode",
+ "label": {
+  "en": "Mode",
+  "es": "Modo"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Modes",
+   "latin": "modi",
+   "related": [
+    "fifth",
+    "tritone",
+    "musical-affects",
+    "counterpoint",
+    "diatonic-scale"
+   ],
+   "body": [
+    {
+     "en": "The last rule of composition keeps the whole piece and each voice within limits called modes (<a href='#ch-12-p11'>ch-12-p11</a>). Chapter XIII does not describe them, since practitioners already do; it explains their origin. Modes exist because the octave is not divided into equal degrees — now a tone, now a semitone — and because of the fifth, the most pleasing consonance, for whose sake every piece seems to be composed (<a href='#ch-13-p1'>ch-13-p1</a>).",
+     "es": "La última regla de composición mantiene toda la pieza y cada voz dentro de unos límites llamados modos (<a href='#ch-12-p11'>ch-12-p11</a>). El capítulo XIII no los describe, porque ya lo hacen los prácticos; explica su origen. Los modos existen porque la octava no se divide en grados iguales —ahora un tono, ahora un semitono— y por la quinta, la consonancia más grata, por cuya causa parece componerse toda pieza (<a href='#ch-13-p1'>ch-13-p1</a>)."
+    },
+    {
+     "en": "The count is arithmetical: the octave can be divided into degrees in only seven ways, and each can be divided by a fifth in two ways, except two in which a false fifth replaces the fifth; so there are twelve modes, four of them less elegant because a tritone lies in their fifths (<a href='#ch-13-p1'>ch-13-p1</a>). Each mode has three principal terms on which pieces begin and end. Modes are so called both because they restrain the piece from wandering to excess and because they can contain pieces that affect the mind differently, depending on where major and minor thirds and the degrees fall (<a href='#ch-13-p2'>ch-13-p2</a>).",
+     "es": "La cuenta es aritmética: la octava solo puede dividirse en grados de siete maneras, y cada una puede dividirse por una quinta de dos maneras, salvo dos en las que una quinta falsa ocupa el lugar de la quinta; hay, pues, doce modos, cuatro de ellos menos elegantes porque hay un tritono en sus quintas (<a href='#ch-13-p1'>ch-13-p1</a>). Cada modo tiene tres términos principales en los que las piezas empiezan y terminan. Se llaman modos porque contienen la pieza para que no divague hasta el exceso y porque pueden albergar piezas que afectan al ánimo de modo distinto, según dónde caigan las terceras mayores y menores y los grados (<a href='#ch-13-p2'>ch-13-p2</a>)."
+    },
+    {
+     "en": "Here Descartes stops: a treatise on how each motion of the mind is excited by degrees, consonances and times would exceed a compendium (<a href='#ch-13-p2'>ch-13-p2</a>). Sepper reads this passage as a sign that the book sets down principles, not a complete theory.",
+     "es": "Aquí se detiene Descartes: un tratado sobre cómo se excita cada movimiento del ánimo por grados, consonancias y tiempos excedería un compendio (<a href='#ch-13-p2'>ch-13-p2</a>). Sepper lee este pasaje como señal de que el libro fija principios, no una teoría completa."
+    }
+   ],
+   "refs": [
+    {
+     "src": "sepper1996",
+     "loc": "p. 46"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

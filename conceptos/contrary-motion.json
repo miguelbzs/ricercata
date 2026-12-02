@@ -1,0 +1,39 @@
+{
+ "id": "contrary-motion",
+ "label": {
+  "en": "Contrary motion",
+  "es": "Movimiento contrario"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "contrary motions",
+   "latin": "motus contrarii",
+   "related": [
+    "counterpoint",
+    "voice-parts",
+    "sensory-pleasure"
+   ],
+   "body": [
+    {
+     "en": "The third rule asks that the parts move in contrary motion as much as possible, for variety: the motion of each voice is then distinguished from the other’s, and each consonance from those near it; and that all voices move more often by degrees than by leaps (<a href='#ch-12-p8'>ch-12-p8</a>). The rule shapes the roles of the parts: the contratenor exists only to bring variety by moving against the tenor (<a href='#ch-12-p15'>ch-12-p15</a>), and the superius frequently meets the bass in contrary motion (<a href='#ch-12-p16'>ch-12-p16</a>).",
+     "es": "La tercera regla pide que las partes se muevan en movimiento contrario tanto como sea posible, por la variedad: así se distingue el movimiento de cada voz del de la otra, y cada consonancia de las cercanas; y que todas las voces se muevan más a menudo por grados que por saltos (<a href='#ch-12-p8'>ch-12-p8</a>). La regla da forma al papel de las partes: el contratenor existe solo para aportar variedad moviéndose contra el tenor (<a href='#ch-12-p15'>ch-12-p15</a>), y el superius se encuentra a menudo con el bajo por movimiento contrario (<a href='#ch-12-p16'>ch-12-p16</a>)."
+    },
+    {
+     "fig": "motions",
+     "cap": {
+      "en": "Contrary motion: the interval changes (fifth, octave, tenth) and each voice stays distinct.",
+      "es": "Movimiento contrario: el intervalo cambia (quinta, octava, décima) y cada voz se distingue."
+     }
+    }
+   ],
+   "refs": [
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "cadence",
+ "label": {
+  "en": "Cadence",
+  "es": "Cadencia"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Cadences",
+   "latin": "cadentiae",
+   "related": [
+    "expectation",
+    "unison",
+    "counterpoint",
+    "imitation"
+   ],
+   "body": [
+    {
+     "en": "The fifth rule: at the end of each piece the ear should be so satisfied that it expects nothing more. This is done by certain orders of tones that always end on a most perfect consonance, which musicians call cadences; Zarlino has listed all their species (<a href='#ch-12-p10'>ch-12-p10</a>). Cadences use dissonance before the final consonance because what has been expected longer pleases more, and after a dissonance the sound rests better in a perfect consonance or unison (<a href='#ch-12-p20'>ch-12-p20</a>).",
+     "es": "La quinta regla: al final de cada pieza el oído debe quedar tan satisfecho que no espere nada más. Se consigue con ciertos órdenes de tonos que terminan siempre en una consonancia perfectísima, que los músicos llaman cadencias; Zarlino ha enumerado todas sus especies (<a href='#ch-12-p10'>ch-12-p10</a>). Las cadencias usan disonancia antes de la consonancia final porque lo que se ha esperado más tiempo agrada más, y tras una disonancia el sonido descansa mejor en una consonancia perfecta o en el unísono (<a href='#ch-12-p20'>ch-12-p20</a>)."
+    },
+    {
+     "en": "The ending is better on an octave than a fifth, and best on a unison: not because the fifth is less pleasant as a consonance, but because an ending seeks quiet, which is greater the smaller the difference between the sounds. The cadence also works in the middle of a piece, by being avoided — one part seems ready to rest while another goes on — and this is a figure of music like the figures of rhetoric (<a href='#ch-12-p21'>ch-12-p21</a>).",
+     "es": "Es mejor terminar en octava que en quinta, y mejor aún en unísono: no porque la quinta sea menos grata como consonancia, sino porque un final busca quietud, y la quietud es mayor cuanto menor es la diferencia entre los sonidos. La cadencia funciona también en medio de la pieza, evitándola: una parte parece querer descansar mientras otra sigue, y esto es una figura de la música como las figuras de la retórica (<a href='#ch-12-p21'>ch-12-p21</a>)."
+    }
+   ],
+   "refs": [
+    {
+     "src": "razcohen2025",
+     "loc": ""
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

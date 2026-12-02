@@ -1,0 +1,51 @@
+{
+ "id": "pitch-circle",
+ "label": {
+  "en": "The octave as a circle",
+  "es": "La octava como círculo"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "turn … into a Circle",
+   "latin": "in circulum",
+   "related": [
+    "octave",
+    "diatonic-scale",
+    "hexachord"
+   ],
+   "body": [
+    {
+     "en": "To show that all simple consonances lie within the octave, Descartes bends the segment CB — the space of one octave on the string — into a circle, joining B to C, and divides the circle as the line was divided (fig. 16; <a href='#ch-6-p10'>ch-6-p10</a>). Because a sound consonant with one term of the octave is consonant with the other, every arc that makes a consonance leaves a remainder that is also a consonance. Adding one or two whole turns gives the compound consonances (<a href='#ch-6-p13'>ch-6-p13</a>).",
+     "es": "Para mostrar que todas las consonancias simples caben en la octava, Descartes curva el segmento CB —el espacio de una octava en la cuerda— en un círculo, uniendo B con C, y lo divide como se dividió la línea (fig. 16; <a href='#ch-6-p10'>ch-6-p10</a>). Como un sonido consonante con un término de la octava lo es con el otro, todo arco que forma una consonancia deja un resto que también lo es. Sumando una o dos vueltas completas se obtienen las consonancias compuestas (<a href='#ch-6-p13'>ch-6-p13</a>)."
+    },
+    {
+     "fig": "pitch-circle",
+     "cap": {
+      "en": "The consonances on a circle in which equal ratios take equal angles (one turn = 2 : 1).",
+      "es": "Las consonancias en un círculo en el que razones iguales ocupan ángulos iguales (una vuelta = 2 : 1)."
+     }
+    },
+    {
+     "en": "The same device returns for the degrees (<a href='#ch-10-p7'>ch-10-p7</a>, figs. 22–23) and for the Hand of the practising musicians (<a href='#ch-10-p13'>ch-10-p13</a>, fig. 24). Muzzulini shows that in the first Latin editions equal intervals occupy equal sectors and the full octave is 360°, which amounts to a logarithmic representation of pitch; Descartes is the first to express the octave systematically as a full angle, and the early English edition — the one transcribed here — abandoned the diagrams’ inner symmetries. Wardhaugh argued that such accuracy presupposes logarithms; Royal, reviewing him, notes that the <i>Compendium</i> never mentions logarithms and proposes an equally plausible alternative.",
+     "es": "El mismo recurso vuelve para los grados (<a href='#ch-10-p7'>ch-10-p7</a>, figs. 22–23) y para la mano de los músicos prácticos (<a href='#ch-10-p13'>ch-10-p13</a>, fig. 24). Muzzulini muestra que en las primeras ediciones latinas los intervalos iguales ocupan sectores iguales y la octava completa son 360°, lo que equivale a una representación logarítmica de la altura; Descartes es el primero en expresar sistemáticamente la octava como un ángulo completo, y la primera edición inglesa —la que se transcribe aquí— abandonó las simetrías internas de los diagramas. Wardhaugh sostuvo que tal precisión presupone los logaritmos; Royal, en su reseña, recuerda que el <i>Compendium</i> nunca menciona los logaritmos y propone una alternativa igual de plausible."
+    }
+   ],
+   "refs": [
+    {
+     "src": "muzzulini2015",
+     "loc": "pp. 197–201"
+    },
+    {
+     "src": "royal2010",
+     "loc": ""
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

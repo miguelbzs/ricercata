@@ -1,0 +1,36 @@
+{
+ "id": "sixth",
+ "label": {
+  "en": "Sixths",
+  "es": "Sextas"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Sixth Major; Sixth Minor",
+   "latin": "sexta major; sexta minor",
+   "related": [
+    "third",
+    "octave",
+    "musical-affects"
+   ],
+   "body": [
+    {
+     "en": "The minor sixth is not in the First Figure; Descartes derives it from the octave by removing a major third (<a href='#ch-6-p5'>ch-6-p5</a>). In chapter IX each sixth takes the nature of a third: the major sixth proceeds from the major third, as do the major tenth and seventeenth, and the minor sixth from the minor third, whose nature and affections it borrows (<a href='#ch-9-p5'>ch-9-p5</a>, <a href='#ch-9-p6'>ch-9-p6</a>).",
+     "es": "La sexta menor no está en la primera figura; Descartes la obtiene de la octava quitándole una tercera mayor (<a href='#ch-6-p5'>ch-6-p5</a>). En el capítulo IX cada sexta toma la naturaleza de una tercera: la sexta mayor procede de la tercera mayor, como la décima y la decimoséptima mayores, y la sexta menor, de la tercera menor, cuya naturaleza y afecciones toma (<a href='#ch-9-p5'>ch-9-p5</a>, <a href='#ch-9-p6'>ch-9-p6</a>)."
+    },
+    {
+     "en": "Their character follows: the major sixth is brighter than the minor (<a href='#ch-9-p7'>ch-9-p7</a>). In composition each sixth has a natural goal: when moving from an imperfect to a perfect consonance, the major sixth goes to the octave and the minor sixth to the fifth, the nearest perfect consonance in each case (<a href='#ch-12-p9'>ch-12-p9</a>).",
+     "es": "De ahí su carácter: la sexta mayor es más luminosa que la menor (<a href='#ch-9-p7'>ch-9-p7</a>). En la composición cada sexta tiene una meta natural: al pasar de una consonancia imperfecta a una perfecta, la sexta mayor va a la octava y la sexta menor a la quinta, la consonancia perfecta más cercana en cada caso (<a href='#ch-12-p9'>ch-12-p9</a>)."
+    }
+   ],
+   "refs": [
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

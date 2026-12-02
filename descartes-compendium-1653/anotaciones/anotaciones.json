@@ -1,8 +1,8 @@
 {
  "book": "descartes-compendium-1653",
  "scope": {
-  "en": "Chapters I–IV",
-  "es": "Capítulos I–IV"
+  "en": "Chapters I–XIII",
+  "es": "Capítulos I–XIII"
  },
  "marks": [
   {
@@ -548,47 +548,1641 @@
    }
   },
   {
+   "concept": "unison",
+   "para": "ch-5-p1",
+   "quote": "an Unison is no Consonance",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "The unison is not a consonance…",
+    "es": "El unísono no es una consonancia…"
+   },
+   "term": "Unison"
+  },
+  {
+   "concept": "unison",
+   "para": "ch-5-p1",
+   "quote": "it bears the same relation to Consonances, that Unity doth to Numbers",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "…but stands to consonances as unity to numbers.",
+    "es": "…sino que es a las consonancias lo que la unidad a los números."
+   }
+  },
+  {
+   "concept": "pitch",
+   "para": "ch-5-p2",
+   "quote": "that which is the more Grave, is far the more Potent, and doth in a manner contain the other Term in it selfe",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The grave term is the more potent and contains the acute.",
+    "es": "El término grave es el más potente y contiene al agudo."
+   }
+  },
+  {
+   "concept": "sympathetic-resonance",
+   "para": "ch-5-p2",
+   "quote": "those strings, which are an Eighth, or Fifth more acute, tremble and resound of their own accord",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Lute strings an octave or fifth higher resound by themselves.",
+    "es": "Las cuerdas del laúd una octava o quinta más agudas resuenan solas."
+   },
+   "term": "tremble and resound of their own accord",
+   "figs": [
+    "13"
+   ]
+  },
+  {
+   "concept": "string-division",
+   "para": "ch-5-p2",
+   "quote": "the more Acute Termis to be found by the Division of the more Grave",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The acute term is found by dividing the grave.",
+    "es": "El término agudo se halla dividiendo el grave."
+   },
+   "term": "Division"
+  },
+  {
+   "concept": "proportion",
+   "para": "ch-5-p2",
+   "quote": "Which Division that it ought to be Arithmeticall, i. e. into equall parts, is consequent from what was before observed in the sixth Praeconsiderable",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Axiom 6 applied to pitch: the division is arithmetical.",
+    "es": "El axioma 6 aplicado a la altura: la división es aritmética."
+   }
+  },
+  {
+   "concept": "octave",
+   "para": "ch-5-p3",
+   "quote": "the first of all the Consonances, which is called an Eighth and Diapason",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Dividing by 2 gives the first consonance, the octave.",
+    "es": "Dividir por 2 da la primera consonancia, la octava."
+   },
+   "term": "Eighth"
+  },
+  {
+   "concept": "fifth",
+   "para": "ch-5-p3",
+   "quote": "two Consonances of the same kind, viz. a Twelfth, and a Fifth",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Dividing by 3 gives the twelfth and the fifth.",
+    "es": "Dividir por 3 da la duodécima y la quinta."
+   }
+  },
+  {
+   "concept": "string-division",
+   "para": "ch-5-p3",
+   "quote": "I can subdivide the line AB into 4, or 5, or 6 parts, but no further",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Divisions stop at six: beyond, the ear labours too much.",
+    "es": "Las divisiones se detienen en seis: más allá, el oído se esfuerza demasiado."
+   }
+  },
+  {
+   "concept": "string-division",
+   "para": "ch-5-p4",
+   "quote": "from the first Division doth arise only one Consonance: from the second, two: from the third, three",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Each division adds one more consonance (First Figure).",
+    "es": "Cada división añade una consonancia más (primera figura)."
+   }
+  },
+  {
+   "concept": "string-division",
+   "para": "ch-5-p5",
+   "quote": "",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "The First Figure: consonances read off the divisions by 2 to 6.",
+    "es": "La primera figura: consonancias leídas de las divisiones por 2 a 6."
+   },
+   "block": true
+  },
+  {
+   "concept": "octave",
+   "para": "ch-6-p1",
+   "quote": "an Eighth is the first of all Consonances, and that which is the least different from an Unison",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The octave is the first consonance, the least different from the unison.",
+    "es": "La octava es la primera consonancia, la menos diferente del unísono."
+   }
+  },
+  {
+   "concept": "sympathetic-resonance",
+   "para": "ch-6-p1",
+   "quote": "when blown with a breath stronger than ordinary, instantly yield a sound more Acute one Eighth",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Overblown pipes jump to the octave.",
+    "es": "Los tubos soplados con fuerza saltan a la octava."
+   }
+  },
+  {
+   "concept": "octave",
+   "para": "ch-6-p1",
+   "quote": "no sound which shall be consonant to one Term of an Eighth, can be dissonant to any other Term of the same Eighth",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Octave equivalence.",
+    "es": "Equivalencia de octava."
+   }
+  },
+  {
+   "concept": "octave",
+   "para": "ch-6-p2",
+   "quote": "it is the greatest of all Consonances, that is, that all other Consonances are contained therein",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The octave contains all other consonances.",
+    "es": "La octava contiene todas las demás consonancias."
+   },
+   "figs": [
+    "14"
+   ]
+  },
+  {
+   "concept": "octave",
+   "para": "ch-6-p2",
+   "quote": "is therefore the only Consonance which is capable of Gemination, or Doubling",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Only the octave can be doubled within the first six numbers.",
+    "es": "Solo la octava puede duplicarse dentro de los seis primeros números."
+   }
+  },
+  {
+   "concept": "compound-interval",
+   "para": "ch-6-p3",
+   "quote": "there are but three Species: one is Simple: another Compound of a Simple and an Eighth: a third composed of a simple and 2. Eighths",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Three species: simple, and compounded with one or two octaves.",
+    "es": "Tres especies: simple y compuesta con una o dos octavas."
+   },
+   "term": "Compound"
+  },
+  {
+   "concept": "compound-interval",
+   "para": "ch-6-p4",
+   "quote": "",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "The Second Figure: all consonances, simple and compound, in order of perfection.",
+    "es": "La segunda figura: todas las consonancias, simples y compuestas, por orden de perfección."
+   },
+   "block": true
+  },
+  {
+   "concept": "sixth",
+   "para": "ch-6-p5",
+   "quote": "from which if a Ditone be cut off, the remainder will be a Sixth Minor",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "The minor sixth: an octave minus a major third.",
+    "es": "La sexta menor: una octava menos una tercera mayor."
+   },
+   "term": "Sixth Minor"
+  },
+  {
+   "concept": "string-division",
+   "para": "ch-6-p7",
+   "quote": "that Division of an Eighth, from which all Consonances arise, ought to be Arithmeticall, or into equall parts",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The octave itself is divided arithmetically, at D.",
+    "es": "La propia octava se divide aritméticamente, en D."
+   },
+   "figs": [
+    "15"
+   ]
+  },
+  {
+   "concept": "consonance-generation",
+   "para": "ch-6-p7",
+   "quote": "the Consonance properly arising from the Division, is between the Terms AC, AD, which is a Fifth; not betwixt AD, AB, which is a Fourth",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The fifth arises properly; the fourth is a remainder.",
+    "es": "La quinta nace propiamente; la cuarta es un resto."
+   }
+  },
+  {
+   "concept": "fourth",
+   "para": "ch-6-p7",
+   "quote": "generates a Consonance by accident",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "The fourth: a consonance by accident.",
+    "es": "La cuarta: consonancia por accidente."
+   }
+  },
+  {
+   "concept": "third",
+   "para": "ch-6-p8",
+   "quote": "from whence a Ditone would be directly generated",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Halving CD generates the major third directly.",
+    "es": "Partir CD genera directamente la tercera mayor."
+   },
+   "term": "Ditone"
+  },
+  {
+   "concept": "whole-tone",
+   "para": "ch-6-p8",
+   "quote": "then would from thence arise a greater Tone, and by accident a lesser Tone, and the Semitones",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "A further division gives the tones and semitones.",
+    "es": "Una división más da los tonos y los semitonos."
+   }
+  },
+  {
+   "concept": "consonance-generation",
+   "para": "ch-6-p9",
+   "quote": "only a Fifth and a Ditone are generated from the Division of an Eighth properly, and all other Consonances by Accident",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Fifth and major third per se; the rest per accidens.",
+    "es": "Quinta y tercera mayor per se; el resto per accidens."
+   },
+   "term": "by Accident"
+  },
+  {
+   "concept": "sympathetic-resonance",
+   "para": "ch-6-p9",
+   "quote": "the force of that sound will strike all the other strings which shall be more Acute in any kind of Fifth or Ditone",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Strings a fifth or major third above resound; a fourth above does not.",
+    "es": "Resuenan las cuerdas una quinta o tercera mayor arriba; una cuarta, no."
+   }
+  },
+  {
+   "concept": "pitch-circle",
+   "para": "ch-6-p10",
+   "quote": "if we shall turn CB, the halfe of AB, which contains an Eighth, into a Circle",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "The octave bent into a circle (fig. 16).",
+    "es": "La octava curvada en un círculo (fig. 16)."
+   },
+   "term": "into a Circle",
+   "figs": [
+    "16"
+   ]
+  },
+  {
+   "concept": "octave",
+   "para": "ch-6-p13",
+   "quote": "how rightly an Eighth is named Diapason, because it comprehends in it selfe all the intervalls of other Consonances",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Diapason: “through all”.",
+    "es": "Diapasón: «a través de todas»."
+   },
+   "term": "Diapason"
+  },
+  {
+   "concept": "consonance-generation",
+   "para": "ch-6-p14",
+   "quote": "that there are only three Consonances per se",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Three kinds of consonance; only three per se.",
+    "es": "Tres clases de consonancia; solo tres per se."
+   },
+   "term": "per se"
+  },
+  {
+   "concept": "five-limit",
+   "para": "ch-6-p14",
+   "quote": "there are only three sonorous Numbers, 2, 3, and 5",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Only 2, 3 and 5 are sonorous numbers.",
+    "es": "Solo 2, 3 y 5 son números sonoros."
+   },
+   "term": "sonorous Numbers"
+  },
+  {
+   "concept": "fourth",
+   "para": "ch-6-p14",
+   "quote": "a certain Monster, or difficient and imperfect Product of an Eighth",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "The fourth as a “monster” of the octave.",
+    "es": "La cuarta como «monstruo» de la octava."
+   }
+  },
+  {
+   "concept": "fifth",
+   "para": "ch-7-p1",
+   "quote": "it is the prime and ruling Consonance in all Tunes; as also from it do the Modes proceed",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The fifth rules every piece; the modes come from it.",
+    "es": "La quinta rige toda pieza; de ella vienen los modos."
+   }
+  },
+  {
+   "concept": "fifth",
+   "para": "ch-7-p1",
+   "quote": "resounds in the ears not so sharply as a Ditone, nor so languid as a Diapason, but the most pleasant of all others",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The middle of the three per se consonances: the most pleasant.",
+    "es": "La media de las tres consonancias per se: la más grata."
+   }
+  },
+  {
+   "concept": "sensory-pleasure",
+   "para": "ch-7-p1",
+   "quote": "that Variety was necessary to Delectation",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Axiom 8: variety keeps music from using fifths alone.",
+    "es": "Axioma 8: la variedad impide usar solo quintas."
+   }
+  },
+  {
+   "concept": "unison",
+   "para": "ch-7-p3",
+   "quote": "because it comprehends an Unison in it selfe, and so those two voyces resound in the eare as one",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "The octave contains a unison: its voices sound as one.",
+    "es": "La octava contiene un unísono: sus voces suenan como una."
+   }
+  },
+  {
+   "concept": "fifth",
+   "para": "ch-7-p3",
+   "quote": "we should be sooner weary if we were constantly fed with Sugar, and Sweat-meats, than if with bread alone",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Sugar tires sooner than bread.",
+    "es": "El azúcar cansa antes que el pan."
+   }
+  },
+  {
+   "concept": "fourth",
+   "para": "ch-8-p1",
+   "quote": "THis, of all Consonances, is the most unhappy",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The most unhappy consonance…",
+    "es": "La consonancia más desdichada…"
+   }
+  },
+  {
+   "concept": "fourth",
+   "para": "ch-8-p1",
+   "quote": "it may be called the shadow of a Fifth, which perpetually accompanies it",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "…the shadow of the fifth.",
+    "es": "…la sombra de la quinta."
+   },
+   "term": "shadow of a Fifth",
+   "figs": [
+    "17"
+   ]
+  },
+  {
+   "concept": "fourth",
+   "para": "ch-8-p1",
+   "quote": "why a Fourth cannot be set in Tunes, primarily, and per se, i. e. betwixt a Basse and another part",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "No fourth against the bass.",
+    "es": "Ninguna cuarta contra el bajo."
+   }
+  },
+  {
+   "concept": "compound-interval",
+   "para": "ch-9-p1",
+   "quote": "the Perfection of any Consonance is not to be desumed precisely, from the same, while it is Simple; but also from all the Compounds thereof",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Perfection is judged with the compounds.",
+    "es": "La perfección se juzga con los compuestos."
+   }
+  },
+  {
+   "concept": "third",
+   "para": "ch-9-p1",
+   "quote": "THat a Ditone is, by many degrees, more perfect than a Fourth",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The major third is more perfect than the fourth.",
+    "es": "La tercera mayor es más perfecta que la cuarta."
+   }
+  },
+  {
+   "concept": "consonance-perfection",
+   "para": "ch-9-p2",
+   "quote": "this Third doth consist in a multiplyed Proportion, but the First in a super-particular",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Multiple proportions are the most perfect.",
+    "es": "Las proporciones múltiples son las más perfectas."
+   },
+   "term": "multiplyed Proportion"
+  },
+  {
+   "concept": "sympathetic-resonance",
+   "para": "ch-9-p2",
+   "quote": "makes, in the strings of a Lute, a Tremulation perceptible even by the sight",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "The seventeenth makes a visible trembling.",
+    "es": "La decimoséptima produce un temblor visible."
+   }
+  },
+  {
+   "concept": "consonance-perfection",
+   "para": "ch-9-p3",
+   "quote": "betweene AB and CD, than, for Example, betweene CF and CD",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Measuring one sound by another: no remainder is easier.",
+    "es": "Medir un sonido con otro: sin resto es más fácil."
+   },
+   "figs": [
+    "18"
+   ]
+  },
+  {
+   "concept": "consonance-perfection",
+   "para": "ch-9-p3",
+   "quote": "if any say that a sound doth strike the ears with many percussions or verberations",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "The same argument in terms of pulses: coincidence.",
+    "es": "El mismo argumento en términos de pulsos: coincidencia."
+   },
+   "term": "percussions or verberations"
+  },
+  {
+   "concept": "third",
+   "para": "ch-9-p4",
+   "quote": "A Third Minor ariseth from a Ditone, as a Fourth from a Fifth",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "The minor third derives from the major.",
+    "es": "La tercera menor deriva de la mayor."
+   },
+   "term": "Third Minor"
+  },
+  {
+   "concept": "third",
+   "para": "ch-9-p4",
+   "quote": "even necessary, in order to the variation of a Fifth",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Needed to vary the fifth.",
+    "es": "Necesaria para variar la quinta."
+   }
+  },
+  {
+   "concept": "sixth",
+   "para": "ch-9-p5",
+   "quote": "A Sixth Major proceeds from a Ditone, and by the same reason participateth the nature thereof",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "The major sixth shares the nature of the major third.",
+    "es": "La sexta mayor comparte la naturaleza de la tercera mayor."
+   },
+   "term": "Sixth Major"
+  },
+  {
+   "concept": "fourth",
+   "para": "ch-9-p5",
+   "quote": "the same is not unprofitable in composition",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Among upper voices the fourth is useful.",
+    "es": "Entre voces superiores la cuarta es útil."
+   }
+  },
+  {
+   "concept": "sixth",
+   "para": "ch-9-p6",
+   "quote": "A Sixth Minor proceeds from a Third Minor",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "The minor sixth shares the nature of the minor third.",
+    "es": "La sexta menor comparte la naturaleza de la tercera menor."
+   }
+  },
+  {
+   "concept": "musical-affects",
+   "para": "ch-9-p7",
+   "quote": "a Ditone and Sixth Major are more gratefull, more sprightfull, and exhilarating than a Third and Sixth Minor",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Major intervals are more cheerful than minor.",
+    "es": "Los intervalos mayores son más alegres que los menores."
+   }
+  },
+  {
+   "concept": "consonance-generation",
+   "para": "ch-9-p7",
+   "quote": "a Third Minor is generated from a Ditone only by Accident, but a Sixth Major per se",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "The reason: generated per se or by accident.",
+    "es": "La razón: generadas per se o por accidente."
+   }
+  },
+  {
+   "concept": "degree",
+   "para": "ch-10-p1",
+   "quote": "FOr two causes chiefly are Degrees required in Musick",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Two reasons for degrees.",
+    "es": "Dos razones de los grados."
+   },
+   "term": "Degrees"
+  },
+  {
+   "concept": "degree",
+   "para": "ch-10-p2",
+   "quote": "there can be only Four kinds of Degrees",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Four degrees, from the inequality of consonances.",
+    "es": "Cuatro grados, de la desigualdad de las consonancias."
+   }
+  },
+  {
+   "concept": "whole-tone",
+   "para": "ch-10-p2",
+   "quote": "the two first Tones whereof are called Major and Minor, and the two last are called Semitones, Major and Minor",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Major and minor tone; major and minor semitone.",
+    "es": "Tono mayor y menor; semitono mayor y menor."
+   },
+   "term": "Tones"
+  },
+  {
+   "concept": "degree",
+   "para": "ch-10-p3",
+   "quote": "the sound of one Voyce ought to keepe Consonance with the immediately praecedent sound of the other voyce",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Successive sounds of different voices should stay consonant.",
+    "es": "Los sonidos sucesivos de voces distintas deben seguir siendo consonantes."
+   },
+   "figs": [
+    "19"
+   ]
+  },
+  {
+   "concept": "degree",
+   "para": "ch-10-p4",
+   "quote": "those Degrees shall only be accounted Legitimate, into which the Consonances are immediately divided",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Legitimate degrees divide consonances directly.",
+    "es": "Los grados legítimos dividen directamente las consonancias."
+   }
+  },
+  {
+   "concept": "diatonic-scale",
+   "para": "ch-10-p5",
+   "quote": "the whole Eighth doth consist of three Tones major, two Tones minor, and two Semitones majora",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Octave = 3 major tones + 2 minor tones + 2 major semitones.",
+    "es": "Octava = 3 tonos mayores + 2 tonos menores + 2 semitonos mayores."
+   }
+  },
+  {
+   "concept": "semitone",
+   "para": "ch-10-p5",
+   "quote": "a Semitone minus is excluded, because it doth not immediately divide Consonances, but only a Tone minor",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The minor semitone is excluded.",
+    "es": "Se excluye el semitono menor."
+   },
+   "term": "Semitone minus"
+  },
+  {
    "concept": "pitch",
    "para": "ch-10-p6",
    "quote": "by how much the more Acute a sound is, by so much the more strongly doth it strike the eares",
    "kind": "proposition",
    "style": "info",
    "note": {
-    "en": "Later: acute sounds strike the ear more strongly.",
-    "es": "Más adelante: los sonidos agudos hieren el oído con más fuerza."
-   }
-  },
-  {
-   "concept": "consonance",
-   "para": "ch-5-p1",
-   "quote": "an Unison is no Consonance",
-   "kind": "proposition",
-   "style": "info",
-   "note": {
-    "en": "Chapter V begins: the unison is not a consonance.",
-    "es": "Comienza el capítulo V: el unísono no es consonancia."
+    "en": "Acute sounds strike the ear more strongly.",
+    "es": "Los sonidos agudos hieren el oído con más fuerza."
    }
   },
   {
    "concept": "degree",
-   "para": "ch-10-p1",
-   "quote": "two causes chiefly are Degrees required in Musick",
+   "para": "ch-10-p6",
+   "quote": "Degrees are nothing elss but a certaine medium, interposed betweene the Terms of Consonances, for the moderation of their inequality",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Degrees moderate the inequality of effort.",
+    "es": "Los grados moderan la desigualdad de esfuerzo."
+   },
+   "figs": [
+    "21"
+   ]
+  },
+  {
+   "concept": "expectation",
+   "para": "ch-10-p6",
+   "quote": "it leaves the Hearing unsatisfied, untill it shall have arrived at a Second",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "One degree leaves the ear waiting for a consonance.",
+    "es": "Un grado deja al oído esperando una consonancia."
+   }
+  },
+  {
+   "concept": "syntonic-comma",
+   "para": "ch-10-p7",
+   "quote": "which may be the difference betwixt a Tone major and a Tone minor, which we nominate a Schism",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "The schism: major tone minus minor tone.",
+    "es": "El cisma: tono mayor menos tono menor."
+   },
+   "term": "Schism"
+  },
+  {
+   "concept": "pitch-circle",
+   "para": "ch-10-p7",
+   "quote": "where we have turned the whole space of an Eighth into a Circle",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "The degrees on the circle (figs. 22–23).",
+    "es": "Los grados en el círculo (figs. 22–23)."
+   },
+   "figs": [
+    "22",
+    "23"
+   ]
+  },
+  {
+   "concept": "syntonic-comma",
+   "para": "ch-10-p8",
+   "quote": "Two are in some sort moveable",
    "kind": "proposition",
    "style": "info",
    "note": {
-    "en": "Chapter X: why degrees are needed.",
-    "es": "Capítulo X: por qué se necesitan los grados."
+    "en": "Two intervals are movable.",
+    "es": "Dos intervalos son movibles."
+   }
+  },
+  {
+   "concept": "syntonic-comma",
+   "para": "ch-10-p10",
+   "quote": "if it respect 288, it may seeme to bee 480, but if it respect 405, then it may seeme to bee 486",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "G sung as 480 or 486.",
+    "es": "G cantado como 480 o 486."
+   }
+  },
+  {
+   "concept": "syntonic-comma",
+   "para": "ch-10-p11",
+   "quote": "we will change the Terme D, and 320 shall be in the place of 324",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "D lowered by a schism: 320 for 324.",
+    "es": "D bajado un cisma: 320 por 324."
+   }
+  },
+  {
+   "concept": "diatonic-scale",
+   "para": "ch-10-p12",
+   "quote": "all the spaces, through which one voyce solitary may bee moved, are contained in the First Figure",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "All melodic steps are in the first figure.",
+    "es": "Todos los pasos melódicos están en la primera figura."
+   }
+  },
+  {
+   "concept": "hexachord",
+   "para": "ch-10-p13",
+   "quote": "that Order of Tones, which practicall Musicians call the Hand, doth contain all the Modes, by which Degrees may be ordained",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The Hand contains every arrangement of degrees.",
+    "es": "La mano contiene toda ordenación de grados."
+   },
+   "term": "the Hand",
+   "figs": [
+    "24"
+   ]
+  },
+  {
+   "concept": "hexachord",
+   "para": "ch-10-p16",
+   "quote": "wee can begin Divisions from onely two places of the whole Eighth",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Only two starting places: by b or by ♮.",
+    "es": "Solo dos lugares de partida: por b o por ♮."
+   }
+  },
+  {
+   "concept": "hexachord",
+   "para": "ch-10-p17",
+   "quote": "six only Voyces were found out to expresse them; viz. ut, re, mi, fa, sol, la",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Six syllables for five natural intervals.",
+    "es": "Seis sílabas para cinco intervalos naturales."
+   },
+   "term": "ut, re, mi, fa, sol, la"
+  },
+  {
+   "concept": "whole-tone",
+   "para": "ch-10-p18",
+   "quote": "from ut to re, is alwayes a Tone minor; from re to mi, a Tone major",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The fixed steps of the hexachord.",
+    "es": "Los pasos fijos del hexacordo."
+   }
+  },
+  {
+   "concept": "semitone",
+   "para": "ch-10-p18",
+   "quote": "from mi to fa, alwayes a Semitone majus",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "mi–fa is always the major semitone.",
+    "es": "mi–fa es siempre el semitono mayor."
+   }
+  },
+  {
+   "concept": "hexachord",
+   "para": "ch-10-p19",
+   "quote": "there can be only two Kinds of an Artificiall Voyce, viz. b and ♯",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Two artificial voices: b soft and ♮ hard.",
+    "es": "Dos voces artificiales: b blando y ♮ duro."
+   }
+  },
+  {
+   "concept": "hexachord",
+   "para": "ch-10-p21",
+   "quote": "how changes may bee made from one voyce to another, viz. by Terms common to two voyces",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Mutation through common terms; the voices a fifth apart.",
+    "es": "Mutación por términos comunes; las voces a una quinta."
+   }
+  },
+  {
+   "concept": "tritone",
+   "para": "ch-10-p21",
+   "quote": "because it divides an Eighth into a Tritone and a Fifth false, and is therefore lesse sweet than b Soft",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Why ♮ is less sweet than b.",
+    "es": "Por qué ♮ es menos dulce que b."
+   }
+  },
+  {
+   "concept": "hexachord",
+   "para": "ch-10-p24",
+   "quote": "the Tune would not be the same it was in the beginning, since therein would remaine no Term unchanged",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "No more than three orders.",
+    "es": "No más de tres órdenes."
+   },
+   "figs": [
+    "25"
+   ]
+  },
+  {
+   "concept": "semitone",
+   "para": "ch-10-p24",
+   "quote": "they doe not constitute whole Orders, as b Soft, or ♯, but consist only in one Terme, which they elevate (as I conceive) by one Semitone minus",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Dieses raise one note by a minor semitone.",
+    "es": "Las diesis elevan una nota un semitono menor."
+   },
+   "term": "Semitone minus"
+  },
+  {
+   "concept": "hexachord",
+   "para": "ch-10-p25",
+   "quote": "therefore is it better and more commodious to use divers Notes, than the same towards an Acute part, and towards a Grave part",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Why six syllables, not four.",
+    "es": "Por qué seis sílabas y no cuatro."
+   }
+  },
+  {
+   "concept": "staff-notation",
+   "para": "ch-10-p26",
+   "quote": "Practitioners describe Musick betweene five lines",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "The five-line staff…",
+    "es": "El pentagrama de cinco líneas…"
+   },
+   "term": "five lines",
+   "figs": [
+    "26"
+   ]
+  },
+  {
+   "concept": "staff-notation",
+   "para": "ch-10-p26",
+   "quote": "therefore are there three other Marks found out",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "…and the three clefs.",
+    "es": "…y las tres claves."
+   }
+  },
+  {
+   "concept": "compound-interval",
+   "para": "ch-10-p28",
+   "quote": "they divide three Eights, within which all Consonances are included",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Three octaves contain all consonances.",
+    "es": "Tres octavas contienen todas las consonancias."
+   }
+  },
+  {
+   "concept": "staff-notation",
+   "para": "ch-10-p32",
+   "quote": "the sounds of these Notes hold the same proportion one to another, as the numbers apposed on the same Chords",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Each line carries its string number.",
+    "es": "Cada línea lleva su número de cuerda."
+   }
+  },
+  {
+   "concept": "staff-notation",
+   "para": "ch-10-p33",
+   "quote": "here we have ordered 4 degrees of Parts",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Clefs of the four parts (figs. 27–28).",
+    "es": "Claves de las cuatro partes (figs. 27–28)."
+   },
+   "figs": [
+    "27",
+    "28"
+   ]
+  },
+  {
+   "concept": "staff-notation",
+   "para": "ch-10-p34",
+   "quote": "then are those to be explicated by other Numbers",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Altered notes need other numbers.",
+    "es": "Las notas alteradas necesitan otros números."
    }
   },
   {
    "concept": "dissonance",
    "para": "ch-11-p1",
-   "quote": "are called Dissonances",
+   "quote": "ALL other Intervalls, except those of which wee have now spoken, are called Dissonances",
    "kind": "definition",
    "style": "info",
    "note": {
-    "en": "Chapter XI: all other intervals.",
-    "es": "Capítulo XI: todos los demás intervalos."
+    "en": "All other intervals are dissonances.",
+    "es": "Todos los demás intervalos son disonancias."
+   },
+   "term": "Dissonances"
+  },
+  {
+   "concept": "dissonance",
+   "para": "ch-11-p2",
+   "quote": "Of these there are three kinds",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Three kinds of dissonance.",
+    "es": "Tres clases de disonancia."
+   }
+  },
+  {
+   "concept": "compound-interval",
+   "para": "ch-11-p3",
+   "quote": "Ninths are nothing else but Degrees compounded of an Eighth",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Ninths: degrees plus an octave.",
+    "es": "Novenas: grados más una octava."
+   }
+  },
+  {
+   "concept": "dissonance",
+   "para": "ch-11-p3",
+   "quote": "Sevenths nothing but the residue of an Eighth, from which one Degree is detracted",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Sevenths: an octave minus a degree.",
+    "es": "Séptimas: una octava menos un grado."
+   }
+  },
+  {
+   "concept": "degree",
+   "para": "ch-11-p5",
+   "quote": "which cannot be performed by Sevenths or Ninths",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Why sevenths and ninths are not melodic steps.",
+    "es": "Por qué séptimas y novenas no son pasos melódicos."
+   }
+  },
+  {
+   "concept": "syntonic-comma",
+   "para": "ch-11-p6",
+   "quote": "In the Second Genus of Dissonances do consist a Third minor, and a Fifth Deficient by one Schisme",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Consonances spoiled by a schism.",
+    "es": "Consonancias alteradas por un cisma."
+   }
+  },
+  {
+   "concept": "syntonic-comma",
+   "para": "ch-11-p7",
+   "quote": "therefore doe they borrow sweetnesse of those Consonances, to which they are nearest",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "They borrow sweetness from the nearest consonance.",
+    "es": "Toman la dulzura de la consonancia más cercana."
+   }
+  },
+  {
+   "concept": "tritone",
+   "para": "ch-11-p8",
+   "quote": "In the Third Genus are contained, a Tritone, and a Fifth false",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Tritone and false fifth.",
+    "es": "Tritono y quinta falsa."
+   },
+   "term": "Tritone"
+  },
+  {
+   "concept": "tritone",
+   "para": "ch-11-p9",
+   "quote": "these last Dissonances ought to be avoided in relation",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Avoided even in relation…",
+    "es": "Se evitan incluso en relación…"
+   }
+  },
+  {
+   "concept": "diminution",
+   "para": "ch-11-p9",
+   "quote": "in very diminute Musick and such as is sung swiftly, the hearing is too much imployed to take notice of the defects of such Dissonances",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "…except in fast, diminished music.",
+    "es": "…salvo en la música rápida y disminuida."
+   }
+  },
+  {
+   "concept": "five-limit",
+   "para": "ch-11-p10",
+   "quote": "all the Variety of sounds, as to Grave and Acute, doth arise in Musick onely from these Numbers 2, 3, and 5",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "All pitch variety from 2, 3 and 5.",
+    "es": "Toda la variedad de altura, de 2, 3 y 5."
+   }
+  },
+  {
+   "concept": "counterpoint",
+   "para": "ch-12-p1",
+   "quote": "we may, without any great errour or soloecism, compose Musick, if we observe these 3 axioms",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Three axioms of composition.",
+    "es": "Tres axiomas de composición."
+   },
+   "term": "3 axioms"
+  },
+  {
+   "concept": "fourth",
+   "para": "ch-12-p2",
+   "quote": "except a Fourth, which lowest ought not to be heard, i.e. against a Basse",
+   "kind": "axiom",
+   "style": "info",
+   "note": {
+    "en": "Axiom 1: any consonance, except a fourth against the bass.",
+    "es": "Axioma 1: cualquier consonancia, salvo una cuarta contra el bajo."
+   }
+  },
+  {
+   "concept": "degree",
+   "para": "ch-12-p3",
+   "quote": "That the same voice be moved successively, only by Degrees, or Consonances",
+   "kind": "axiom",
+   "style": "info",
+   "note": {
+    "en": "Axiom 2: a voice moves by degrees or consonances.",
+    "es": "Axioma 2: una voz se mueve por grados o consonancias."
+   }
+  },
+  {
+   "concept": "tritone",
+   "para": "ch-12-p4",
+   "quote": "That we admit not a Tritone, or Fifth false, no not so much as in relation",
+   "kind": "axiom",
+   "style": "info",
+   "note": {
+    "en": "Axiom 3: no tritone, even in relation.",
+    "es": "Axioma 3: ningún tritono, ni siquiera en relación."
+   }
+  },
+  {
+   "concept": "counterpoint",
+   "para": "ch-12-p6",
+   "quote": "That wee begin from some one of the most perfect Consonances",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Rule 1: begin perfect, or after a rest.",
+    "es": "Regla 1: empezar perfecto, o tras un silencio."
+   }
+  },
+  {
+   "concept": "sensory-pleasure",
+   "para": "ch-12-p6",
+   "quote": "the novelty thereof doth by a kind of potent charm, conjure us to attention",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Novelty commands attention.",
+    "es": "La novedad atrae la atención."
+   }
+  },
+  {
+   "concept": "parallel-fifths",
+   "para": "ch-12-p7",
+   "quote": "That two Eights, or two Fifths never immediately succeed each other",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Rule 2: no consecutive octaves or fifths.",
+    "es": "Regla 2: ni octavas ni quintas seguidas."
+   },
+   "term": "two Eights, or two Fifths"
+  },
+  {
+   "concept": "expectation",
+   "para": "ch-12-p7",
+   "quote": "a desire encreased of expecting a more perfect Consonance",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Imperfect consonances keep desire alive.",
+    "es": "Las consonancias imperfectas mantienen vivo el deseo."
+   }
+  },
+  {
+   "concept": "contrary-motion",
+   "para": "ch-12-p8",
+   "quote": "so much as possible, the parts goe on in contrary motions, in order to the greater variety",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Rule 3: contrary motion, for variety.",
+    "es": "Regla 3: movimiento contrario, por variedad."
+   },
+   "term": "contrary motions"
+  },
+  {
+   "concept": "contrary-motion",
+   "para": "ch-12-p8",
+   "quote": "that all the voyces be moved oftner by Degrees, than by leaps",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Steps rather than leaps.",
+    "es": "Grados antes que saltos."
+   }
+  },
+  {
+   "concept": "expectation",
+   "para": "ch-12-p9",
+   "quote": "the eares are induced to expect a more perfect one",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Rule 4: go to the nearest perfect consonance, which the ear expects.",
+    "es": "Regla 4: ir a la consonancia perfecta más cercana, la que espera el oído."
+   },
+   "term": "expect"
+  },
+  {
+   "concept": "sixth",
+   "para": "ch-12-p9",
+   "quote": "from a Sixth major to an Eighth, from a Sixth minor to a Fifth",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Major sixth → octave; minor sixth → fifth.",
+    "es": "Sexta mayor → octava; sexta menor → quinta."
+   }
+  },
+  {
+   "concept": "cadence",
+   "para": "ch-12-p10",
+   "quote": "which Orders Musicians call Cadences",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Rule 5: end with a cadence.",
+    "es": "Regla 5: terminar con una cadencia."
+   },
+   "term": "Cadences"
+  },
+  {
+   "concept": "counterpoint",
+   "para": "ch-12-p10",
+   "quote": "we believe that more and more plausible ones, may be deduced from our Fundaments",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Zarlino's rules, better founded.",
+    "es": "Las reglas de Zarlino, mejor fundadas."
+   }
+  },
+  {
+   "concept": "mode",
+   "para": "ch-12-p11",
+   "quote": "which are called Modes, of which anon",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Rule 6: keep within a mode.",
+    "es": "Regla 6: mantenerse en un modo."
+   },
+   "term": "Modes"
+  },
+  {
+   "concept": "counterpoint",
+   "para": "ch-12-p12",
+   "quote": "All these Rules are to bee exactly observed in the Counter-poynt of only two, or more voices; but not in a Diminute",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Strict in counterpoint, relaxed in diminished music.",
+    "es": "Estrictas en el contrapunto, relajadas en la música disminuida."
+   },
+   "term": "Counter-poynt"
+  },
+  {
+   "concept": "voice-parts",
+   "para": "ch-12-p12",
+   "quote": "that seems to bee the most perfect and most usuall Symphony, which is composed of four Voices",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Four voices are the most perfect.",
+    "es": "Cuatro voces son lo más perfecto."
+   }
+  },
+  {
+   "concept": "voice-parts",
+   "para": "ch-12-p13",
+   "quote": "The First and most Grave of all these Voices, is that which Musicians call Bassus",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Bass: chief part, may leap.",
+    "es": "Bajo: parte principal, puede saltar."
+   },
+   "term": "Bassus"
+  },
+  {
+   "concept": "voice-parts",
+   "para": "ch-12-p14",
+   "quote": "they call Tenor; this being also, in its kind, the chiefest, because it containes the Subject of the whole Modulation",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Tenor: carries the subject, moves by step.",
+    "es": "Tenor: lleva el sujeto, se mueve por grados."
+   },
+   "term": "Tenor"
+  },
+  {
+   "concept": "contrary-motion",
+   "para": "ch-12-p15",
+   "quote": "by progressing to contrary motions it may occasion Variety, and so Delight",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Contratenor: exists for contrary motion.",
+    "es": "Contratenor: existe para el movimiento contrario."
+   }
+  },
+  {
+   "concept": "voice-parts",
+   "para": "ch-12-p15",
+   "quote": "To the Tenor is opposed the Contra-tenor",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Contratenor: for variety, may leap.",
+    "es": "Contratenor: para la variedad, puede saltar."
+   },
+   "term": "Contra-tenor"
+  },
+  {
+   "concept": "imitation",
+   "para": "ch-12-p15",
+   "quote": "in imitation, consequence, and the like artificiall counter-poynts",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Imitation as artificial counterpoint.",
+    "es": "La imitación como contrapunto artificioso."
+   }
+  },
+  {
+   "concept": "voice-parts",
+   "para": "ch-12-p16",
+   "quote": "Superius is the most Acute voice, and is opposed to Bassu",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Superius: by step; fastest in diminution.",
+    "es": "Superius: por grados; el más rápido en la disminución."
+   },
+   "term": "Superius"
+  },
+  {
+   "concept": "pitch",
+   "para": "ch-12-p16",
+   "quote": "a more remisse sound strikes the Ears more slowly",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Graver sounds strike the ear more slowly.",
+    "es": "Los sonidos más graves hieren el oído más despacio."
+   }
+  },
+  {
+   "concept": "dissonance",
+   "para": "ch-12-p17",
+   "quote": "Dissonances are frequently used instead of Consonances; which is effected two wayes, viz. by Diminution, or Syncope",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Dissonance in composition: two ways.",
+    "es": "La disonancia en la composición: dos maneras."
+   }
+  },
+  {
+   "concept": "diminution",
+   "para": "ch-12-p18",
+   "quote": "Diminution is when against one Note of one part, are set 2. or 4. or more in another",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Diminution: several notes against one.",
+    "es": "Disminución: varias notas contra una."
+   },
+   "term": "Diminution",
+   "figs": [
+    "29"
+   ]
+  },
+  {
+   "concept": "diminution",
+   "para": "ch-12-p18",
+   "quote": "the Second, if it be only one Degree distant from the former, may make a Dissonance",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "A stepwise second note may be dissonant.",
+    "es": "Una segunda nota por grado puede ser disonante."
+   }
+  },
+  {
+   "concept": "suspension",
+   "para": "ch-12-p20",
+   "quote": "A Syncopa is, when the end of one Note in one voice is heard at the same time with the beginning of one other Note of an adverss part",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Syncopa: end of one note against the beginning of another.",
+    "es": "Síncopa: final de una nota contra el comienzo de otra."
+   },
+   "term": "Syncopa"
+  },
+  {
+   "concept": "suspension",
+   "para": "ch-12-p20",
+   "quote": "there is yet remaining in the eares the reeordation of the Note A, with which it made a Consonance",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Memory of A justifies the dissonance.",
+    "es": "El recuerdo de A justifica la disonancia."
+   }
+  },
+  {
+   "concept": "expectation",
+   "para": "ch-12-p20",
+   "quote": "the expectation of the eare is encreased, and the judgement of the sweetnesse of the Symphony somewhat suspended",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Dissonance increases expectation.",
+    "es": "La disonancia aumenta la espera."
+   }
+  },
+  {
+   "concept": "cadence",
+   "para": "ch-12-p20",
+   "quote": "what hath been the longer expected, doth the more please when it comes",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Why cadences use dissonance.",
+    "es": "Por qué las cadencias usan disonancia."
+   }
+  },
+  {
+   "concept": "dissonance",
+   "para": "ch-12-p20",
+   "quote": "whatever is not a Consonance, ought to be accounted a Dissonance",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Degrees count as dissonances here.",
+    "es": "Aquí los grados cuentan como disonancias."
+   }
+  },
+  {
+   "concept": "cadence",
+   "para": "ch-12-p21",
+   "quote": "in the end we are to regard Quiet, which is found greater in those sounds, betwixt which is lesse difference, or none at all, as in an Unison",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Endings seek quiet: unison best.",
+    "es": "Los finales buscan quietud: mejor el unísono."
+   }
+  },
+  {
+   "concept": "cadence",
+   "para": "ch-12-p21",
+   "quote": "the avoidance of this Cadence introduceth no small delight",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "The avoided cadence.",
+    "es": "La cadencia evitada."
+   }
+  },
+  {
+   "concept": "imitation",
+   "para": "ch-12-p21",
+   "quote": "such as are Rhetoricall Figures in Oration, of which sort are Consequence, Imitation",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Imitation as a figure, like those of rhetoric.",
+    "es": "La imitación como figura, como las de la retórica."
+   },
+   "term": "Consequence, Imitation"
+  },
+  {
+   "concept": "imitation",
+   "para": "ch-12-p21",
+   "quote": "they may belong not more to Musick, than Acrosticks, or retrograde Verses to Poefie",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Perpetual artifice: like acrostics.",
+    "es": "Artificio perpetuo: como los acrósticos."
+   }
+  },
+  {
+   "concept": "musical-affects",
+   "para": "ch-12-p21",
+   "quote": "which was invented to charm the mind into respective passions, as well as Musick",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Poetry and music share the end of moving the passions.",
+    "es": "Poesía y música comparten el fin de mover las pasiones."
+   }
+  },
+  {
+   "concept": "mode",
+   "para": "ch-13-p1",
+   "quote": "they have their originall from hence, that an Eighth is not divided into equall Degrees",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Modes come from the unequal degrees…",
+    "es": "Los modos nacen de los grados desiguales…"
+   }
+  },
+  {
+   "concept": "fifth",
+   "para": "ch-13-p1",
+   "quote": "every Tune seemes to bee composed for the sake of this alone",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "…and from the fifth.",
+    "es": "…y de la quinta."
+   }
+  },
+  {
+   "concept": "mode",
+   "para": "ch-13-p1",
+   "quote": "whence there ariseth onely twelve Modes, of which foure are lesse elegant",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Twelve modes; four less elegant.",
+    "es": "Doce modos; cuatro menos elegantes."
+   }
+  },
+  {
+   "concept": "tritone",
+   "para": "ch-13-p1",
+   "quote": "there must occur a false Relation of a Tritone, or a Fifth false",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "The tritone spoils four modes.",
+    "es": "El tritono estropea cuatro modos."
+   }
+  },
+  {
+   "concept": "mode",
+   "para": "ch-13-p2",
+   "quote": "In every Mode, are three principall Termes, from which all Tunes ought to bee begun, and most chiefly concluded",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Three principal terms in each mode.",
+    "es": "Tres términos principales en cada modo."
+   }
+  },
+  {
+   "concept": "mode",
+   "para": "ch-13-p2",
+   "quote": "they are apt to containe various Tunes, which may diversly affect the minde according to the variety of Modes",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Modes affect the mind differently.",
+    "es": "Los modos afectan al ánimo de manera distinta."
+   }
+  },
+  {
+   "concept": "whole-tone",
+   "para": "ch-13-p2",
+   "quote": "a Tone major is the First, and comes nearest to Consonances, and is per se generated from the Division of a Ditone",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The major tone: the only degree per se.",
+    "es": "El tono mayor: el único grado per se."
+   }
+  },
+  {
+   "concept": "musical-affects",
+   "para": "ch-13-p2",
+   "quote": "in a singular Treatise shew, by what Degrees, Consonances, Times, &c. those motions ought to bee excited",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "The treatise on the passions, postponed.",
+    "es": "El tratado de las pasiones, aplazado."
    }
   }
  ]

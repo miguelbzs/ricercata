@@ -13,7 +13,11 @@
    "related": [
     "pitch",
     "consonance",
-    "degree"
+    "degree",
+    "syntonic-comma",
+    "tritone",
+    "diminution",
+    "suspension"
    ],
    "body": [
     {
@@ -32,12 +36,12 @@
      "es": "Descartes las sitúa entre las otras dos: esas disonancias «se acercan más a las consonancias», y la misma proporción que hay entre consonancias y grados se da entre los grados y las disonancias toleradas en relación. El orden es de tolerancia a la diversidad: mínima en las consonancias, mayor en las relaciones entre voces, máxima en los pasos de una sola voz."
     },
     {
-     "en": "Chapter XI extends the term to all other intervals besides consonances and degrees, treating only those that the order of tones makes unavoidable (<a href='#ch-11-p1'>ch-11-p1</a>).",
-     "es": "El capítulo XI extiende el término a todos los demás intervalos fuera de consonancias y grados, y trata solo los que el orden de los tonos hace inevitables (<a href='#ch-11-p1'>ch-11-p1</a>)."
+     "en": "Chapter XI extends the term to every other interval, but treats only those that the order of tones makes unavoidable (<a href='#ch-11-p1'>ch-11-p1</a>). There are three kinds (<a href='#ch-11-p2'>ch-11-p2</a>). The first comes from degrees and the octave: ninths, which are degrees compounded with an octave, and sevenths, an octave minus a degree — three of each, since there are three degrees (<a href='#ch-11-p3'>ch-11-p3</a>, <a href='#ch-11-p4'>ch-11-p4</a>). They cannot be avoided between different parts, but they are not allowed in a single voice (<a href='#ch-11-p5'>ch-11-p5</a>).",
+     "es": "El capítulo XI extiende el término a todos los demás intervalos, pero trata solo los que el orden de los tonos hace inevitables (<a href='#ch-11-p1'>ch-11-p1</a>). Hay tres clases (<a href='#ch-11-p2'>ch-11-p2</a>). La primera procede de los grados y la octava: las novenas, que son grados compuestos con una octava, y las séptimas, una octava menos un grado; tres de cada, porque hay tres grados (<a href='#ch-11-p3'>ch-11-p3</a>, <a href='#ch-11-p4'>ch-11-p4</a>). No pueden evitarse entre partes distintas, pero no se admiten en una sola voz (<a href='#ch-11-p5'>ch-11-p5</a>)."
     },
     {
-     "en": "<i>The annotation of chapter XI is in preparation.</i>",
-     "es": "<i>La anotación del capítulo XI está en preparación.</i>"
+     "en": "The second kind are consonances altered by a schism, which borrow sweetness from the consonance they nearly are (see <i>Syntonic comma</i>; <a href='#ch-11-p6'>ch-11-p6</a>, <a href='#ch-11-p7'>ch-11-p7</a>). The third are the tritone and the false fifth, which must be avoided even in relation (see <i>Tritone</i>; <a href='#ch-11-p8'>ch-11-p8</a>, <a href='#ch-11-p9'>ch-11-p9</a>). In composition dissonances may take the place of consonances in two ways, diminution and syncopation (<a href='#ch-12-p17'>ch-12-p17</a>); there, even degrees count as dissonances, “for whatever is not a Consonance, ought to be accounted a Dissonance” (<a href='#ch-12-p20'>ch-12-p20</a>).",
+     "es": "La segunda clase son consonancias alteradas por un cisma, que toman la dulzura de la consonancia que casi son (véase <i>Coma sintónica</i>; <a href='#ch-11-p6'>ch-11-p6</a>, <a href='#ch-11-p7'>ch-11-p7</a>). La tercera son el tritono y la quinta falsa, que deben evitarse incluso en relación (véase <i>Tritono</i>; <a href='#ch-11-p8'>ch-11-p8</a>, <a href='#ch-11-p9'>ch-11-p9</a>). En la composición las disonancias pueden ocupar el lugar de las consonancias de dos maneras, la disminución y la síncopa (<a href='#ch-12-p17'>ch-12-p17</a>); allí incluso los grados cuentan como disonancias, «pues todo lo que no es consonancia debe tenerse por disonancia» (<a href='#ch-12-p20'>ch-12-p20</a>)."
     }
    ],
    "refs": [

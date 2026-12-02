@@ -1,0 +1,36 @@
+{
+ "id": "unison",
+ "label": {
+  "en": "Unison",
+  "es": "Unísono"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Unison",
+   "latin": "unisonus",
+   "related": [
+    "consonance",
+    "octave",
+    "cadence"
+   ],
+   "body": [
+    {
+     "en": "Chapter V opens with a definition by exclusion: the unison is not a consonance, because its two sounds do not differ as acute and grave; it stands to the consonances as unity stands to the numbers (<a href='#ch-5-p1'>ch-5-p1</a>). Like unity, it is the origin from which the others are measured rather than one of them.",
+     "es": "El capítulo V empieza con una definición por exclusión: el unísono no es una consonancia, porque sus dos sonidos no difieren como agudo y grave; es a las consonancias lo que la unidad a los números (<a href='#ch-5-p1'>ch-5-p1</a>). Como la unidad, es el origen desde el que se miden las demás, no una de ellas."
+    },
+    {
+     "en": "The analogy returns twice. The octave can be sung alone, without variety, because it “comprehends an Unison” in itself, so that its two voices sound almost as one (<a href='#ch-7-p3'>ch-7-p3</a>). And at the end of a piece the ear rests best in the unison, better than in an octave or a fifth: an ending seeks quiet, and quiet is greater the less the sounds differ (<a href='#ch-12-p21'>ch-12-p21</a>).",
+     "es": "La analogía vuelve dos veces. La octava puede cantarse sola, sin variedad, porque «comprende un unísono» en sí misma, de modo que sus dos voces suenan casi como una (<a href='#ch-7-p3'>ch-7-p3</a>). Y al final de una pieza el oído descansa mejor en el unísono que en la octava o la quinta: un final busca quietud, y la quietud es mayor cuanto menos difieren los sonidos (<a href='#ch-12-p21'>ch-12-p21</a>)."
+    }
+   ],
+   "refs": [
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

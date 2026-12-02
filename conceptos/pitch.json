@@ -35,6 +35,10 @@
     {
      "en": "Pitch is measured, as Muzzulini notes, by string lengths on the monochord, not by frequencies. Later, Descartes adds a physical observation that affects the whole system: an acute sound requires more force of breath or of stroke and strikes the ear more strongly than a grave one (<a href='#ch-10-p6'>ch-10-p6</a>).",
      "es": "La altura se mide, como señala Muzzulini, por longitudes de cuerda en el monocordio, no por frecuencias. Más adelante, Descartes añade una observación física que afecta a todo el sistema: un sonido agudo exige más fuerza de aliento o de golpe y hiere el oído con más fuerza que uno grave (<a href='#ch-10-p6'>ch-10-p6</a>)."
+    },
+    {
+     "en": "Two further asymmetries of grave and acute run through the treatise. The graver term of a consonance is “far the more Potent” and in a way contains the acuter, as a longer string contains the shorter (<a href='#ch-5-p2'>ch-5-p2</a>). And graver sounds are “soft and remisse”: they need less breath, which is why the hexachord on F is called b soft (<a href='#ch-10-p21'>ch-10-p21</a>), and they strike the ear more slowly, which is why the bass moves slowest in diminished music (<a href='#ch-12-p16'>ch-12-p16</a>).",
+     "es": "Dos asimetrías más entre grave y agudo recorren el tratado. El término más grave de una consonancia es «con mucho el más potente» y contiene de algún modo al más agudo, como una cuerda más larga contiene a la más corta (<a href='#ch-5-p2'>ch-5-p2</a>). Y los sonidos más graves son más «blandos»: necesitan menos aliento, por eso el hexacordo sobre F se llama b blando (<a href='#ch-10-p21'>ch-10-p21</a>), y hieren el oído más despacio, por eso el bajo es el que se mueve más lento en la música disminuida (<a href='#ch-12-p16'>ch-12-p16</a>)."
     }
    ],
    "refs": [
@@ -49,6 +53,10 @@
     {
      "src": "descartes-latin",
      "loc": ""
+    },
+    {
+     "src": "vanwymeersch1996",
+     "loc": "p. 275"
     }
    ]
   }

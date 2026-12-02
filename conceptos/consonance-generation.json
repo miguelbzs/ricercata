@@ -1,0 +1,46 @@
+{
+ "id": "consonance-generation",
+ "label": {
+  "en": "Consonances per se and per accidens",
+  "es": "Consonancias per se y per accidens"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "per se / per Accidens",
+   "latin": "per se / per accidens",
+   "related": [
+    "string-division",
+    "five-limit",
+    "fifth",
+    "fourth",
+    "third"
+   ],
+   "body": [
+    {
+     "en": "Not every interval produced by a division is produced in the same way. When the octave CB is halved at D, the division is made in relation to the acute term AC, so the consonance generated properly — <i>per se</i> — is the fifth AC–AD; the fourth AD–AB is only the remainder, a consonance <i>per accidens</i>, which exists because a sound consonant with one term of the octave must be consonant with the other (<a href='#ch-6-p7'>ch-6-p7</a>). Halving CD likewise gives the major third per se and the rest by accident (<a href='#ch-6-p8'>ch-6-p8</a>).",
+     "es": "No todo intervalo producido por una división se produce del mismo modo. Cuando la octava CB se parte en D, la división se hace en relación con el término agudo AC, de modo que la consonancia generada propiamente —<i>per se</i>— es la quinta AC–AD; la cuarta AD–AB es solo el resto, una consonancia <i>per accidens</i>, que existe porque un sonido consonante con un término de la octava debe serlo con el otro (<a href='#ch-6-p7'>ch-6-p7</a>). Partir CD da del mismo modo la tercera mayor per se y lo demás por accidente (<a href='#ch-6-p8'>ch-6-p8</a>)."
+    },
+    {
+     "en": "Descartes insists this is not “imaginary”: strings struck on the lute make strings a fifth or a major third above resound, but not a fourth above (<a href='#ch-6-p9'>ch-6-p9</a>). He sums up in <a href='#ch-6-p14'>ch-6-p14</a>: consonances fall into three kinds — from the division of the unison (octaves), of the octave (fifths and fourths) and of the fifth (thirds) — and only three are per se: octave, fifth and major third. The First Figure confirms it, since only 2, 3 and 5 generate new consonances; 4 and 6 do so only by accident.",
+     "es": "Descartes insiste en que esto no es «imaginario»: en el laúd, las cuerdas pulsadas hacen resonar las cuerdas una quinta o una tercera mayor por encima, pero no una cuarta (<a href='#ch-6-p9'>ch-6-p9</a>). Lo resume en <a href='#ch-6-p14'>ch-6-p14</a>: las consonancias se reparten en tres clases —de la división del unísono (octavas), de la octava (quintas y cuartas) y de la quinta (terceras)— y solo tres son per se: octava, quinta y tercera mayor. La primera figura lo confirma, pues solo 2, 3 y 5 generan consonancias nuevas; 4 y 6 lo hacen solo por accidente."
+    },
+    {
+     "en": "The distinction does work later on: the major sixth borrows the cheerful nature of the major third because it is generated per se, while the minor third is generated only by accident (<a href='#ch-9-p7'>ch-9-p7</a>); among degrees, only the major tone arises per se, from dividing the major third (<a href='#ch-13-p2'>ch-13-p2</a>). Sepper’s reconstruction of the bisections shows the same hierarchy on a single line.",
+     "es": "La distinción trabaja después: la sexta mayor toma el carácter alegre de la tercera mayor porque se genera per se, mientras que la tercera menor solo se genera por accidente (<a href='#ch-9-p7'>ch-9-p7</a>); entre los grados, solo el tono mayor nace per se, de dividir la tercera mayor (<a href='#ch-13-p2'>ch-13-p2</a>). La reconstrucción de las bisecciones de Sepper muestra la misma jerarquía en una sola línea."
+    }
+   ],
+   "refs": [
+    {
+     "src": "sepper1996",
+     "loc": "pp. 42–43"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

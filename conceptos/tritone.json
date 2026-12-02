@@ -1,0 +1,41 @@
+{
+ "id": "tritone",
+ "label": {
+  "en": "Tritone and false fifth",
+  "es": "Tritono y quinta falsa"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Tritone; Fifth false",
+   "latin": "tritonus; falsa quinta",
+   "related": [
+    "dissonance",
+    "hexachord",
+    "mode",
+    "fifth"
+   ],
+   "body": [
+    {
+     "en": "The third and worst kind of dissonance arises when a major semitone is counted as a major tone (false fifth) or the reverse (tritone): ratios 45 : 64 and 32 : 45 (<a href='#ch-11-p8'>ch-11-p8</a>). Their numbers are too large to be pleasant, and unlike the intervals spoiled by a schism they have no consonance near enough to borrow sweetness from; worse, they lie near the fifth, so the ear compares them with it and hears their defect more clearly (<a href='#ch-11-p9'>ch-11-p9</a>).",
+     "es": "La tercera y peor clase de disonancia surge cuando un semitono mayor se cuenta como tono mayor (quinta falsa) o al revés (tritono): razones 45 : 64 y 32 : 45 (<a href='#ch-11-p8'>ch-11-p8</a>). Sus números son demasiado grandes para resultar gratos y, a diferencia de los intervalos alterados por un cisma, no tienen una consonancia lo bastante cercana de la que tomar dulzura; peor aún, están cerca de la quinta, así que el oído los compara con ella y percibe su defecto con más claridad (<a href='#ch-11-p9'>ch-11-p9</a>)."
+    },
+    {
+     "en": "Hence they must be avoided even “in relation”, between different voices — at least in slow music, since in very diminished, fast music the ear is too busy to notice (<a href='#ch-11-p9'>ch-11-p9</a>); this becomes the third axiom of composition (<a href='#ch-12-p4'>ch-12-p4</a>), relaxed only for a passing note in diminution (<a href='#ch-12-p18'>ch-12-p18</a>). The tritone also explains why the ♮ hexachord is less sweet (<a href='#ch-10-p21'>ch-10-p21</a>) and why four of the twelve modes are less elegant (<a href='#ch-13-p1'>ch-13-p1</a>). Muzzulini notes that the geometric division of the octave gives two equal tritones of irrational ratio √2, and that in Descartes’s circles the diminished fifths, the “mi contra fa”, fall on diameters.",
+     "es": "Por eso deben evitarse incluso «en relación», entre voces distintas —al menos en la música lenta, porque en la muy disminuida y rápida el oído está demasiado ocupado para notarlo (<a href='#ch-11-p9'>ch-11-p9</a>)—; es el tercer axioma de la composición (<a href='#ch-12-p4'>ch-12-p4</a>), que solo se relaja para una nota de paso en la disminución (<a href='#ch-12-p18'>ch-12-p18</a>). El tritono explica también por qué el hexacordo de ♮ es menos dulce (<a href='#ch-10-p21'>ch-10-p21</a>) y por qué cuatro de los doce modos son menos elegantes (<a href='#ch-13-p1'>ch-13-p1</a>). Muzzulini señala que la división geométrica de la octava da dos tritonos iguales de razón irracional √2, y que en los círculos de Descartes las quintas disminuidas, el «mi contra fa», caen sobre diámetros."
+    }
+   ],
+   "refs": [
+    {
+     "src": "muzzulini2015",
+     "loc": "pp. 196, 198"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

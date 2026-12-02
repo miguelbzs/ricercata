@@ -1,0 +1,41 @@
+{
+ "id": "whole-tone",
+ "label": {
+  "en": "Whole tone (major and minor)",
+  "es": "Tono (mayor y menor)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Tone major; Tone minor",
+   "latin": "tonus maior; tonus minor",
+   "related": [
+    "semitone",
+    "degree",
+    "syntonic-comma",
+    "diatonic-scale"
+   ],
+   "body": [
+    {
+     "en": "Dividing the string a fourth time, at F, would give a major tone and, by accident, a minor tone and the semitones (<a href='#ch-6-p8'>ch-6-p8</a>). Chapter X derives the degrees from the inequality between consonances: there are four, the major and minor tones and the major and minor semitones (<a href='#ch-10-p2'>ch-10-p2</a>). In the scale the major third divides into a major tone and a minor tone (<a href='#ch-10-p5'>ch-10-p5</a>); in ratios, 9 : 8 and 10 : 9, whose product is 5 : 4.",
+     "es": "Dividir la cuerda una cuarta vez, en F, daría un tono mayor y, por accidente, un tono menor y los semitonos (<a href='#ch-6-p8'>ch-6-p8</a>). El capítulo X deriva los grados de la desigualdad entre consonancias: son cuatro, los tonos mayor y menor y los semitonos mayor y menor (<a href='#ch-10-p2'>ch-10-p2</a>). En la escala la tercera mayor se divide en un tono mayor y un tono menor (<a href='#ch-10-p5'>ch-10-p5</a>); en razones, 9 : 8 y 10 : 9, cuyo producto es 5 : 4."
+    },
+    {
+     "en": "The two tones are not interchangeable. In every hexachord ut–re is a minor tone, re–mi a major tone, fa–sol a major tone and sol–la a minor tone (<a href='#ch-10-p18'>ch-10-p18</a>). The major tone is the first of the degrees and the nearest to the consonances, the only one generated per se, from the division of the major third (<a href='#ch-13-p2'>ch-13-p2</a>). Their difference, 81 : 80, is the “Schism” (see <i>Syntonic comma</i>).",
+     "es": "Los dos tonos no son intercambiables. En todo hexacordo ut–re es un tono menor, re–mi un tono mayor, fa–sol un tono mayor y sol–la un tono menor (<a href='#ch-10-p18'>ch-10-p18</a>). El tono mayor es el primero de los grados y el más cercano a las consonancias, el único generado per se, de la división de la tercera mayor (<a href='#ch-13-p2'>ch-13-p2</a>). Su diferencia, 81 : 80, es el «cisma» (véase <i>Coma sintónica</i>)."
+    }
+   ],
+   "refs": [
+    {
+     "src": "muzzulini2015",
+     "loc": "p. 196"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

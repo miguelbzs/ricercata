@@ -11,9 +11,10 @@
    "term": "Proportion",
    "latin": "proportio",
    "related": [
-    "sensory-pleasure",
+    "consonance",
     "musical-time",
-    "consonance"
+    "sensory-pleasure",
+    "string-division"
    ],
    "body": [
     {
@@ -38,6 +39,10 @@
     {
      "en": "The axioms are applied first to time: durations must be equal, or in double or triple proportion, “according to the fifth and sixth Praeconsiderables” (<a href='#ch-3-p1'>ch-3-p1</a>). Sepper stresses that the same arithmetical proportion governs rhythm and tone alike.",
      "es": "Los axiomas se aplican primero al tiempo: las duraciones deben ser iguales o estar en proporción doble o triple, «según el quinto y el sexto preliminar» (<a href='#ch-3-p1'>ch-3-p1</a>). Sepper subraya que la misma proporción aritmética rige tanto el ritmo como el tono."
+    },
+    {
+     "en": "The sixth axiom also governs pitch: the acute term of a consonance is found by dividing the grave one, and the division must be arithmetical, into equal parts, “from what was before observed in the sixth Praeconsiderable” (<a href='#ch-5-p2'>ch-5-p2</a>). See <i>Division of the string</i>.",
+     "es": "El sexto axioma rige también la altura: el término agudo de una consonancia se halla dividiendo el grave, y la división debe ser aritmética, en partes iguales, «por lo que antes se observó en el sexto preliminar» (<a href='#ch-5-p2'>ch-5-p2</a>). Véase <i>División de la cuerda</i>."
     }
    ],
    "refs": [

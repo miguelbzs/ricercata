@@ -1,0 +1,37 @@
+{
+ "id": "diminution",
+ "label": {
+  "en": "Diminution",
+  "es": "Disminución"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Diminution",
+   "latin": "diminutio",
+   "related": [
+    "dissonance",
+    "suspension",
+    "counterpoint",
+    "tritone"
+   ],
+   "body": [
+    {
+     "en": "Dissonances may replace consonances in two ways, diminution and syncopation (<a href='#ch-12-p17'>ch-12-p17</a>). Diminution sets two, four or more notes in one part against one note in another. The first must be consonant with the other part; the second, if it moves by step, may be dissonant — even a tritone or false fifth — because it then seems placed only by accident, as a path from the first note to the third, which must again be consonant. If the second note leaps, it must be consonant, since that reason no longer holds; a third note may then be dissonant if it moves by step (<a href='#ch-12-p18'>ch-12-p18</a>; fig. 29).",
+     "es": "Las disonancias pueden sustituir a las consonancias de dos maneras, la disminución y la síncopa (<a href='#ch-12-p17'>ch-12-p17</a>). La disminución pone dos, cuatro o más notas de una parte contra una nota de otra. La primera debe ser consonante con la otra parte; la segunda, si se mueve por grado, puede ser disonante —incluso un tritono o una quinta falsa—, porque entonces parece puesta solo por accidente, como camino de la primera nota a la tercera, que debe volver a ser consonante. Si la segunda nota salta, debe ser consonante, porque esa razón ya no vale; una tercera nota puede entonces ser disonante si se mueve por grado (<a href='#ch-12-p18'>ch-12-p18</a>; fig. 29)."
+    },
+    {
+     "en": "The same speed that licenses these passing dissonances also hides others: in very diminished, fast music the ear is too occupied to notice the defects of tritones heard in relation (<a href='#ch-11-p9'>ch-11-p9</a>).",
+     "es": "La misma velocidad que permite estas disonancias de paso oculta otras: en la música muy disminuida y rápida el oído está demasiado ocupado para notar los defectos de los tritonos oídos en relación (<a href='#ch-11-p9'>ch-11-p9</a>)."
+    }
+   ],
+   "refs": [
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}
