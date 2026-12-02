@@ -9,6 +9,8 @@ Traducción inglesa del *Musicae Compendium* (escrito en 1618, publicado en Utre
 - `figuras/leyendas.json`: leyendas en inglés y castellano; `figuras/recortes.json`: recortes del facsímil por figura.
 - `texto/facsimil/`: recortes del ejemplar de la Wellcome Collection (b30338293, Public Domain Mark) para la vista partida.
 - `texto/figuras.json`: índice de figuras → página del PDF.
+- `anotaciones/anotaciones.json`: marcas de anotación (párrafo, cita literal, concepto, clase, nota en/es; figuras marcadas). Anotados: caps. I–IV. Las explicaciones están en `../conceptos/<id>.json`.
+- `anotaciones/index.html`: el texto con las marcas y el panel de conceptos.
 
 La web está en inglés por defecto, con versión en castellano seleccionable; el texto original no se traduce.
 
@@ -22,4 +24,6 @@ python3 tools/music_descartes.py $D                   # requiere: pip install ve
 python3 tools/tei2html.py $D/fuente/A35748-tcp.xml $D/texto/_fragmento.html $D/texto/figuras.json
 python3 tools/revisar_figuras.py $D/figuras/svg            # debe decir «sin solapamientos»
 python3 tools/build_texto.py $D tools/texto_tpl.html
+python3 tools/figs_conceptos.py                       # figuras explicativas de conceptos/
+python3 tools/build_anotaciones.py $D                 # comprueba las citas y monta anotaciones/index.html
 ```

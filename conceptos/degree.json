@@ -1,0 +1,47 @@
+{
+ "id": "degree",
+ "label": {
+  "en": "Degree (melodic step)",
+  "es": "Grado (paso melódico)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Degrees",
+   "latin": "gradus",
+   "related": [
+    "pitch",
+    "consonance",
+    "dissonance"
+   ],
+   "body": [
+    {
+     "en": "A degree is the difference between two sounds emitted one after another by the same voice (<a href='#ch-4-p1'>ch-4-p1</a>): the step of a melody. Because the sounds are successive, the ear compares them with less effort than simultaneous ones, so degrees may show more diversity than consonances.",
+     "es": "Un grado es la diferencia entre dos sonidos emitidos uno tras otro por la misma voz (<a href='#ch-4-p1'>ch-4-p1</a>): el paso de una melodía. Como los sonidos son sucesivos, el oído los compara con menos esfuerzo que los simultáneos, de modo que los grados pueden mostrar más diversidad que las consonancias."
+    },
+    {
+     "fig": "three-manners-degree",
+     "cap": {
+      "en": "Degree: two sounds in succession, in one voice.",
+      "es": "Grado: dos sonidos sucesivos, en una sola voz."
+     }
+    },
+    {
+     "en": "Chapter X develops the concept: degrees are needed to pass from one consonance to another with variety, and to divide the whole range of the voice into intervals easier to sing than consonances (<a href='#ch-10-p1'>ch-10-p1</a>).",
+     "es": "El capítulo X desarrolla el concepto: los grados son necesarios para pasar de una consonancia a otra con variedad, y para dividir toda la extensión de la voz en intervalos más fáciles de cantar que las consonancias (<a href='#ch-10-p1'>ch-10-p1</a>)."
+    },
+    {
+     "en": "<i>The annotation of chapter X is in preparation.</i>",
+     "es": "<i>La anotación del capítulo X está en preparación.</i>"
+    }
+   ],
+   "refs": [
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

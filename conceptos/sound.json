@@ -1,0 +1,44 @@
+{
+ "id": "sound",
+ "label": {
+  "en": "Sound",
+  "es": "Sonido"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Sound",
+   "latin": "sonus",
+   "related": [
+    "pitch",
+    "musical-time",
+    "musical-affects"
+   ],
+   "body": [
+    {
+     "en": "Descartes opens by naming the object of music: sound (<a href='#ch-1-p1'>ch-1-p1</a>). He does not define what sound is physically; he fixes the field of the art. Of everything that can be said about a sound, the <i>Compendium</i> keeps only two “affections” that can be measured: how long it lasts (time) and how acute or grave it is (pitch) (<a href='#ch-1-p3'>ch-1-p3</a>).",
+     "es": "Descartes empieza nombrando el objeto de la música: el sonido (<a href='#ch-1-p1'>ch-1-p1</a>). No define qué es físicamente el sonido; delimita el campo del arte. De todo lo que puede decirse de un sonido, el <i>Compendium</i> se queda solo con dos «afecciones» medibles: cuánto dura (el tiempo) y cuán agudo o grave es (la altura) (<a href='#ch-1-p3'>ch-1-p3</a>)."
+    },
+    {
+     "en": "The quality of a sound — from what body it comes and how it may be made more pleasant, what we would now call timbre — is set aside as a question for the “Physiologists”, that is, for natural philosophy. De Buzon reads this as the programme of the whole treatise: to isolate the properties of sound that can be known mathematically and that please and move us; timbre is left to the physicist.",
+     "es": "La cualidad del sonido —de qué cuerpo procede y cómo puede hacerse más grato, lo que hoy llamaríamos timbre— se deja a los «fisiólogos», es decir, a la filosofía natural. De Buzon lee aquí el programa de todo el tratado: aislar las propiedades del sonido que pueden conocerse matemáticamente y que agradan y conmueven; el timbre queda para el físico."
+    },
+    {
+     "en": "The one remark on quality that Descartes allows himself is an example, not a theory: the human voice pleases most because it is most conformable to our spirits, as a friend’s voice pleases more than an enemy’s, by sympathy (<a href='#ch-1-p4'>ch-1-p4</a>). The anecdote of the sheepskin drum silenced by the wolfskin drum is offered with a “perhaps”.",
+     "es": "La única observación sobre la cualidad que se permite Descartes es un ejemplo, no una teoría: la voz humana es la más grata porque es la más conforme con nuestros espíritus, igual que la voz de un amigo agrada más que la de un enemigo, por simpatía (<a href='#ch-1-p4'>ch-1-p4</a>). La anécdota del tambor de piel de oveja que enmudece ante el de piel de lobo va precedida de un «quizá»."
+    }
+   ],
+   "refs": [
+    {
+     "src": "buzon2015",
+     "loc": ""
+    },
+    {
+     "src": "sepper1996",
+     "loc": "ch. 2, §A"
+    }
+   ]
+  }
+ }
+}

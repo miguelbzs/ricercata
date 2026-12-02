@@ -1,0 +1,92 @@
+{
+ "id": "musical-affects",
+ "label": {
+  "en": "Musical affects (the end of music)",
+  "es": "Afectos musicales (el fin de la música)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Affections",
+   "latin": "affectus",
+   "related": [
+    "sensory-pleasure",
+    "meter",
+    "beat"
+   ],
+   "body": [
+    {
+     "en": "The end of music is double: “to delight, and move various Affections in us” (<a href='#ch-1-p2'>ch-1-p2</a>). Pleasure and emotion are not the same thing, and Descartes shows they can diverge: a song can be sad and pleasant at once, just as tragedy pleases its audience the more, the more grief it excites.",
+     "es": "El fin de la música es doble: «deleitar y mover en nosotros diversos afectos» (<a href='#ch-1-p2'>ch-1-p2</a>). Placer y emoción no son lo mismo, y Descartes muestra que pueden separarse: un canto puede ser triste y grato a la vez, igual que la tragedia agrada tanto más a su público cuanto más dolor le provoca."
+    },
+    {
+     "en": "Everything else in the treatise is a means to this end. In chapter III he gives the one concrete rule about affects that the early chapters contain: a slow measure excites slow and heavy passions (languor, sadness, fear, pride), a quick measure quick ones (joy, anger, courage); and a triple measure is livelier than a duple, because it gives the sense three members to attend to instead of two (<a href='#ch-3-p6'>ch-3-p6</a>). The explanation stops there: a fuller account would need an exact knowledge of the motions of the mind, which Descartes declares out of place.",
+     "es": "Todo lo demás del tratado es un medio para ese fin. En el capítulo III da la única regla concreta sobre los afectos que contienen los primeros capítulos: un compás lento excita pasiones lentas y pesadas (languidez, tristeza, miedo, orgullo); uno rápido, pasiones rápidas (alegría, ira, valor); y el compás ternario es más vivo que el binario porque ofrece al sentido tres miembros que atender en lugar de dos (<a href='#ch-3-p6'>ch-3-p6</a>). La explicación se detiene ahí: una cuenta más completa exigiría un conocimiento exacto de los movimientos del ánimo, que Descartes declara fuera de lugar."
+    },
+    {
+     "table": [
+      [
+       {
+        "en": "Slow measure",
+        "es": "Compás lento"
+       },
+       {
+        "en": "languor, sadness, fear, pride",
+        "es": "languidez, tristeza, miedo, orgullo"
+       }
+      ],
+      [
+       {
+        "en": "Quick measure",
+        "es": "Compás rápido"
+       },
+       {
+        "en": "joy, anger, courage",
+        "es": "alegría, ira, valor"
+       }
+      ],
+      [
+       {
+        "en": "Duple (quadrate)",
+        "es": "Binario (cuadrado)"
+       },
+       {
+        "en": "slower, duller",
+        "es": "más lento y apagado"
+       }
+      ],
+      [
+       {
+        "en": "Triple (tertiate)",
+        "es": "Ternario"
+       },
+       {
+        "en": "livelier: three members to attend to",
+        "es": "más vivo: tres miembros que atender"
+       }
+      ]
+     ]
+    },
+    {
+     "en": "De Buzon notes that the definition of the end echoes classical rhetoric, whose orator must please and move. Van Wymeersch stresses that Descartes limits music to this end, with no cosmological or symbolic purpose, and that the passage on slow and quick measures is left undeveloped. The promised “cognition of the Motions of the Minde” is the subject of his last book, <i>The Passions of the Soul</i> (1649).",
+     "es": "De Buzon señala que la definición del fin recuerda a la retórica clásica, cuyo orador debe agradar y conmover. Van Wymeersch subraya que Descartes limita la música a ese fin, sin propósito cosmológico ni simbólico, y que el pasaje sobre los compases lentos y rápidos queda sin desarrollar. El prometido «conocimiento de los movimientos del ánimo» es el tema de su último libro, <i>Las pasiones del alma</i> (1649)."
+    }
+   ],
+   "refs": [
+    {
+     "src": "buzon2015",
+     "loc": ""
+    },
+    {
+     "src": "vanwymeersch1996",
+     "loc": "pp. 276–277 and 287, n. 48"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": "grouping",
+ "label": {
+  "en": "Grouping of members",
+  "es": "Agrupación de miembros"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "members of the Tune",
+   "latin": "membra",
+   "related": [
+    "beat",
+    "musical-time",
+    "proportion"
+   ],
+   "body": [
+    {
+     "en": "The proportion that governs single durations is kept also in the larger “members” of the piece, so that while we hear the end we still remember the beginning and the rest. This happens if the whole piece consists of 8, 16, 32 or 64 members, so that every division proceeds from the double proportion (<a href='#ch-3-p4'>ch-3-p4</a>).",
+     "es": "La proporción que rige las duraciones simples se mantiene también en los «miembros» mayores de la pieza, de modo que, mientras oímos el final, aún recordamos el comienzo y el resto. Eso ocurre si toda la pieza consta de 8, 16, 32 o 64 miembros, de forma que todas las divisiones procedan de la proporción doble (<a href='#ch-3-p4'>ch-3-p4</a>)."
+    },
+    {
+     "en": "Descartes then describes how the imagination works through such a piece. Having heard the first two members, we take them as one; the third is then joined to them, so that for a moment the proportion is triple; when the fourth comes, it is joined to the third and the two are taken as one; then the first pair is joined to the second, and the four are taken together as one. The imagination goes on in this way to the end, where it conceives the whole piece as one thing made of many equal members.",
+     "es": "Descartes describe luego cómo recorre la imaginación una pieza así. Oídos los dos primeros miembros, los tomamos como uno; el tercero se les une entonces, de modo que por un momento la proporción es triple; cuando llega el cuarto, se une al tercero y ambos se toman como uno; después se une el primer par con el segundo y los cuatro se toman juntos como uno. La imaginación procede así hasta el final, donde concibe toda la pieza como una sola cosa compuesta de muchos miembros iguales."
+    },
+    {
+     "fig": "grouping",
+     "cap": {
+      "en": "Eight members grouped by the double proportion, as the imagination joins them.",
+      "es": "Ocho miembros agrupados según la proporción doble, tal como los une la imaginación."
+     }
+    },
+    {
+     "en": "Sepper reads this passage as a successive synthesis: the imagination does not take in the piece at once but builds it up step by step, by repeated doubling, until it grasps the whole as a unity. The doctrine of perception as a proportion between object and sense (axiom 2) is here extended from the single sound to the form of the entire piece.",
+     "es": "Sepper lee este pasaje como una síntesis sucesiva: la imaginación no abarca la pieza de una vez, sino que la construye paso a paso, por duplicaciones repetidas, hasta captar el todo como una unidad. La doctrina de la percepción como proporción entre objeto y sentido (axioma 2) se extiende aquí del sonido aislado a la forma de toda la pieza."
+    }
+   ],
+   "refs": [
+    {
+     "src": "sepper1996",
+     "loc": "pp. 44–45"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

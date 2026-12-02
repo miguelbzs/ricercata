@@ -1,0 +1,51 @@
+{
+ "id": "meter",
+ "label": {
+  "en": "Meter (duple and triple measure)",
+  "es": "Compás (binario y ternario)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Measure",
+   "latin": "mensura",
+   "related": [
+    "musical-time",
+    "beat",
+    "musical-affects"
+   ],
+   "body": [
+    {
+     "en": "Because time admits only the double and the triple proportion, music has exactly two kinds of measure: division into two and division into three (<a href='#ch-3-p4'>ch-3-p4</a>). The 1653 translation calls them “Quadrate” (always resolved into equal halves) and “Tertiate” (made of three equal parts) (<a href='#ch-3-p6'>ch-3-p6</a>).",
+     "es": "Como el tiempo solo admite la proporción doble y la triple, la música tiene exactamente dos clases de compás: la división en dos y la división en tres (<a href='#ch-3-p4'>ch-3-p4</a>). La traducción de 1653 los llama «Quadrate» (que siempre se resuelve en mitades iguales) y «Tertiate» (formado por tres partes iguales) (<a href='#ch-3-p6'>ch-3-p6</a>)."
+    },
+    {
+     "fig": "meters",
+     "cap": {
+      "en": "Two measures of each kind. The stronger onset marks the start of each measure (ch-3-p5).",
+      "es": "Dos compases de cada clase. El ataque más fuerte señala el comienzo de cada compás (ch-3-p5)."
+     }
+    },
+    {
+     "en": "The two kinds differ in character, and Descartes explains the difference by the praeconsiderables rather than by tradition: the duple is slower and duller, the triple livelier, because the triple gives the sense three members to attend to instead of two, and so occupies it more. Speed works in the same direction: slow measures excite slow passions and quick measures quick ones (see <i>Musical affects</i>).",
+     "es": "Las dos clases difieren en carácter, y Descartes explica la diferencia por los preliminares y no por la tradición: el binario es más lento y apagado; el ternario, más vivo, porque ofrece al sentido tres miembros que atender en lugar de dos y así lo ocupa más. La velocidad actúa en el mismo sentido: los compases lentos excitan pasiones lentas, y los rápidos, rápidas (véase <i>Afectos musicales</i>)."
+    }
+   ],
+   "refs": [
+    {
+     "src": "sepper1996",
+     "loc": "p. 44"
+    },
+    {
+     "src": "vanwymeersch1996",
+     "loc": "p. 287, n. 48"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

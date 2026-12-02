@@ -1,0 +1,44 @@
+{
+ "id": "beat",
+ "label": {
+  "en": "Beat",
+  "es": "Percusión (el golpe de compás)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "percussion, or stroke",
+   "latin": "percussio vel battuta",
+   "related": [
+    "meter",
+    "grouping",
+    "musical-affects"
+   ],
+   "body": [
+    {
+     "en": "The division of time into two or three is “noted by a percussion, or stroke, as they call it” — in the Latin, <i>percussione, vel battuta</i>, the beat that marks the measure (<a href='#ch-3-p4'>ch-3-p4</a>). Its purpose is not ornamental but cognitive: it is ordained “to assist our Imagination”, so that we perceive all the members of the piece and enjoy the proportion among them.",
+     "es": "La división del tiempo en dos o en tres «se señala con una percusión o golpe, como lo llaman»: en latín, <i>percussione, vel battuta</i>, el golpe que marca el compás (<a href='#ch-3-p4'>ch-3-p4</a>). Su propósito no es ornamental, sino cognitivo: está ordenado «a ayudar a nuestra imaginación», para que percibamos todos los miembros de la pieza y disfrutemos de la proporción que hay entre ellos."
+    },
+    {
+     "en": "In florid, many-voiced music nobody beats audibly, yet the measure is still heard. Descartes explains how: singers and players, by a slight intension of breath or touch, sound the beginning of each stroke more distinctly (<a href='#ch-3-p5'>ch-3-p5</a>). Dance music shows the rule most clearly, since each stroke is matched by a motion of the body. The physical reason — a sound shakes the bodies around it, as thunder and bells show — is left to natural philosophy, but the fact explains why the stronger onset stirs our spirits to motion, and why even trained animals can keep time.",
+     "es": "En la música florida y a muchas voces nadie marca el golpe en voz alta y, sin embargo, el compás se oye. Descartes explica cómo: cantantes e instrumentistas, con una ligera intensificación del aliento o del toque, emiten con más claridad el comienzo de cada golpe (<a href='#ch-3-p5'>ch-3-p5</a>). La música de danza muestra la regla con más claridad, porque cada golpe se acompaña de un movimiento del cuerpo. La razón física —un sonido sacude los cuerpos que lo rodean, como muestran el trueno y las campanas— se deja a la filosofía natural, pero el hecho explica por qué el ataque más fuerte mueve nuestros espíritus, y por qué hasta los animales adiestrados pueden llevar el compás."
+    },
+    {
+     "en": "Sepper emphasises the role assigned here to the imagination: the beat divides time so that the imagination can perceive the parts of the song and compose them.",
+     "es": "Sepper subraya el papel que aquí se asigna a la imaginación: el golpe divide el tiempo para que la imaginación pueda percibir las partes de la pieza y componerlas."
+    }
+   ],
+   "refs": [
+    {
+     "src": "sepper1996",
+     "loc": "p. 44"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

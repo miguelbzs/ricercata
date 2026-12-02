@@ -1,0 +1,59 @@
+{
+ "id": "proportion",
+ "label": {
+  "en": "Proportion (arithmetical, not geometrical)",
+  "es": "Proporción (aritmética, no geométrica)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Proportion",
+   "latin": "proportio",
+   "related": [
+    "sensory-pleasure",
+    "musical-time",
+    "consonance"
+   ],
+   "body": [
+    {
+     "en": "Axioms 4–6 of the praeconsiderables turn “ease of perception” into a quantity. (4) An object is perceived more easily the less difference there is between its parts. (5) Parts are said to be less different the greater the proportion they hold to each other (<a href='#ch-2-p5'>ch-2-p5</a>) — here “greater proportion” means a simpler, more evident ratio. (6) That proportion must be arithmetical, not geometrical (<a href='#ch-2-p6'>ch-2-p6</a>).",
+     "es": "Los axiomas 4–6 de los preliminares convierten la «facilidad de percepción» en una cantidad. (4) Un objeto se percibe tanto más fácilmente cuanto menor es la diferencia entre sus partes. (5) Se dice que las partes son menos diferentes cuanto mayor es la proporción que guardan entre sí (<a href='#ch-2-p5'>ch-2-p5</a>): aquí «mayor proporción» significa una razón más simple y evidente. (6) Esa proporción debe ser aritmética, no geométrica (<a href='#ch-2-p6'>ch-2-p6</a>)."
+    },
+    {
+     "en": "The reason given is economy for the sense: in an arithmetical series the differences are everywhere equal, so there are fewer things to attend to. Descartes’s example (figs. 5–10) compares lines of length 2, 3, 4 with lines of length 2, √8, 4. In the first, the eye only has to notice one unit between each line and the next. In the second the parts AB and BC are incommensurable: they cannot be perceived together and at once, and the sense, which can only count, takes them as if they were in the ratio 2 : 3 and is “perpetually deceived”.",
+     "es": "La razón que da es de economía para el sentido: en una serie aritmética las diferencias son iguales en todas partes, de modo que hay menos cosas que atender. El ejemplo de Descartes (figs. 5–10) compara líneas de longitud 2, 3, 4 con líneas de longitud 2, √8, 4. En el primer caso, la vista solo tiene que advertir una unidad entre cada línea y la siguiente. En el segundo, las partes AB y BC son inconmensurables: no pueden percibirse juntas y a la vez, y el sentido, que solo sabe contar, las toma como si estuvieran en razón 2 : 3 y «se engaña perpetuamente»."
+    },
+    {
+     "fig": "arith-geom",
+     "cap": {
+      "en": "Figs. 5–10 redrawn on a common unit grid. Above, the differences are one unit each; below, √8 − 2 and 4 − √8 are unequal and have no common measure with the unit.",
+      "es": "Las figs. 5–10 redibujadas sobre una rejilla común. Arriba, cada diferencia es una unidad; abajo, √8 − 2 y 4 − √8 son desiguales y no tienen medida común con la unidad."
+     }
+    },
+    {
+     "en": "Read musically, 2 : 3 : 4 divides the octave (2 : 1) into a fifth (3 : 2) and a fourth (4 : 3), while 2 : √8 : 4 divides it into two equal halves of irrational ratio √2, the tritone. Muzzulini points out that these principles admit only small whole-number ratios and so exclude equal temperament as something the ear cannot grasp. He also notes that Descartes’s numbers are string lengths (or durations), not frequencies, which were not yet the usual way to express pitch.",
+     "es": "Leído musicalmente, 2 : 3 : 4 divide la octava (2 : 1) en una quinta (3 : 2) y una cuarta (4 : 3), mientras que 2 : √8 : 4 la divide en dos mitades iguales de razón irracional √2, el tritono. Muzzulini señala que estos principios solo admiten razones de números enteros pequeños y, por tanto, excluyen el temperamento igual como algo que el oído no puede captar. Señala también que los números de Descartes son longitudes de cuerda (o duraciones), no frecuencias, que aún no eran la manera habitual de expresar la altura."
+    },
+    {
+     "en": "The axioms are applied first to time: durations must be equal, or in double or triple proportion, “according to the fifth and sixth Praeconsiderables” (<a href='#ch-3-p1'>ch-3-p1</a>). Sepper stresses that the same arithmetical proportion governs rhythm and tone alike.",
+     "es": "Los axiomas se aplican primero al tiempo: las duraciones deben ser iguales o estar en proporción doble o triple, «según el quinto y el sexto preliminar» (<a href='#ch-3-p1'>ch-3-p1</a>). Sepper subraya que la misma proporción aritmética rige tanto el ritmo como el tono."
+    }
+   ],
+   "refs": [
+    {
+     "src": "sepper1996",
+     "loc": "pp. 40, 44–45"
+    },
+    {
+     "src": "muzzulini2015",
+     "loc": "pp. 195–197"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "consonance",
+ "label": {
+  "en": "Consonance",
+  "es": "Consonancia"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Consonances",
+   "latin": "consonantiae",
+   "related": [
+    "pitch",
+    "degree",
+    "dissonance",
+    "proportion"
+   ],
+   "body": [
+    {
+     "en": "In chapter IV a consonance is defined by the way its sounds are produced: two sounds emitted at once, together, from different bodies (<a href='#ch-4-p1'>ch-4-p1</a>). The definition is purely positional; what makes such a pair pleasant is left for chapter V.",
+     "es": "En el capítulo IV la consonancia se define por el modo en que se producen sus sonidos: dos sonidos emitidos a la vez, juntos, por cuerpos distintos (<a href='#ch-4-p1'>ch-4-p1</a>). La definición es puramente posicional; qué hace grato ese par se deja para el capítulo V."
+    },
+    {
+     "fig": "three-manners-consonance",
+     "cap": {
+      "en": "Consonance: two sounds at the same moment, from two bodies.",
+      "es": "Consonancia: dos sonidos en el mismo instante, de dos cuerpos."
+     }
+    },
+    {
+     "en": "The first rule follows from the praeconsiderables: in consonances the diversity of the sounds must be less than in degrees, because simultaneous sounds tire the ear more than successive ones. Simultaneity makes the comparison harder, so it demands a simpler proportion.",
+     "es": "La primera regla se sigue de los preliminares: en las consonancias la diversidad de los sonidos debe ser menor que en los grados, porque los sonidos simultáneos cansan más al oído que los sucesivos. La simultaneidad hace la comparación más difícil y por eso exige una proporción más simple."
+    },
+    {
+     "en": "Chapter V develops the concept, beginning with the remark that the unison is not a consonance, since it has no difference of acute and grave, but stands to consonances as unity to numbers (<a href='#ch-5-p1'>ch-5-p1</a>). Sepper notes that Descartes finds the consonant relations by successively bisecting a single string. The treatment follows Zarlino’s system, with consonant thirds of ratio 5 : 4 — Cohen calls the treatise “Zarlino <i>more geometrico</i>”.",
+     "es": "El capítulo V desarrolla el concepto, empezando por la observación de que el unísono no es una consonancia, porque no hay en él diferencia de agudo y grave, sino que es a las consonancias lo que la unidad a los números (<a href='#ch-5-p1'>ch-5-p1</a>). Sepper señala que Descartes encuentra las relaciones consonantes bisecando sucesivamente una sola cuerda. El tratamiento sigue el sistema de Zarlino, con terceras consonantes de razón 5 : 4; Cohen llama al tratado «Zarlino <i>more geometrico</i>»."
+    },
+    {
+     "en": "<i>The annotation of chapter V and following is in preparation.</i>",
+     "es": "<i>La anotación del capítulo V y siguientes está en preparación.</i>"
+    }
+   ],
+   "refs": [
+    {
+     "src": "sepper1996",
+     "loc": "pp. 42–43"
+    },
+    {
+     "src": "muzzulini2015",
+     "loc": "pp. 194–195"
+    },
+    {
+     "src": "cohen1984",
+     "loc": "p. 163, cited in Muzzulini 2015, p. 194, n. 3"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

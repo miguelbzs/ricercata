@@ -1,0 +1,63 @@
+{
+ "id": "sensory-pleasure",
+ "label": {
+  "en": "Sensory pleasure (the praeconsiderables)",
+  "es": "Placer sensible (los preliminares)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Delectation",
+   "latin": "delectatio",
+   "related": [
+    "proportion",
+    "musical-affects",
+    "musical-time"
+   ],
+   "body": [
+    {
+     "en": "Before speaking of sound, Descartes lays down eight “Praeconsiderables” (<i>praenotanda</i>) valid for every sense. They work like the axioms of a geometry book: the later rules about time and pitch are justified by citing them by number (for example in <a href='#ch-3-p1'>ch-3-p1</a>).",
+     "es": "Antes de hablar del sonido, Descartes fija ocho «preliminares» (<i>praenotanda</i>) válidos para todos los sentidos. Funcionan como los axiomas de un libro de geometría: las reglas posteriores sobre el tiempo y la altura se justifican citándolos por su número (por ejemplo en <a href='#ch-3-p1'>ch-3-p1</a>)."
+    },
+    {
+     "en": "The chain is: (1) every sense is capable of some delight; (2) delight requires a certain proportion between the object and the sense — thunder and gunshots offend the ear as the sun dazzles the eye; (3) the object must not fall on the sense with too much difficulty and confusion — the intricate “Mother” of the astrolabe is regular but less pleasant to look at than its simpler net. Axioms 4–6 make “ease” measurable through proportion (see <i>Proportion</i>). (7) The most pleasing object is not the easiest nor the hardest, but one that neither fully satisfies the sense’s natural desire nor tires it. (8) Variety is most pleasing in all things.",
+     "es": "La cadena es: (1) todo sentido es capaz de algún deleite; (2) el deleite exige cierta proporción entre el objeto y el sentido: el trueno y los disparos ofenden el oído como el sol deslumbra la vista; (3) el objeto no debe caer sobre el sentido con demasiada dificultad y confusión: la intrincada «madre» del astrolabio es regular, pero menos agradable a la vista que su red, más sencilla. Los axiomas 4–6 hacen medible la «facilidad» por medio de la proporción (véase <i>Proporción</i>). (7) El objeto más grato no es el más fácil ni el más difícil, sino el que ni colma del todo el deseo natural del sentido ni lo cansa. (8) La variedad es gratísima en todas las cosas."
+    },
+    {
+     "fig": "ease",
+     "cap": {
+      "en": "Axiom 7: pleasure lies between the too easy and the too hard.",
+      "es": "Axioma 7: el placer está entre lo demasiado fácil y lo demasiado difícil."
+     }
+    },
+    {
+     "en": "Axioms 7 and 8 balance 4–6: if ease were everything, the simplest object would be the best. Descartes uses this balance at once: the drum, which offers nothing but time, may use measures of 5 or 7 so that the sense has more to do (<a href='#ch-3-p7'>ch-3-p7</a>).",
+     "es": "Los axiomas 7 y 8 equilibran los 4–6: si todo fuese facilidad, el objeto más simple sería el mejor. Descartes usa enseguida ese equilibrio: el tambor, que no ofrece más que tiempo, puede usar medidas de 5 o de 7 para que el sentido tenga más que hacer (<a href='#ch-3-p7'>ch-3-p7</a>)."
+    },
+    {
+     "en": "Sepper places the second axiom — delight as a proportion of object to sense — in a tradition that goes back to Aristotle and Aquinas, and reads the set as the basis of a mathematical aesthetics of sound. De Buzon describes the praenotanda as a system that derives the measurable properties of the sound object from the senses’ need of proportion; Van Wymeersch sees in them the classical criteria of beauty (unity, measure, proportion) now grounded in the fit between object and perceiving subject.",
+     "es": "Sepper sitúa el segundo axioma —el deleite como proporción entre objeto y sentido— en una tradición que se remonta a Aristóteles y a Tomás de Aquino, y lee el conjunto como la base de una estética matemática del sonido. De Buzon describe los <i>praenotanda</i> como un sistema que deduce las propiedades medibles del objeto sonoro de la exigencia de proporción de los sentidos; Van Wymeersch ve en ellos los criterios clásicos de la belleza (unidad, medida, proporción), fundados ahora en el ajuste entre el objeto y el sujeto que percibe."
+    }
+   ],
+   "refs": [
+    {
+     "src": "sepper1996",
+     "loc": "pp. 38–40"
+    },
+    {
+     "src": "buzon2015",
+     "loc": ""
+    },
+    {
+     "src": "vanwymeersch1996",
+     "loc": "p. 274"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

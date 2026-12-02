@@ -1,0 +1,60 @@
+{
+ "id": "musical-time",
+ "label": {
+  "en": "Musical time",
+  "es": "Tiempo musical"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Time",
+   "latin": "tempus",
+   "related": [
+    "proportion",
+    "meter",
+    "beat",
+    "grouping"
+   ],
+   "body": [
+    {
+     "en": "Time — “Duration” — is the first of the two affections of sound that music works with (<a href='#ch-1-p3'>ch-1-p3</a>), and the first Descartes treats. Chapter III derives its rules from the praeconsiderables: the parts of time must be equal, since equal parts are the easiest to perceive (axiom 4), or else in a double or triple proportion, since these are the easiest to distinguish (axioms 5–6). No further progression is allowed (<a href='#ch-3-p1'>ch-3-p1</a>).",
+     "es": "El tiempo —la «duración»— es la primera de las dos afecciones del sonido con que trabaja la música (<a href='#ch-1-p3'>ch-1-p3</a>), y la primera que trata Descartes. El capítulo III deduce sus reglas de los preliminares: las partes del tiempo deben ser iguales, porque las partes iguales son las más fáciles de percibir (axioma 4), o bien estar en proporción doble o triple, porque estas son las más fáciles de distinguir (axiomas 5–6). No se admite ninguna progresión más allá (<a href='#ch-3-p1'>ch-3-p1</a>)."
+    },
+    {
+     "en": "The test is experience: five equal notes against one cannot be sung without extreme difficulty. The obvious objection — four or eight notes against one are sung all the time — is answered arithmetically: 4 and 8 are not prime, so they create no new proportion but only multiply the double, as the notation itself shows, since such values are always written in combinations that halve and halve again (figs. 11–12, <a href='#ch-3-p2'>ch-3-p2</a>–<a href='#ch-3-p3'>ch-3-p3</a>).",
+     "es": "La prueba es la experiencia: cinco notas iguales contra una no pueden cantarse sin extrema dificultad. La objeción evidente —cuatro u ocho notas contra una se cantan constantemente— se responde aritméticamente: 4 y 8 no son primos, así que no generan una proporción nueva, sino que solo multiplican la doble, como muestra la propia notación, pues esos valores se escriben siempre en combinaciones que dividen por la mitad una y otra vez (figs. 11–12, <a href='#ch-3-p2'>ch-3-p2</a>–<a href='#ch-3-p3'>ch-3-p3</a>)."
+    },
+    {
+     "fig": "time-parts",
+     "cap": {
+      "en": "One duration set against 2, 3, 4 and 5 equal parts. Only the double and the triple are new proportions; 4 is the double taken twice; 5 is rejected.",
+      "es": "Una duración frente a 2, 3, 4 y 5 partes iguales. Solo la doble y la triple son proporciones nuevas; 4 es la doble tomada dos veces; 5 se rechaza."
+     }
+    },
+    {
+     "en": "From the two admissible proportions come the two kinds of measure, duple and triple (see <i>Meter</i>), marked by the beat (see <i>Beat</i>) and organised in groups of 8, 16, 32… members (see <i>Grouping</i>). The chapter ends with a qualification taken from axiom 8: time alone can give delight, as in the military drum, and there, because the sense has nothing else to attend to, measures of 5 or perhaps 7 parts are possible (<a href='#ch-3-p7'>ch-3-p7</a>).",
+     "es": "De las dos proporciones admisibles nacen las dos clases de compás, binario y ternario (véase <i>Compás</i>), marcadas por la percusión (véase <i>Percusión</i>) y organizadas en grupos de 8, 16, 32… miembros (véase <i>Agrupación</i>). El capítulo termina con una matización tomada del axioma 8: el tiempo solo puede dar deleite, como en el tambor militar, y allí, porque el sentido no tiene otra cosa que atender, caben medidas de 5 o quizá de 7 partes (<a href='#ch-3-p7'>ch-3-p7</a>)."
+    },
+    {
+     "en": "Sepper notes that rhythm, like tone, is governed by arithmetical proportion, and that for Descartes this proportion is realised over the whole song, not only in a single figure.",
+     "es": "Sepper observa que el ritmo, como el tono, se rige por la proporción aritmética, y que para Descartes esa proporción se realiza en toda la pieza, no solo en una figura aislada."
+    }
+   ],
+   "refs": [
+    {
+     "src": "sepper1996",
+     "loc": "pp. 44–45"
+    },
+    {
+     "src": "buzon2015",
+     "loc": ""
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

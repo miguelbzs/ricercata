@@ -1,0 +1,595 @@
+{
+ "book": "descartes-compendium-1653",
+ "scope": {
+  "en": "Chapters I–IV",
+  "es": "Capítulos I–IV"
+ },
+ "marks": [
+  {
+   "concept": "sound",
+   "para": "ch-1-p1",
+   "quote": "THe OBJECT of this Art is a Sound.",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "The object of music: sound.",
+    "es": "El objeto de la música: el sonido."
+   },
+   "term": "Sound"
+  },
+  {
+   "concept": "musical-affects",
+   "para": "ch-1-p2",
+   "quote": "The END; to delight, and move various Affections in us.",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "The double end of music: to delight and to move.",
+    "es": "El doble fin de la música: deleitar y conmover."
+   },
+   "term": "Affections"
+  },
+  {
+   "concept": "musical-affects",
+   "para": "ch-1-p2",
+   "quote": "Songs may bee made dolefull and delightfull at once",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Pleasure and emotion can diverge: a sad song can please.",
+    "es": "Placer y emoción pueden separarse: un canto triste puede agradar."
+   }
+  },
+  {
+   "concept": "musical-time",
+   "para": "ch-1-p3",
+   "quote": "the Differences therof in the reason of Duration or Time",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "First affection of sound: duration.",
+    "es": "Primera afección del sonido: la duración."
+   },
+   "term": "Time"
+  },
+  {
+   "concept": "pitch",
+   "para": "ch-1-p3",
+   "quote": "in the reason of its intension or modification into Acute or Grave",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Second affection of sound: acute and grave.",
+    "es": "Segunda afección del sonido: agudo y grave."
+   },
+   "term": "Acute or Grave"
+  },
+  {
+   "concept": "sound",
+   "para": "ch-1-p3",
+   "quote": "for concerning the quality of a Sound, from what body and how it may procede more gratefull, is the Argument of Physiologists",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Timbre is left to natural philosophy.",
+    "es": "El timbre se deja a la filosofía natural."
+   }
+  },
+  {
+   "concept": "sound",
+   "para": "ch-1-p4",
+   "quote": "This only thing seems to render the voice of Man the most gratefull of all other sounds; that it holds the greatest conformity to our spirits.",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "The human voice pleases most, by conformity with our spirits.",
+    "es": "La voz humana agrada más, por su conformidad con nuestros espíritus."
+   }
+  },
+  {
+   "concept": "sensory-pleasure",
+   "para": "ch-2-p1",
+   "quote": "EAch Sense is capable of some Delectation.",
+   "kind": "axiom",
+   "style": "info",
+   "note": {
+    "en": "Axiom 1: every sense can take delight.",
+    "es": "Axioma 1: todo sentido puede deleitarse."
+   },
+   "term": "Delectation"
+  },
+  {
+   "concept": "sensory-pleasure",
+   "para": "ch-2-p2",
+   "quote": "To this Delectation is required a certain proportion of the object to the sense.",
+   "kind": "axiom",
+   "style": "info",
+   "note": {
+    "en": "Axiom 2: delight needs a proportion between object and sense.",
+    "es": "Axioma 2: el deleite exige proporción entre objeto y sentido."
+   }
+  },
+  {
+   "concept": "sensory-pleasure",
+   "para": "ch-2-p2",
+   "quote": "the noise of Thunder, and the report of Guns are not convenient to Musick",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Disproportioned objects offend the sense.",
+    "es": "Los objetos desproporcionados ofenden al sentido."
+   }
+  },
+  {
+   "concept": "sensory-pleasure",
+   "para": "ch-2-p3",
+   "quote": "The Object must bee such, as that it fall not upon the Sense with too great Difficulty and Confusion.",
+   "kind": "axiom",
+   "style": "info",
+   "note": {
+    "en": "Axiom 3: no excessive difficulty or confusion.",
+    "es": "Axioma 3: ni dificultad ni confusión excesivas."
+   }
+  },
+  {
+   "concept": "sensory-pleasure",
+   "para": "ch-2-p3",
+   "quote": "such is the Mother in the Astrolabe",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "A regular but intricate figure pleases less than a simpler one.",
+    "es": "Una figura regular pero intrincada agrada menos que otra más simple."
+   }
+  },
+  {
+   "concept": "proportion",
+   "para": "ch-2-p4",
+   "quote": "That Object is more easily perceived by the sense, in which is found the least Difference of Parts.",
+   "kind": "axiom",
+   "style": "info",
+   "note": {
+    "en": "Axiom 4: less difference of parts, easier perception.",
+    "es": "Axioma 4: menos diferencia entre las partes, percepción más fácil."
+   }
+  },
+  {
+   "concept": "proportion",
+   "para": "ch-2-p5",
+   "quote": "The parts of an Object are said to bee lesse different each from other, when they mutually hold the greater proportion each to other.",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Axiom 5 defines “less different” by proportion.",
+    "es": "El axioma 5 define «menos diferentes» por la proporción."
+   },
+   "term": "proportion"
+  },
+  {
+   "concept": "proportion",
+   "para": "ch-2-p6",
+   "quote": "That proportion ought to be Arithmeticall, not Geometricall.",
+   "kind": "axiom",
+   "style": "info",
+   "note": {
+    "en": "Axiom 6: the proportion must be arithmetical.",
+    "es": "Axioma 6: la proporción debe ser aritmética."
+   },
+   "term": "Arithmeticall"
+  },
+  {
+   "concept": "proportion",
+   "para": "ch-2-p6",
+   "quote": "because, in that, there are not so many things advertible, since the Differences are every where equall",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Reason: equal differences give the sense less to attend to.",
+    "es": "Razón: las diferencias iguales dan al sentido menos que atender."
+   }
+  },
+  {
+   "concept": "proportion",
+   "para": "ch-2-p6",
+   "quote": "the parts AB, and BC, which are incommensurable",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Lines 2, 3, 4 against 2, √8, 4 (figs. 5–10).",
+    "es": "Líneas 2, 3, 4 frente a 2, √8, 4 (figs. 5–10)."
+   },
+   "figs": [
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "concept": "sensory-pleasure",
+   "para": "ch-2-p7",
+   "quote": "that which is perceived not so easily, as that that naturall desire, wherby the senses are carried towards their proper Objects, is not therby totally fulfilled; nor yet so hardly, as that the sense is therby tired",
+   "kind": "axiom",
+   "style": "info",
+   "note": {
+    "en": "Axiom 7: neither too easy nor too hard.",
+    "es": "Axioma 7: ni muy fácil ni muy difícil."
+   }
+  },
+  {
+   "concept": "sensory-pleasure",
+   "para": "ch-2-p8",
+   "quote": "Variety, is most gratefull in all things",
+   "kind": "axiom",
+   "style": "info",
+   "note": {
+    "en": "Axiom 8: variety pleases.",
+    "es": "Axioma 8: la variedad agrada."
+   },
+   "term": "Variety"
+  },
+  {
+   "concept": "musical-time",
+   "para": "ch-3-p1",
+   "quote": "ought to consist of equall Parts",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Time must be made of equal parts…",
+    "es": "El tiempo debe constar de partes iguales…"
+   }
+  },
+  {
+   "concept": "musical-time",
+   "para": "ch-3-p1",
+   "quote": "or of Parts which are in a double or triple proportion, nor is there any further progression allowable",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "…or of parts in double or triple proportion, and no other.",
+    "es": "…o de partes en proporción doble o triple, y ninguna otra."
+   }
+  },
+  {
+   "concept": "proportion",
+   "para": "ch-3-p1",
+   "quote": "according to the fifth and sixth Praeconsiderables",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "The axioms of proportion applied to time.",
+    "es": "Los axiomas de la proporción aplicados al tiempo."
+   }
+  },
+  {
+   "concept": "musical-time",
+   "para": "ch-3-p1",
+   "quote": "if against one note we should place (for instance) five equall ones; it could not be sung without extream difficulty",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Five against one: too unequal.",
+    "es": "Cinco contra una: demasiado desigual."
+   }
+  },
+  {
+   "concept": "musical-time",
+   "para": "ch-3-p2",
+   "quote": "these Numbers are not the first among themselves, and therefore doe not generate new proportions; but only multiply a double",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "4 and 8 only multiply the double (fig. 11).",
+    "es": "4 y 8 solo multiplican la doble (fig. 11)."
+   },
+   "figs": [
+    "11"
+   ]
+  },
+  {
+   "concept": "musical-time",
+   "para": "ch-3-p3",
+   "quote": "there is only a double proportion multiplyed",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "The notation halves and halves again (fig. 12).",
+    "es": "La notación divide por la mitad una y otra vez (fig. 12)."
+   },
+   "figs": [
+    "12"
+   ]
+  },
+  {
+   "concept": "meter",
+   "para": "ch-3-p4",
+   "quote": "there arise two kinds of Measures in Musick: namely by a Division into Three in time, or into Two",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Two kinds of measure: triple and duple.",
+    "es": "Dos clases de compás: ternario y binario."
+   },
+   "term": "Measures"
+  },
+  {
+   "concept": "beat",
+   "para": "ch-3-p4",
+   "quote": "this Division is noted by a percussion, or stroke, as they call it; which is ordained to assist our Imagination",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "The beat marks the division, to help the imagination.",
+    "es": "La percusión marca la división, para ayudar a la imaginación."
+   },
+   "term": "percussion, or stroke"
+  },
+  {
+   "concept": "grouping",
+   "para": "ch-3-p4",
+   "quote": "if the whole Tune be composed of 8, or 16, or 32, or 64, &c. members",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The piece in 8, 16, 32… members.",
+    "es": "La pieza en 8, 16, 32… miembros."
+   },
+   "term": "members"
+  },
+  {
+   "concept": "grouping",
+   "para": "ch-3-p4",
+   "quote": "And thus doth our Imagination proceed even to the end: where at length it conceives the whole Tune, as one intire thing composed of many equall members.",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The imagination grasps the whole as one.",
+    "es": "La imaginación capta el todo como una sola cosa."
+   }
+  },
+  {
+   "concept": "beat",
+   "para": "ch-3-p5",
+   "quote": "by a certain intension of the Spirit or breath, in Vocall Musick; or of the Touch, in Instrumental: so as from the beginning of each stroke, the sound is emitted more distinctly",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Without an audible beat, the onset of each stroke is stressed.",
+    "es": "Sin golpe audible, se acentúa el comienzo de cada golpe."
+   }
+  },
+  {
+   "concept": "beat",
+   "para": "ch-3-p5",
+   "quote": "that we may distinguish every stroke of the Musick, with a single motion of our bodies",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Dance: one motion of the body per stroke.",
+    "es": "La danza: un movimiento del cuerpo por golpe."
+   }
+  },
+  {
+   "concept": "beat",
+   "para": "ch-3-p5",
+   "quote": "Beasts may dance to number",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "Even animals can be taught to keep time.",
+    "es": "Incluso los animales pueden aprender a llevar el compás."
+   }
+  },
+  {
+   "concept": "musical-affects",
+   "para": "ch-3-p6",
+   "quote": "a slow measure doth excite in us gentle, and sluggish motions",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Slow measure, slow passions; quick measure, quick ones.",
+    "es": "Compás lento, pasiones lentas; rápido, pasiones rápidas."
+   }
+  },
+  {
+   "concept": "meter",
+   "para": "ch-3-p6",
+   "quote": "a Quadrate, or such as is perpetually resolved into equals, is slower and duller, then a Tertiate",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Duple is duller than triple.",
+    "es": "El binario es más apagado que el ternario."
+   }
+  },
+  {
+   "concept": "musical-affects",
+   "para": "ch-3-p6",
+   "quote": "doth depend upon the exquisite cognition of the Motions of the Minde",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "A full account would need a theory of the passions.",
+    "es": "Una explicación completa exigiría una teoría de las pasiones."
+   }
+  },
+  {
+   "concept": "musical-time",
+   "para": "ch-3-p7",
+   "quote": "so great is the force of Time in Musick, as that it alone can of it selfe adfer a certain Delectation",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Time alone can delight.",
+    "es": "El tiempo solo puede deleitar."
+   }
+  },
+  {
+   "concept": "musical-time",
+   "para": "ch-3-p7",
+   "quote": "that Military Instrument, the Drum",
+   "kind": "example",
+   "style": "info",
+   "note": {
+    "en": "The drum may use 5 or 7 parts: variety for a sense with little else to do.",
+    "es": "El tambor puede usar 5 o 7 partes: variedad para un sentido sin otra cosa que hacer."
+   }
+  },
+  {
+   "concept": "pitch",
+   "para": "ch-4-p1",
+   "quote": "THis may be considered chiefly in three manners, or wayes",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Three ways two sounds can differ in pitch.",
+    "es": "Tres maneras en que dos sonidos difieren en altura."
+   }
+  },
+  {
+   "concept": "consonance",
+   "para": "ch-4-p1",
+   "quote": "in sounds which are emitted at once and together from divers bodies",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Together, from different bodies.",
+    "es": "A la vez, de cuerpos distintos."
+   }
+  },
+  {
+   "concept": "degree",
+   "para": "ch-4-p1",
+   "quote": "in those which are emitted successively from the same voyce",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "In succession, from one voice.",
+    "es": "Sucesivos, de una misma voz."
+   }
+  },
+  {
+   "concept": "dissonance",
+   "para": "ch-4-p1",
+   "quote": "in those which are emitted successively from divers voyces, or sonorous bodies",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "In succession, from different voices.",
+    "es": "Sucesivos, de voces distintas."
+   }
+  },
+  {
+   "concept": "consonance",
+   "para": "ch-4-p1",
+   "quote": "Consonances",
+   "kind": "definition",
+   "style": "term",
+   "note": {
+    "en": "The name given to the first manner.",
+    "es": "El nombre de la primera manera."
+   }
+  },
+  {
+   "concept": "degree",
+   "para": "ch-4-p1",
+   "quote": "Degrees",
+   "kind": "definition",
+   "style": "term",
+   "note": {
+    "en": "The name given to the second manner.",
+    "es": "El nombre de la segunda manera."
+   }
+  },
+  {
+   "concept": "dissonance",
+   "para": "ch-4-p1",
+   "quote": "Dissonancies",
+   "kind": "definition",
+   "style": "term",
+   "note": {
+    "en": "The name given to the third manner.",
+    "es": "El nombre de la tercera manera."
+   }
+  },
+  {
+   "concept": "dissonance",
+   "para": "ch-4-p1",
+   "quote": "which come nearer to Consonances",
+   "kind": "relation",
+   "style": "info",
+   "note": {
+    "en": "Relations between voices lie closer to consonance than degrees do.",
+    "es": "Las relaciones entre voces están más cerca de la consonancia que los grados."
+   }
+  },
+  {
+   "concept": "consonance",
+   "para": "ch-4-p1",
+   "quote": "the Diversity of Sounds ought to be lesse, than in Degrees",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Simultaneous sounds tolerate less diversity than successive ones.",
+    "es": "Los sonidos simultáneos toleran menos diversidad que los sucesivos."
+   }
+  },
+  {
+   "concept": "dissonance",
+   "para": "ch-4-p1",
+   "quote": "such Dissonancies, as are tolerated in relation",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "The same ordering between degrees and relations.",
+    "es": "El mismo orden entre grados y relaciones."
+   }
+  },
+  {
+   "concept": "pitch",
+   "para": "ch-10-p6",
+   "quote": "by how much the more Acute a sound is, by so much the more strongly doth it strike the eares",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Later: acute sounds strike the ear more strongly.",
+    "es": "Más adelante: los sonidos agudos hieren el oído con más fuerza."
+   }
+  },
+  {
+   "concept": "consonance",
+   "para": "ch-5-p1",
+   "quote": "an Unison is no Consonance",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Chapter V begins: the unison is not a consonance.",
+    "es": "Comienza el capítulo V: el unísono no es consonancia."
+   }
+  },
+  {
+   "concept": "degree",
+   "para": "ch-10-p1",
+   "quote": "two causes chiefly are Degrees required in Musick",
+   "kind": "proposition",
+   "style": "info",
+   "note": {
+    "en": "Chapter X: why degrees are needed.",
+    "es": "Capítulo X: por qué se necesitan los grados."
+   }
+  },
+  {
+   "concept": "dissonance",
+   "para": "ch-11-p1",
+   "quote": "are called Dissonances",
+   "kind": "definition",
+   "style": "info",
+   "note": {
+    "en": "Chapter XI: all other intervals.",
+    "es": "Capítulo XI: todos los demás intervalos."
+   }
+  }
+ ]
+}

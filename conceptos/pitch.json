@@ -1,0 +1,56 @@
+{
+ "id": "pitch",
+ "label": {
+  "en": "Pitch (acute and grave)",
+  "es": "Altura (agudo y grave)"
+ },
+ "authors": {
+  "descartes-compendium-1653": {
+   "author": "René Descartes",
+   "work": "Musicae Compendium (1618; English 1653)",
+   "term": "Acute or Grave",
+   "latin": "acutum et grave",
+   "related": [
+    "consonance",
+    "degree",
+    "dissonance",
+    "sound"
+   ],
+   "body": [
+    {
+     "en": "The second affection of sound is its “intension or modification into Acute or Grave” (<a href='#ch-1-p3'>ch-1-p3</a>): what we call pitch. As with time, Descartes treats it only through relations between sounds, never through a single sound in isolation.",
+     "es": "La segunda afección del sonido es su «intensión o modificación en agudo o grave» (<a href='#ch-1-p3'>ch-1-p3</a>): lo que llamamos altura. Como con el tiempo, Descartes la trata solo a través de relaciones entre sonidos, nunca a partir de un sonido aislado."
+    },
+    {
+     "en": "Chapter IV sets out the three ways in which two sounds may differ in pitch, and so the plan of the rest of the treatise: sounds emitted together from different bodies give consonances; sounds emitted one after another by the same voice give degrees; sounds emitted one after another by different voices give the dissonances heard “in relation” (<a href='#ch-4-p1'>ch-4-p1</a>).",
+     "es": "El capítulo IV expone las tres maneras en que dos sonidos pueden diferir en altura, y con ello el plan del resto del tratado: sonidos emitidos a la vez por cuerpos distintos dan las consonancias; sonidos emitidos uno tras otro por la misma voz dan los grados; sonidos emitidos uno tras otro por voces distintas dan las disonancias que se oyen «en relación» (<a href='#ch-4-p1'>ch-4-p1</a>)."
+    },
+    {
+     "fig": "three-manners",
+     "cap": {
+      "en": "The three manners of chapter IV: vertical, horizontal within one voice, and diagonal between voices.",
+      "es": "Las tres maneras del capítulo IV: vertical, horizontal en una voz y diagonal entre voces."
+     }
+    },
+    {
+     "en": "Pitch is measured, as Muzzulini notes, by string lengths on the monochord, not by frequencies. Later, Descartes adds a physical observation that affects the whole system: an acute sound requires more force of breath or of stroke and strikes the ear more strongly than a grave one (<a href='#ch-10-p6'>ch-10-p6</a>).",
+     "es": "La altura se mide, como señala Muzzulini, por longitudes de cuerda en el monocordio, no por frecuencias. Más adelante, Descartes añade una observación física que afecta a todo el sistema: un sonido agudo exige más fuerza de aliento o de golpe y hiere el oído con más fuerza que uno grave (<a href='#ch-10-p6'>ch-10-p6</a>)."
+    }
+   ],
+   "refs": [
+    {
+     "src": "buzon2015",
+     "loc": ""
+    },
+    {
+     "src": "muzzulini2015",
+     "loc": "p. 197"
+    },
+    {
+     "src": "descartes-latin",
+     "loc": ""
+    }
+   ]
+  }
+ }
+}

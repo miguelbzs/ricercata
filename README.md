@@ -23,6 +23,9 @@ Una carpeta por texto, con la misma organización:
   figuras/          figuras redibujadas (svg/), ejemplos musicales (mei/), leyendas en/es, recortes del facsímil
   portada/          miniatura de la portada original, recortada al papel
   texto/            página publicada (index.html) y recortes del facsímil para la vista partida
+  anotaciones/      anotaciones.json (marcas sobre el texto) y la página publicada (index.html)
+conceptos/          un archivo por concepto (<id>.json, id en inglés actual), con una sección por texto; figuras/ explicativas
+bibliografia.json   estudios citados en las explicaciones
 tools/              scripts de conversión y plantilla de la página
 logo/               logo e icono
 index.html          portada del sitio
@@ -39,3 +42,5 @@ index.html          portada del sitio
 - La web está en inglés por defecto, con versión en castellano seleccionable. El texto original no se traduce.
 - Los identificadores de párrafo están siempre en inglés (`ch-2-p6`) y son estables: no se edita `fuente/`.
 - Tipografía: Noto Serif (texto) y Noto Sans condensada (títulos); fondo `#F2F0EF`, acento carmín `#9e1b24`.
+- Anotaciones: el resaltado carmín claro nombra un concepto central; el subrayado carmín marca lo que lo define, explica o relaciona. Cada marca lleva su clase (definición, axioma, proposición, relación, ejemplo). Solo se marcan las apariciones sustantivas.
+- La explicación del panel de anotaciones es la sección del autor en `conceptos/<id>.json`: la misma que mostrará la página del concepto. Se apoya en estudios especializados, citados al final de cada explicación (claves de `bibliografia.json`), nunca en fuentes sin autor.
