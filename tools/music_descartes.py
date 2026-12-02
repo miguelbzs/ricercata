@@ -156,7 +156,7 @@ def f29(orig):
     m = ("2", "4", "num" if orig else "") if not orig else None
     s = score("Fig. 29", sds, ms, meter=None if orig else ("2", "4", ""), controls="")
     return s
-FIGS["29"] = (f29(True), f29(False), [(f"s{k}0", f"b{k}", True) for k in range(4)])
+FIGS["29"] = (f29(True), f29(False), [])  # las líneas de puntos del original (barras de compás) se omiten
 
 meta_p = os.path.join(SVG_DIR, "meta.json")
 meta = json.load(open(meta_p))

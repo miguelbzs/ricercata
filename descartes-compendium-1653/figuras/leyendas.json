@@ -92,7 +92,7 @@
   "es": "Contratenor y Bassus."
  },
  "29": {
-  "en": "Diminution: four notes of the Superius against each note of the Bass; the first consonant, the second may be dissonant if it moves by degree. Syncopa: the end of one note sounds with the beginning of another in the opposite part. The diagonal strokes inside the Superius bars of the original are left out; the dotted lines join each bass note with the first note above it.",
-  "es": "Disminución: contra cada nota del bajo, cuatro del superius; la primera consonante, la segunda puede disonar si va por grado. Síncopa: el final de una nota suena con el comienzo de otra en la voz contraria. Se omiten los trazos oblicuos que el original dibuja dentro de los compases del Superius; las líneas de puntos unen cada nota del bajo con la primera de arriba."
+  "en": "Diminution: four notes of the Superius against each note of the Bass; the first consonant, the second may be dissonant if it moves by degree. Syncopa: the end of one note sounds with the beginning of another in the opposite part. The diagonal strokes inside the Superius bars and the dotted bar lines between the parts are left out for simplicity.",
+  "es": "Disminución: contra cada nota del bajo, cuatro del superius; la primera consonante, la segunda puede disonar si va por grado. Síncopa: el final de una nota suena con el comienzo de otra en la voz contraria. Para simplificar, se omiten los trazos oblicuos dentro de los compases del Superius y las barras de compás punteadas entre las voces."
  }
 }
