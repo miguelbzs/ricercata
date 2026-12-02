@@ -51,6 +51,16 @@ def smufl(code, x, y, space, title=""):
 
 
 G_CLEF, C_CLEF, F_CLEF, FLAT, NATURAL = "E050", "E05C", "E062", "E260", "E261"
+# extensión de cada glifo sobre y bajo su origen (unidades de la fuente, de Leipzig.xml)
+EXTENT = {G_CLEF: (1083, 655), C_CLEF: (502, 502), F_CLEF: (251, 581), FLAT: (469, 175), NATURAL: (351, 351)}
+
+
+def smufl_fit(code, x, y, up, down, title="", cap=.06, room=.72):
+    """Glifo con su origen en la línea (y) y escalado para que no toque las líneas vecinas:
+    up/down = distancia a la línea de arriba y de abajo; ocupa como mucho room de cada hueco."""
+    a, b = EXTENT[code]
+    k = min(cap, room * up / a, room * down / b)
+    return smufl(code, x, y, k * 250, title)
 
 
 def save(n, s, mode="block", caption="", alt=""):
@@ -352,12 +362,26 @@ for d, x in [(left, 222), (mids, 326), (right, 412)]:
         b += T(x, y26(v) - 3, sy, 12, italic=True)
 for v, lab in [(384, "&amp;c. 405"), (432, "432"), (486, "480 or 486"), (540, "540")]:
     b += T(232, y26(v) - 3, lab, 11)
-CS = 9  # espacio de pentagrama de los glifos en esta figura
-for x in (74, 360):  # claves: sol en G, do en C, fa en F (en las dos mitades)
-    b += smufl(G_CLEF, x, y26(120), CS, "G clef") + smufl(C_CLEF, x, y26(180), CS, "C clef")
-b += smufl(F_CLEF, 74, y26(270), CS, "F clef") + smufl(F_CLEF, 360, y26(270), CS, "F clef") + smufl(F_CLEF, 360, y26(540), CS, "F clef")
+ROWS = [v for _, v in R26]
+
+
+def gaps(v):
+    i = ROWS.index(v)
+    up = y26(v) - y26(ROWS[i - 1]) if i > 0 else None
+    down = y26(ROWS[i + 1]) - y26(v) if i + 1 < len(ROWS) else None
+    return up or down, down or up  # en los extremos, el mismo hueco que al otro lado
+
+
+def glyph26(code, x, v, title):
+    return smufl_fit(code, x, y26(v), *gaps(v), title)
+
+
+for x in (74, 360):  # claves: sol en G, do en C, fa en F (en las dos mitades), sin tocar las filas vecinas
+    b += glyph26(G_CLEF, x, 120, "G clef") + glyph26(C_CLEF, x, 180, "C clef")
+b += glyph26(F_CLEF, 74, 270, "F clef") + glyph26(F_CLEF, 360, 270, "F clef")
+b += smufl_fit(F_CLEF, 360, y26(540), *gaps(270), "F clef")  # mismo tamaño que las otras claves de fa
 for v in (96, 192, 384):
-    b += smufl(FLAT, 150, y26(v), CS, "flat") + smufl(NATURAL, 448, y26(v), CS, "natural")
+    b += glyph26(FLAT, 150, v, "flat") + glyph26(NATURAL, 448, v, "natural")
 save(26, svg(580, 630, b), "block",
      "Los tres órdenes de la escala en tres octavas (72–540), con las claves de sol, do y fa, y las voces en b y en ♮.",
      "Tabla de líneas con letras de notas, números y sílabas")
@@ -380,15 +404,12 @@ def voice_staff(x0, title, lines, spaces, letters_side, clef=None, below=None):
         b += T(x0 + w * .68, y + 5, num, 12)
         lx = x0 + 18 if letters_side == "L" else x0 + w - 18
         b += T(lx, y + 4, let, 12, weight=600)
-    cs = sp * .45  # claves pequeñas, como en el impreso; la línea que fijan es la buena
     cx = x0 + (46 if letters_side == "L" else 32)
     line = {"G": 3, "C": 1, "Clow": 3, "F": 1}.get(clef)  # línea (desde arriba) que fija la clave
-    if clef == "G":
-        b += smufl(G_CLEF, cx, top + line * sp, cs, "G clef")
-    elif clef in ("C", "Clow"):
-        b += smufl(C_CLEF, cx, top + line * sp, cs, "C clef")
-    elif clef == "F":
-        b += smufl(F_CLEF, cx, top + line * sp, cs, "F clef")
+    code = {"G": G_CLEF, "C": C_CLEF, "Clow": C_CLEF, "F": F_CLEF}.get(clef)
+    if code:
+        up = down = sp
+        b += smufl_fit(code, cx, top + line * sp, up, down, {"G": "G clef", "F": "F clef"}.get(clef, "C clef"))
     return b
 
 

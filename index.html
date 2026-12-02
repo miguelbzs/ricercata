@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ricercata · an online music theory encyclopedia</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="-2 4 118 118" fill="#9e1b24"%3E%3Cellipse cx="30" cy="109" rx="16.5" ry="11.5" transform="rotate(-22 30 109)"/%3E%3Cpath d="M39.69 104.89 L39.69 8 Q39.69 8 40.69 8 L45.89 8 L45.89 105.59 Z"/%3E%3Cpath fill-rule="evenodd" d="M44.893389330200314 8 L45.893389330200314 8 C69.8933893302003 8 87.8933893302003 17 87.8933893302003 35 C87.8933893302003 50 75.8933893302003 57 59.893389330200314 59 C75.8933893302003 64 87.8933893302003 76 87.8933893302003 90 C87.8933893302003 100 92.8933893302003 106 99.8933893302003 108 C87.8933893302003 110 73.8933893302003 104 71.8933893302003 92 C70.8933893302003 80 61.893389330200314 70 44.893389330200314 66 Z M45.893389330200314 14 C59.893389330200314 14 70.8933893302003 19 70.8933893302003 33 C70.8933893302003 46 60.893389330200314 52 45.893389330200314 53 Z"/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0zNy41IC0zMC41IDE5MCAxOTAiIGZpbGw9IiM5ZTFiMjQiPjxlbGxpcHNlIGN4PSIzMCIgY3k9IjEwOSIgcng9IjE2LjUiIHJ5PSIxMS41IiB0cmFuc2Zvcm09InJvdGF0ZSgtMjIgMzAgMTA5KSIvPjxwYXRoIGQ9Ik0zOS42OSAxMDQuODkgTDM5LjY5IDggUTM5LjY5IDggNDAuNjkgOCBMNDUuODkgOCBMNDUuODkgMTA1LjU5IFoiLz48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik00NC44OTMzODkzMzAyMDAzMTQgOCBMNDUuODkzMzg5MzMwMjAwMzE0IDggQzY5Ljg5MzM4OTMzMDIwMDMgOCA4Ny44OTMzODkzMzAyMDAzIDE3IDg3Ljg5MzM4OTMzMDIwMDMgMzUgQzg3Ljg5MzM4OTMzMDIwMDMgNTAgNzUuODkzMzg5MzMwMjAwMyA1NyA1OS44OTMzODkzMzAyMDAzMTQgNTkgQzc1Ljg5MzM4OTMzMDIwMDMgNjQgODcuODkzMzg5MzMwMjAwMyA3NiA4Ny44OTMzODkzMzAyMDAzIDkwIEM4Ny44OTMzODkzMzAyMDAzIDEwMCA5Mi44OTMzODkzMzAyMDAzIDEwNiA5OS44OTMzODkzMzAyMDAzIDEwOCBDODcuODkzMzg5MzMwMjAwMyAxMTAgNzMuODkzMzg5MzMwMjAwMyAxMDQgNzEuODkzMzg5MzMwMjAwMyA5MiBDNzAuODkzMzg5MzMwMjAwMyA4MCA2MS44OTMzODkzMzAyMDAzMTQgNzAgNDQuODkzMzg5MzMwMjAwMzE0IDY2IFogTTQ1Ljg5MzM4OTMzMDIwMDMxNCAxNCBDNTkuODkzMzg5MzMwMjAwMzE0IDE0IDcwLjg5MzM4OTMzMDIwMDMgMTkgNzAuODkzMzg5MzMwMjAwMyAzMyBDNzAuODkzMzg5MzMwMjAwMyA0NiA2MC44OTMzODkzMzAyMDAzMTQgNTIgNDUuODkzMzg5MzMwMjAwMzE0IDUzIFoiLz48L3N2Zz4=">
 <link rel="icon" type="image/png" sizes="32x32" href="logo/icono-32.png">
 <link rel="apple-touch-icon" href="logo/icono-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,6 +38,16 @@ h2{font-size:15px;font-weight:600;color:var(--mute);margin:40px 0 12px}
 .st li{border:1px solid var(--rule);border-radius:20px;padding:3px 12px}
 .st li.ok{border-color:var(--acc);color:var(--acc)}
 .st a{color:inherit}
+.find{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:flex-end;margin:0 0 6px}
+.find label{display:flex;flex-direction:column;gap:4px;font:600 13px/1.2 var(--sans);font-stretch:75%;color:var(--mute)}
+.find input,.find select{font:16px/1.2 "Noto Serif",Georgia,serif;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:9px 10px;min-height:44px}
+.find input:focus,.find select:focus{outline:2px solid var(--acc);outline-offset:1px}
+.find .q{flex:1 1 240px}.find .q input{width:100%}
+.find .yr input{width:6.5em}
+.find button{font:600 14px/1 var(--sans);font-stretch:75%;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--mute);cursor:pointer}
+.find button:hover{color:var(--ink);border-color:var(--ink)}
+.count{font-size:14px;color:var(--mute);margin:8px 0 0}
+.none{padding:22px 0;color:var(--mute);border-top:1px solid var(--rule)}
 footer{margin-top:48px;font-size:14px;color:var(--mute)}
 footer a{color:var(--acc)}
 @media(max-width:640px){.flow{grid-template-columns:1fr 1fr}.book{grid-template-columns:minmax(0,1fr) 84px;gap:16px}}
@@ -58,6 +68,15 @@ footer a{color:var(--acc)}
 </ol>
 
 <h2><span class="en">Texts</span><span class="es" lang="es">Textos</span></h2>
+<form class="find" role="search" onsubmit="return false">
+<label class="q"><span class="en">Author or title</span><span class="es" lang="es">Autor u obra</span><input id="fq" type="search" autocomplete="off" list="authors"></label>
+<datalist id="authors"></datalist>
+<label class="yr"><span class="en">From</span><span class="es" lang="es">Desde</span><input id="fy0" type="number" inputmode="numeric" min="0" max="2100" step="1" placeholder="1500"></label>
+<label class="yr"><span class="en">To</span><span class="es" lang="es">Hasta</span><input id="fy1" type="number" inputmode="numeric" min="0" max="2100" step="1" placeholder="1950"></label>
+<label class="by"><span class="en">Date</span><span class="es" lang="es">Fecha</span><select id="fby"><option value="written" data-en="written" data-es="de escritura">written</option><option value="edition" data-en="of the edition" data-es="de la edición">of the edition</option></select></label>
+<button type="button" id="freset"><span class="en">Clear</span><span class="es" lang="es">Borrar</span></button>
+</form>
+<p class="count" id="fcount" aria-live="polite"></p>
 <div id="books"></div>
 
 <footer><span class="en">Sources and code on</span><span class="es" lang="es">Fuentes y código en</span> <a href="https://github.com/miguelbzs/ricercata">github.com/miguelbzs/ricercata</a>.</footer>
@@ -66,18 +85,35 @@ footer a{color:var(--acc)}
 {
 const BOOKS=[
  {dir:'descartes-compendium-1653',author:'René Descartes',work:'Musicae Compendium',edition:'Renatus Des-Cartes Excellent Compendium of Musick',
+  written:1618,edition_year:1653,
   meta:{en:'Written 1618 · English edition, London 1653',es:'Escrita en 1618 · edición inglesa, Londres 1653'},
   cover:'portada/portada.jpg',stages:{text:true,annotation:false,synthesis:false,exploration:false}}
 ];
 const STAGES=[['text',{en:'Base text',es:'Texto base'},'texto/'],['annotation',{en:'Annotation',es:'Anotación'}],['synthesis',{en:'Synthesis',es:'Síntesis'}],['exploration',{en:'Exploration',es:'Exploración'}]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const bi=o=>`<span class="en">${esc(o.en)}</span><span class="es" lang="es">${esc(o.es)}</span>`;
-document.getElementById('books').innerHTML=BOOKS.map(b=>`<article class="book"><div>
+const card=b=>`<article class="book"><div>
 <p class="au">${esc(b.author)}</p>
 <h3><a href="${esc(b.dir)}/texto/">${esc(b.work)}</a></h3><p>${bi(b.meta)}</p>
 <ul class="st">${STAGES.map(([k,n,h])=>{const ok=b.stages[k];return `<li class="${ok?'ok':''}">${ok?'✓ ':''}${ok&&h?`<a href="${esc(b.dir)}/${esc(h)}">${bi(n)}</a>`:bi(n)}</li>`}).join('')}</ul></div>
-<a class="cover" href="${esc(b.dir)}/texto/"><img src="${esc(b.dir)}/${esc(b.cover)}" alt="${esc(b.edition)}: title page" loading="lazy"></a></article>`).join('');
-function setLang(l){document.documentElement.dataset.lang=l;document.querySelectorAll('.lang button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.l===l)));try{localStorage.setItem('lang',l)}catch(e){}}
+<a class="cover" href="${esc(b.dir)}/texto/"><img src="${esc(b.dir)}/${esc(b.cover)}" alt="${esc(b.edition)}: title page" loading="lazy"></a></article>`;
+// buscador: autor u obra (sin tildes ni mayúsculas) y rango de años
+const fold=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const $=id=>document.getElementById(id);
+$('authors').innerHTML=[...new Set(BOOKS.map(b=>b.author))].map(a=>`<option value="${esc(a)}">`).join('');
+function render(){
+ const q=fold($('fq').value.trim()),y0=parseInt($('fy0').value,10),y1=parseInt($('fy1').value,10),by=$('fby').value;
+ const lo=isNaN(y0)?-Infinity:y0,hi=isNaN(y1)?Infinity:y1;
+ const list=BOOKS.filter(b=>{const y=by==='edition'?b.edition_year:b.written;
+  return (!q||fold(b.author+' '+b.work+' '+b.edition).includes(q))&&y>=Math.min(lo,hi)&&y<=Math.max(lo,hi)});
+ $('books').innerHTML=list.length?list.map(card).join(''):`<p class="none">${bi({en:'No texts match this search.',es:'Ningún texto coincide con la búsqueda.'})}</p>`;
+ const n=list.length,t=BOOKS.length;
+ $('fcount').innerHTML=n===t?bi({en:`${t} text${t>1?'s':''}`,es:`${t} texto${t>1?'s':''}`}):bi({en:`${n} of ${t} texts`,es:`${n} de ${t} textos`});
+}
+['fq','fy0','fy1','fby'].forEach(id=>$(id).addEventListener('input',render));
+$('freset').addEventListener('click',()=>{['fq','fy0','fy1'].forEach(id=>$(id).value='');render()});
+render();
+function setLang(l){document.documentElement.dataset.lang=l;document.querySelectorAll('#fby option').forEach(o=>o.textContent=o.dataset[l]);document.querySelectorAll('.lang button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.l===l)));try{localStorage.setItem('lang',l)}catch(e){}}
 let l0='en';try{l0=localStorage.getItem('lang')||'en'}catch(e){}setLang(l0);
 document.addEventListener('click',e=>{const x=e.target.closest('.lang button');if(x)setLang(x.dataset.l)});
 }
