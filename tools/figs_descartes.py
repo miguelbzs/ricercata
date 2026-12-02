@@ -55,8 +55,10 @@ G_CLEF, C_CLEF, F_CLEF, FLAT, NATURAL = "E050", "E05C", "E062", "E260", "E261"
 EXTENT = {G_CLEF: (1083, 655), C_CLEF: (502, 502), F_CLEF: (251, 581), FLAT: (469, 175), NATURAL: (351, 351)}
 
 
-def smufl_fit(code, x, y, up, down, title="", cap=.06, room=.72):
-    """Glifo con su origen en la línea (y) y escalado para que no toque las líneas vecinas:
+def smufl_fit(code, x, y, up, down, title="", cap=.06, room=.42):
+    """Glifo con su origen en la línea (y), escalado para quedarse en la franja de su línea.
+    En estas figuras cada línea es un «unigrama» independiente (la línea es la nota): una clave o
+    una alteración pertenece solo a su línea y no puede acercarse a otra más que a la suya.
     up/down = distancia a la línea de arriba y de abajo; ocupa como mucho room de cada hueco."""
     a, b = EXTENT[code]
     k = min(cap, room * up / a, room * down / b)
