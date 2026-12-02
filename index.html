@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harmony · tratados de armonía</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F2F0EF,#1b1a19);--ink:light-dark(#1d1b19,#e9e6e3);--mute:light-dark(#6b645e,#a39b94);--rule:light-dark(#d8d3cf,#3a3633);--acc:light-dark(#9e1b24,#e07a7f);--card:light-dark(#ebe8e6,#242220)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Lora,Georgia,serif}
+main{max-width:820px;margin:0 auto;padding:clamp(32px,6vw,80px) max(5vw,18px) 80px}
+h1{font-weight:700;font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 14px}
+.lead{color:var(--mute);margin:0 0 36px;max-width:60ch}
+h2{font-size:15px;font-weight:600;color:var(--mute);margin:40px 0 12px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 8px;padding:0;list-style:none;counter-reset:s}
+.flow li{background:var(--card);border-radius:6px;padding:12px 14px;font-size:14.5px;line-height:1.4;counter-increment:s}
+.flow li::before{content:counter(s);display:block;font-weight:700;color:var(--acc);font-size:20px}
+.book{border-top:1px solid var(--rule);padding:22px 0}
+.book h3{font-size:24px;font-weight:700;line-height:1.2;margin:0 0 4px}
+.book h3 a{color:var(--ink);text-decoration:none}
+.book h3 a:hover{color:var(--acc)}
+.book p{margin:0 0 14px;color:var(--mute);font-size:15px}
+.st{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none;font-size:14px}
+.st li{border:1px solid var(--rule);border-radius:20px;padding:3px 12px}
+.st li.ok{border-color:var(--acc);color:var(--acc)}
+.st a{color:inherit}
+footer{margin-top:48px;font-size:14px;color:var(--mute)}
+footer a{color:var(--acc)}
+@media(max-width:600px){.flow{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>Harmony</h1>
+<p class="lead">La armonía musical leída en sus tratados clásicos, como un libro de matemáticas: conceptos, axiomas, proposiciones y ejemplos, cada uno anclado a la frase exacta del texto original y comparado entre autores.</p>
+
+<h2>Método</h2>
+<ol class="flow">
+<li>Texto base íntegro y original</li>
+<li>Anotación: conceptos, axiomas, relaciones, ejemplos</li>
+<li>Versión esquemática en orden de exposición</li>
+<li>Fichas de concepto (es / en) entre autores</li>
+</ol>
+
+<h2>Textos</h2>
+<div id="books"></div>
+
+<footer>Código y fuentes en <a href="https://github.com/miguelbzs/harmony">github.com/miguelbzs/harmony</a>.</footer>
+</main>
+<script>
+{
+const BOOKS=[
+ {dir:'descartes-compendium-1653',title:'Descartes, Excellent Compendium of Musick',
+  meta:'Londres, 1653 · trad. y Animadversions de William Brouncker · original latino de 1618',
+  stages:[['Texto base','texto/',true],['Anotación',null,false],['Esquema',null,false],['Fichas',null,false]]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('books').innerHTML=BOOKS.map(b=>`<article class="book">
+<h3><a href="${esc(b.dir)}/texto/">${esc(b.title)}</a></h3><p>${esc(b.meta)}</p>
+<ul class="st">${b.stages.map(([n,h,ok])=>`<li class="${ok?'ok':''}">${ok?'✓ ':''}${h?`<a href="${esc(b.dir)}/${esc(h)}">${esc(n)}</a>`:esc(n)}</li>`).join('')}</ul></article>`).join('');
+}
+</script>
+</body>
+</html>

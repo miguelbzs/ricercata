@@ -11,6 +11,8 @@ Estudio de la armonía musical a partir de tratados clásicos de armonía y acú
 
 ## Estructura
 
+Web: https://miguelbzs.github.io/harmony/ (GitHub Pages desde `main`, raíz).
+
 Una carpeta por texto:
 
 ```
