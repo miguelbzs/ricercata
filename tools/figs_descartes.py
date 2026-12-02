@@ -5,7 +5,7 @@ Las posiciones que en el original son medidas (divisiones de cuerda, escalas)
 se calculan a partir de los números que el propio libro da.
 Uso: python3 figs_descartes.py <carpeta_salida>
 """
-import math, os, sys, json
+import math, os, re, sys, json
 
 FONT = "Noto Serif, Noto Music, serif"
 OUT = sys.argv[1] if len(sys.argv) > 1 else "svg"
@@ -32,6 +32,25 @@ def L(x1, y1, x2, y2, dash=None, w=None):
     d = f' stroke-dasharray="{dash}"' if dash else ''
     sw = f' stroke-width="{w}"' if w else ''
     return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}"{d}{sw}/>'
+
+
+_SMUFL = {}
+
+
+def smufl(code, x, y, space, title=""):
+    """Glifo SMuFL de la fuente Leipzig de Verovio. (x, y) es el origen del glifo: para las claves, la línea
+    que indican (sol: la línea de G; do: la de C; fa: la de F, que pasa entre los dos puntos)."""
+    if code not in _SMUFL:
+        import verovio
+        d = os.path.join(os.path.dirname(verovio.__file__), "data", "Leipzig", f"{code}.xml")
+        _SMUFL[code] = re.search(r' d="([^"]+)"', open(d).read()).group(1)
+    k = space / 250
+    t = f"<title>{title}</title>" if title else ""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({k:.4f} {k:.4f})" stroke="none" fill="currentColor">{t}'
+            f'<path transform="scale(1,-1)" d="{_SMUFL[code]}"/></g>')
+
+
+G_CLEF, C_CLEF, F_CLEF, FLAT, NATURAL = "E050", "E05C", "E062", "E260", "E261"
 
 
 def save(n, s, mode="block", caption="", alt=""):
@@ -140,14 +159,33 @@ def pie(points, sectors, R=150, extra=""):
         a = math.radians(la)
         lx, ly = cx + (R + 30) * math.cos(a), cy + (R + 30) * math.sin(a)
         for j, part in enumerate(lab.split("|")):
-            b += T(lx, ly + 4 + (j - (lab.count("|")) / 2) * 15, part, 13)
-    for ang, txt, rr, size in sectors:
+            yy = ly + 4 + (j - (lab.count("|")) / 2) * 15
+            if part.startswith("♮ "):
+                part = part[2:]
+                b += smufl(NATURAL, lx - len(part) * 3.6 - 9, yy - 4, 7, "natural")
+            b += T(lx, yy, part, 13)
+    for sec in sectors:
+        ang, txt, rr, size = sec[:4]
+        mode = sec[4] if len(sec) > 4 else ""
         a = math.radians(ang)
         x, y = cx + R * rr * math.cos(a), cy + R * rr * math.sin(a)
         parts = txt.split("|")
-        if size <= 10 and len(parts) == 1:
+        if mode == "out":  # sector demasiado estrecho: rótulo fuera, con línea guía
+            ro = R + sec[5] if len(sec) > 5 else R + 24
+            x0, y0 = cx + R * .93 * math.cos(a), cy + R * .93 * math.sin(a)
+            x1, y1 = cx + (ro - 10) * math.cos(a), cy + (ro - 10) * math.sin(a)
+            b += L(x0, y0, x1, y1, w=.8)
+            tx, ty = cx + ro * math.cos(a), cy + ro * math.sin(a)
+            b += T(tx, ty + 4, txt.replace("|", " "), size, italic=True)
+            continue
+        if mode == "radial" or (size <= 10 and len(parts) == 1):
             rot = ang if -90 <= ang <= 90 else ang - 180
-            b += T(x, y + 3, txt, size, italic=True, rot=rot)
+            nx, ny = -math.sin(a), math.cos(a)  # perpendicular al radio
+            for j, part in enumerate(parts):
+                off = (j - (len(parts) - 1) / 2) * (size + 1)
+                if not (-90 <= ang <= 90):
+                    off = -off
+                b += T(x + nx * off, y + ny * off + 3, part, size, italic=True, rot=rot)
             continue
         for j, part in enumerate(parts):
             b += T(x, y + 4 + (j - (len(parts) - 1) / 2) * (size + 2), part, size, italic=True)
@@ -159,10 +197,10 @@ def mid(a, b2):
 
 
 # fig 22: primera figura del capítulo X (ángulos según el original)
-P = [(-90, "C|360", 0), (-43, "324 D", 0), (0, "288|576 E", 0), (45, "540 F", 0), (108, "486", 0, 101), (113, "G 480", 0, 121),
+P = [(-90, "C|360", 0), (-43, "324 D", 0), (0, "288|576 E", 0), (45, "540 F", 0), (108, "486", 0, 96), (113, "G 480", 0, 127),
      (180, "A 432", 0), (-135, "b 405", 0)]
 S = [(mid(-90, -43), "Tone|minor", .62, 13), (mid(-43, 0), "Tone|major", .62, 13), (mid(0, 45), "Semitone|major", .62, 13),
-     (mid(45, 108), "Tone|minor", .62, 13), (110.5, "Schisme", .72, 10), (mid(113, 180), "Tone|minor", .62, 13),
+     (mid(45, 108), "Tone|minor", .62, 13), (110.5, "Schisme", 0, 10, "out", 30), (mid(113, 180), "Tone|minor", .62, 13),
      (mid(180, 225), "Semitone|major", .62, 13), (mid(-135, -90), "Tone|major", .62, 13)]
 s = pie(P, S)
 s = s.replace('font-size="9" text-anchor="middle" fill="currentColor" stroke="none" font-style="italic"',
@@ -174,8 +212,8 @@ save(22, pie(P, S), "block",
 P = [(-90, "C|360", 0), (-45, "324 D", 0), (0, "288|576 E", 0), (45, "540 F", 0), (115, "G 480", 0), (180, "A 432", 0),
      (-150, "b 405", 0), (-118, "♮ 384|B", 0)]
 S = [(mid(-90, -45), "Tone|minor", .62, 13), (mid(-45, 0), "Tone|major", .62, 13), (mid(0, 45), "Semitone|major", .62, 13),
-     (mid(45, 115), "Tone|major", .62, 13), (mid(115, 180), "Tone|minor", .62, 13), (mid(180, 210), "Semitone|major", .66, 11),
-     (mid(-150, -118), "Semitone|minor|+ Schisme", .62, 10), (mid(-118, -90), "Semi-|tone|ma.", .7, 10)]
+     (mid(45, 115), "Tone|major", .62, 13), (mid(115, 180), "Tone|minor", .62, 13), (mid(180, 210), "Semitone major", .56, 10, "radial"),
+     (mid(-150, -118), "Semitone minor|+ Schisme", .64, 9.5, "radial"), (mid(-118, -90), "Semitone major", .56, 10, "radial")]
 save(23, pie(P, S), "block",
      "Segunda división: el semitono entre A 432 y C 360 pasa por b 405 y ♮ 384 (semitono menor + cisma).",
      "Círculo con la octava dividida incluyendo b 405 y ♮ 384")
@@ -187,6 +225,13 @@ def arc_path(cx, cy, r, a0, a1, sweep=1):
     span = (a1 - a0) % 360 if sweep else (a0 - a1) % 360
     large = 1 if span > 180 else 0
     return f"M{x0:.1f} {y0:.1f} A{r} {r} 0 {large} {sweep} {x1:.1f} {y1:.1f}"
+
+
+def band_text(idn, cx, cy, rin, rout, a0, a1, txt, size=12, rev=False):
+    """Texto en arco centrado en el anillo [rin, rout]: hacia fuera si el arco va en sentido horario, hacia dentro si rev."""
+    mid_r = (rin + rout) / 2
+    r = mid_r + size * .32 if rev else mid_r - size * .32
+    return text_on_arc(idn, cx, cy, r, a0, a1, txt, size, rev)
 
 
 def text_on_arc(idn, cx, cy, r, a0, a1, txt, size=13, rev=False):
@@ -205,13 +250,13 @@ for r, lab in zip(R, ["1", "2", "4", "8"]):
 b += T(cx + 10, cy - R[1] + 14, "3", 12) + T(cx + 10, cy - R[2] + 14, "6", 12) + T(cx - R[2] + 12, cy - 4, "5", 12)
 b += T(cx - R[3] + 12, cy - 4, "10", 12) + T(cx - R[3] - 12, cy + 5, "E", 13, weight=600)
 b += T(cx, cy - R[3] - 8, "D", 13, weight=600) + T(cx, cy + R[3] + 20, "C B", 13, weight=600)
-b += text_on_arc("t16a", cx, cy, R[0] - 14, 150, 390, "Diapason, or Eighth", 12)
-b += text_on_arc("t16b", cx, cy, R[1] - 14, 95, 265, "Diapente, or Fifth", 12)
-b += text_on_arc("t16c", cx, cy, R[1] - 14, -85, 85, "Diatessaron, or Fourth", 12)
-b += text_on_arc("t16d", cx, cy, R[2] - 14, 95, 175, "Ditone, or Third major", 12)
-b += text_on_arc("t16e", cx, cy, R[3] - 14, 185, 265, "Third minor", 12)
-b += text_on_arc("t16f", cx, cy, R[2] - 14, 190, 440, "Hexachordon minus, or Sixth minor", 12)
-b += text_on_arc("t16g", cx, cy, R[3] - 14, -85, 85, "Hexachordon majus, or Sixth major", 12)
+b += band_text("t16a", cx, cy, 0, R[0], 150, 390, "Diapason, or Eighth", 12)
+b += band_text("t16b", cx, cy, R[0], R[1], 100, 260, "Diapente, or Fifth", 12)
+b += band_text("t16c", cx, cy, R[0], R[1], -80, 80, "Diatessaron, or Fourth", 12)
+b += band_text("t16d", cx, cy, R[1], R[2], 100, 172, "Ditone, or Third major", 12, rev=True)
+b += band_text("t16e", cx, cy, R[2], R[3], 190, 262, "Third minor", 12)
+b += band_text("t16f", cx, cy, R[1], R[2], 192, 436, "Hexachordon minus, or Sixth minor", 12)
+b += band_text("t16g", cx, cy, R[2], R[3], -80, 80, "Hexachordon majus, or Sixth major", 12)
 save(16, svg(440, 450, b), "block",
      "Tercera figura: la octava como círculo. Cada arco entre dos divisiones de la cuerda (1, 2, 3, 4, 5, 6, 8, 10) es una consonancia.",
      "Círculos concéntricos con los nombres de las consonancias sobre los arcos")
@@ -239,9 +284,9 @@ for letter, lab in [("C", "C 360"), ("D", "324 D|320"), ("E", "288|576 E"), ("F"
     parts = lab.split("|")
     for j, p in enumerate(parts):
         b += T(lx, ly + 4 + (j - (len(parts) - 1) / 2) * 14, p, 12)
-b += text_on_arc("t24a", cx, cy, (R[1] + R[2]) / 2 - 4, 195, 260, "Voice naturall", 13)
-b += text_on_arc("t24b", cx, cy, (R[2] + R[3]) / 2 - 4, -30, 35, "Voice in b flat", 13)
-b += text_on_arc("t24c", cx, cy, (R[0] + R[1]) / 2 + 4, 55, 125, "Voice in ♮", 13, rev=True)
+b += band_text("t24a", cx, cy, R[1], R[2], 196, 258, "Voice naturall", 13)
+b += band_text("t24b", cx, cy, R[2], R[3], -30, 34, "Voice in b flat", 13)
+b += band_text("t24c", cx, cy, R[0], R[1], 62, 112, "Voice in ♮", 13, rev=True)
 save(24, svg(520, 470, f'<g transform="translate(30 0)">{b}</g>'), "block",
      "Figura sexta: los tres hexacordos (voz en b, natural y en ♮) sobre la octava, con las sílabas ut re mi fa sol la.",
      "Tres anillos concéntricos con las sílabas de los hexacordos")
@@ -293,7 +338,7 @@ def y26(v):
     return 50 + 560 * math.log(v / 72) / math.log(540 / 72)
 
 
-b = T(160, 26, "b flat", 15, italic=True) + T(430, 26, "♮ sharpe", 15, italic=True)
+b = T(160, 26, "b flat", 15, italic=True) + smufl(NATURAL, 402, 22, 9, "natural") + T(440, 26, "sharpe", 15, italic=True)
 b += L(300, 34, 300, 620, w=1.6)
 for let, v in R26:
     y = y26(v)
@@ -301,21 +346,18 @@ for let, v in R26:
     b += T(520, y - 3, rnum[v], 11)
 left = {162: "la", 180: "sol", 192: "fa", 216: "mi", 240: "re", 270: "ut"}
 mids = {108: "la", 120: "sol", 135: "fa", 144: "mi", 162: "re", 180: "ut"}
-right = {72: "la", 81: "sol", 90: "fa", 96: "mi", 108: "re"}
-for d, x in [(left, 220), (mids, 300), (right, 380)]:
-    for v, s in d.items():
-        b += f'<rect x="{x - 14}" y="{y26(v) - 12}" width="28" height="13" fill="var(--bg, #F2F0EF)" stroke="none"/>' + T(x, y26(v) - 2, s, 12, italic=True)
+right = {72: "la", 81: "sol", 90: "fa", 96: "mi", 108: "re", 120: "ut"}
+for d, x in [(left, 222), (mids, 326), (right, 412)]:
+    for v, sy in d.items():
+        b += T(x, y26(v) - 3, sy, 12, italic=True)
 for v, lab in [(384, "&amp;c. 405"), (432, "432"), (486, "480 or 486"), (540, "540")]:
-    b += f'<rect x="196" y="{y26(v) - 12}" width="68" height="13" fill="var(--bg, #F2F0EF)" stroke="none"/>' + T(230, y26(v) - 2, lab, 11)
-b += T(80, y26(120) + 5, "G", 15, italic=True, weight=600) + T(340, y26(120) - 2, "G ut", 12, italic=True)
-for x in (80, 340):
-    b += f'<path d="M{x - 4} {y26(180) - 8} v16 M{x + 4} {y26(180) - 8} v16 M{x - 4} {y26(180) - 3} h8 M{x - 4} {y26(180) + 3} h8" stroke-width="1.3"/>'
-for x, v in [(80, 270), (360, 270), (360, 540)]:
-    b += T(x, y26(v) + 6, "𝄢", 20)
-for x, v in [(150, 96), (150, 192), (150, 384)]:
-    b += T(x, y26(v) - 1, "♭", 16)
-for x, v in [(430, 96), (430, 192), (430, 384)]:
-    b += T(x, y26(v) - 1, "♮", 15)
+    b += T(232, y26(v) - 3, lab, 11)
+CS = 9  # espacio de pentagrama de los glifos en esta figura
+for x in (74, 360):  # claves: sol en G, do en C, fa en F (en las dos mitades)
+    b += smufl(G_CLEF, x, y26(120), CS, "G clef") + smufl(C_CLEF, x, y26(180), CS, "C clef")
+b += smufl(F_CLEF, 74, y26(270), CS, "F clef") + smufl(F_CLEF, 360, y26(270), CS, "F clef") + smufl(F_CLEF, 360, y26(540), CS, "F clef")
+for v in (96, 192, 384):
+    b += smufl(FLAT, 150, y26(v), CS, "flat") + smufl(NATURAL, 448, y26(v), CS, "natural")
 save(26, svg(580, 630, b), "block",
      "Los tres órdenes de la escala en tres octavas (72–540), con las claves de sol, do y fa, y las voces en b y en ♮.",
      "Tabla de líneas con letras de notas, números y sílabas")
@@ -330,22 +372,23 @@ def voice_staff(x0, title, lines, spaces, letters_side, clef=None, below=None):
     for i, (let, num) in enumerate(lines):
         y = top + i * sp
         b += L(x0 + 24, y, x0 + w - 24, y, w=1.1)
-        b += T(x0 + w * .42, y - 4, num, 12)
+        b += T(x0 + w * .5, y - 4, num, 12)
         lx = x0 + 10 if letters_side == "L" else x0 + w - 10
         b += T(lx, y + 4, let, 12, weight=600)
     for i, (let, num) in enumerate(spaces):
         y = top + i * sp + sp / 2
-        b += T(x0 + w * .6, y + 5, num, 12)
+        b += T(x0 + w * .68, y + 5, num, 12)
         lx = x0 + 18 if letters_side == "L" else x0 + w - 18
         b += T(lx, y + 4, let, 12, weight=600)
-    if clef == "C":
-        b += f'<path d="M{x0 + 30} {top} v{sp * 4} M{x0 + 40} {top} v{sp * 4} M{x0 + 30} {top + sp} h10 M{x0 + 30} {top + sp * 2} h10 M{x0 + 30} {top + sp * 3} h10" stroke-width="1.2"/>'
-    if clef == "Clow":
-        b += f'<path d="M{x0 + 30} {top + sp * 2} v{sp * 2} M{x0 + 40} {top + sp * 2} v{sp * 2} M{x0 + 30} {top + sp * 3} h10" stroke-width="1.2"/>'
+    cs = sp * .45  # claves pequeñas, como en el impreso; la línea que fijan es la buena
+    cx = x0 + (46 if letters_side == "L" else 32)
+    line = {"G": 3, "C": 1, "Clow": 3, "F": 1}.get(clef)  # línea (desde arriba) que fija la clave
     if clef == "G":
-        b += T(x0 + 34, top + sp * 3 + 5, "G", 14, italic=True, weight=600)
-    if clef == "F":
-        b += T(x0 + 34, top + sp * 1 + 7, "𝄢", 20)
+        b += smufl(G_CLEF, cx, top + line * sp, cs, "G clef")
+    elif clef in ("C", "Clow"):
+        b += smufl(C_CLEF, cx, top + line * sp, cs, "C clef")
+    elif clef == "F":
+        b += smufl(F_CLEF, cx, top + line * sp, cs, "F clef")
     return b
 
 
@@ -359,7 +402,7 @@ s28 = voice_staff(0, "CONTRA TENOR", [("B", "96"), ("G", "120"), ("E", "144"), (
                   [("A", "108"), ("F", "135"), ("D", "160 or 162"), ("B", "192")], "L", "Clow")
 s28 += voice_staff(280, "BASSUS", [("A", "216"), ("F", "270"), ("D", "320 or 324"), ("B", "384"), ("G", "480")],
                    [("G", "240"), ("E", "288"), ("C", "360"), ("A", "432")], "R", "F")
-s28 += T(280 + 260 * .6, 40 + 34 * 4 + 22, "540", 12) + T(530, 40 + 34 * 4 + 22, "F", 12, weight=600)
+s28 += T(280 + 260 * .68, 40 + 34 * 4 + 22, "540", 12) + T(530, 40 + 34 * 4 + 22, "F", 12, weight=600)
 save(28, svg(540, 215, s28), "block", "Contratenor y Bassus.", "Dos pentagramas con letras y números")
 
 

@@ -53,8 +53,13 @@ def measure(n, staves, right=None, extra=""):
 
 
 def dirs(items, place="above"):
-    return "".join(f'<dir staff="{st}" startid="#{i}" place="{pl or place}"><rend fontstyle="{fs}">{t}</rend></dir>'
-                   for st, i, t, pl, fs in items)
+    """(pentagrama, nota, texto, posición, estilo[, desplazamiento horizontal en medios espacios])"""
+    out = ""
+    for it in items:
+        st, i, t, pl, fs = it[:5]
+        ho = f' ho="{it[5]}"' if len(it) > 5 else ""
+        out += f'<dir staff="{st}" startid="#{i}" place="{pl or place}"{ho}><rend fontstyle="{fs}">{t}</rend></dir>'
+    return out
 
 
 def drop_cautionary(svg, orig):
@@ -114,8 +119,8 @@ def f19(orig):
     up2 = N("b", 4, 2, "E19", "up", orig=orig) + N("a", 4, 2, "G19", "up", orig=orig)
     lo2 = N("e", 4, 2, "D19", "down", orig=orig) + N("f", 4, 2, "F19", "down", orig=orig)
     d1 = dirs([(1, "B19", "B", None, "normal"), (1, "C19", "C", None, "normal"), (2, "A19", "A", None, "normal")])
-    d2 = dirs([(1, "E19", "E", "below", "normal"), (1, "G19", "G", "below", "normal"),
-               (2, "D19", "D", "below", "normal"), (2, "F19", "F", "below", "normal")])
+    d2 = dirs([(1, "E19", "E", "above", "normal"), (1, "G19", "G", "above", "normal"),
+               (2, "D19", "D", "below", "normal", -4 if orig else 3), (2, "F19", "F", "below", "normal", -4 if orig else 3)])
     sds = [staffdef(1, "G", 2, visible=not orig), staffdef(2, "C" if orig else "G", 2 if orig else 2, visible=not orig)]
     return score("Fig. 19", sds, [measure(1, {1: up1, 2: lo1}, extra=d1), measure(2, {1: up2, 2: lo2}, right="end" if not orig else None, extra=d2)])
 FIGS["19"] = (f19(True), f19(False), [("D19", "G19", False), ("F19", "E19", False)])
@@ -131,9 +136,9 @@ def f29(orig):
         lo = N(*bass[k], 2, f"b{k}", "up", orig=orig)
         extra = ""
         if k == 0:
-            extra = dirs([(1, "s00", "Superius.", None, "italic"), (2, "b0", "Bassus.", None, "italic")])
+            extra = dirs([(1, "s00", "Superius.", None, "italic"), (2, "b0", "Bassus.", "below", "italic")])
         if k == 3:
-            extra = dirs([(1, "s33", "etc.", None, "italic"), (2, "b3", "etc.", None, "italic")])
+            extra = dirs([(1, "s33", "etc.", None, "italic"), (2, "b3", "etc.", "below", "italic")])
         ms.append(measure(k + 1, {1: up, 2: lo}, right="dbl" if k == 3 else None, extra=extra))
     # síncopa, en tiempo ternario
     meter = '<scoreDef meter.count="3" meter.unit="2" meter.form="num"/>' if orig else '<scoreDef meter.count="3" meter.unit="2"/>'

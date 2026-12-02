@@ -88,7 +88,7 @@ frag = re.sub(r"\s?\[\d{1,2}\](?=[^<]*(?:<|$))", "", frag)
 notes_html = "".join(
     f'<li id="fn-{k}"><span class="en">1653 edition, p. {pg}, l. {ln}: <i>{E(oe)}</i>{t}; corrected from the printer’s errata.</span>'
     f'<span class="es" lang="es">Edición de 1653, p. {pg}, l. {ln}: <i>{E(os_)}</i>{t}; corregido según la fe de erratas del impresor.</span>'
-    f' <a href="#fnref-{k}" aria-label="back">↩</a></li>' for k, pg, ln, oe, os_, t in notes)
+    f' <a class="back" href="#fnref-{k}" aria-label="Back to text / Volver al texto">↑</a></li>' for k, pg, ln, oe, os_, t in notes)
 frag += (f'<section id="notes" class="notes"><h2><span class="en">Notes</span><span class="es" lang="es">Notas</span></h2>'
          f'<ol>{notes_html}</ol></section>')
 

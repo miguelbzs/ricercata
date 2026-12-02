@@ -20,5 +20,6 @@ python3 tools/recortes.py $D <facsímil.pdf>          # recortes de figuras y po
 python3 tools/figs_descartes.py $D/figuras/svg
 python3 tools/music_descartes.py $D                   # requiere: pip install verovio
 python3 tools/tei2html.py $D/fuente/A35748-tcp.xml $D/texto/_fragmento.html $D/texto/figuras.json
+python3 tools/revisar_figuras.py $D/figuras/svg            # debe decir «sin solapamientos»
 python3 tools/build_texto.py $D tools/texto_tpl.html
 ```
