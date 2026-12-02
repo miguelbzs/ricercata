@@ -55,6 +55,18 @@ G_CLEF, C_CLEF, F_CLEF, FLAT, NATURAL = "E050", "E05C", "E062", "E260", "E261"
 EXTENT = {G_CLEF: (1083, 655), C_CLEF: (502, 502), F_CLEF: (251, 581), FLAT: (469, 175), NATURAL: (351, 351)}
 
 
+def max_height(code, up, down, cap=.06, room=.42):
+    """Altura máxima (en px) que puede tener el glifo sin salirse de la franja de su línea."""
+    a, b = EXTENT[code]
+    return min(cap, room * up / a, room * down / b) * (a + b)
+
+
+def smufl_h(code, x, y, height, title=""):
+    """Glifo con su origen en la línea y una altura total dada (para igualar el tamaño de las claves)."""
+    a, b = EXTENT[code]
+    return smufl(code, x, y, height / (a + b) * 250, title)
+
+
 def smufl_fit(code, x, y, up, down, title="", cap=.06, room=.42):
     """Glifo con su origen en la línea (y), escalado para quedarse en la franja de su línea.
     En estas figuras cada línea es un «unigrama» independiente (la línea es la nota): una clave o
@@ -347,11 +359,11 @@ rnum = {72: "72", 81: "80 or 81", 90: "90", 96: "96", 108: "108", 120: "120", 13
 
 
 def y26(v):
-    return 50 + 560 * math.log(v / 72) / math.log(540 / 72)
+    return 50 + 860 * math.log(v / 72) / math.log(540 / 72)  # filas separadas para que quepan las claves
 
 
 b = T(160, 26, "b flat", 15, italic=True) + smufl(NATURAL, 402, 22, 9, "natural") + T(440, 26, "sharpe", 15, italic=True)
-b += L(300, 34, 300, 620, w=1.6)
+b += L(300, 34, 300, 920, w=1.6)
 for let, v in R26:
     y = y26(v)
     b += T(24, y + 4, let, 13, weight=600) + L(40, y, 560, y, w=1)
@@ -378,18 +390,24 @@ def glyph26(code, x, v, title):
     return smufl_fit(code, x, y26(v), *gaps(v), title)
 
 
-for x in (74, 360):  # claves: sol en G, do en C, fa en F (en las dos mitades), sin tocar las filas vecinas
-    b += glyph26(G_CLEF, x, 120, "G clef") + glyph26(C_CLEF, x, 180, "C clef")
-b += glyph26(F_CLEF, 74, 270, "F clef") + glyph26(F_CLEF, 360, 270, "F clef")
-b += smufl_fit(F_CLEF, 360, y26(540), *gaps(270), "F clef")  # mismo tamaño que las otras claves de fa
+CLEFS26 = [(G_CLEF, 120), (C_CLEF, 180), (F_CLEF, 270)]
+H26 = min(max_height(c, *gaps(v)) for c, v in CLEFS26)  # todas las claves, de la misma altura
+for x in (74, 360):  # claves: sol en G, do en C, fa en F (en las dos mitades)
+    b += smufl_h(G_CLEF, x, y26(120), H26, "G clef") + smufl_h(C_CLEF, x, y26(180), H26, "C clef")
+b += smufl_h(F_CLEF, 74, y26(270), H26, "F clef") + smufl_h(F_CLEF, 360, y26(270), H26, "F clef")
+b += smufl_h(F_CLEF, 360, y26(540), H26, "F clef")
+HA26 = min(max_height(c, *gaps(v)) for c in (FLAT, NATURAL) for v in (96, 192, 384))
 for v in (96, 192, 384):
-    b += glyph26(FLAT, 150, v, "flat") + glyph26(NATURAL, 448, v, "natural")
-save(26, svg(580, 630, b), "block",
+    b += smufl_h(FLAT, 150, y26(v), HA26, "flat") + smufl_h(NATURAL, 448, y26(v), HA26, "natural")
+save(26, svg(580, 930, b), "block",
      "Los tres órdenes de la escala en tres octavas (72–540), con las claves de sol, do y fa, y las voces en b y en ♮.",
      "Tabla de líneas con letras de notas, números y sílabas")
 
 
 # ---------------------------------------------------------------- Superius, Tenor, Contratenor, Bassus (p. 42)
+CLEF_H = None  # altura común de las claves de las figs. 27 y 28 (se fija abajo)
+
+
 def voice_staff(x0, title, lines, spaces, letters_side, clef=None, below=None):
     sp = 34
     top = 40
@@ -410,11 +428,11 @@ def voice_staff(x0, title, lines, spaces, letters_side, clef=None, below=None):
     line = {"G": 3, "C": 1, "Clow": 3, "F": 1}.get(clef)  # línea (desde arriba) que fija la clave
     code = {"G": G_CLEF, "C": C_CLEF, "Clow": C_CLEF, "F": F_CLEF}.get(clef)
     if code:
-        up = down = sp
-        b += smufl_fit(code, cx, top + line * sp, up, down, {"G": "G clef", "F": "F clef"}.get(clef, "C clef"))
+        b += smufl_h(code, cx, top + line * sp, CLEF_H, {"G": "G clef", "F": "F clef"}.get(clef, "C clef"))
     return b
 
 
+CLEF_H = min(max_height(c, 34, 34) for c in (G_CLEF, C_CLEF, F_CLEF))
 s27 = voice_staff(0, "SUPERIUS", [("F", "67½"), ("D", "80 or 81"), ("B", "96"), ("G", "120"), ("E", "144")],
                   [("E", "72"), ("C", "90"), ("A", "108"), ("F", "135")], "L", "G")
 s27 += voice_staff(280, "TENOR", [("E", "144"), ("C", "180"), ("A", "216"), ("F", "270"), ("D", "320 or 324")],
