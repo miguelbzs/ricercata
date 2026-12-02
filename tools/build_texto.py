@@ -3,6 +3,7 @@
 Uso: python3 build_texto.py <carpeta del libro> <plantilla>
 """
 import json, re, sys, os, html
+E = html.escape
 
 book, tpl_p = sys.argv[1:3]
 frag = open(f"{book}/texto/_fragmento.html").read()
@@ -52,6 +53,55 @@ def fig_html(n):
             f'<figcaption><b>Fig. {n}.</b> {bi(n)}</figcaption></figure>')
 
 
+# --- texto de Descartes: fuera el prólogo del editor, las Animadversions de Brouncker y la fe de erratas
+DROP = ("reader", "title-anim", "animadversions", "errata")
+for sid in DROP:
+    frag = re.sub(rf'<section id="{sid}".*?</section>\s*', "", frag, flags=re.S)
+
+# --- erratas de la edición de 1653 (lista del impresor), con nota al pie
+erratas = json.load(open(f"{book}/erratas.json"))
+notes = []
+
+
+def para_span(pid):
+    if pid == "*":
+        return 0, len(frag)
+    m = re.search(rf'id="{re.escape(pid)}"', frag)
+    if not m:
+        raise SystemExit(f"errata: no encuentro {pid}")
+    end = frag.find("</section>", m.end()) if pid.startswith("ch-") and pid.count("-") == 1 else \
+        min(x for x in (frag.find("</p>", m.end()), frag.find("</div>", m.end()), frag.find("</ul>", m.end())) if x > 0)
+    return m.start(), end
+
+
+for e in erratas:
+    a, b = para_span(e["para"])
+    seg = frag[a:b]
+    n = e.get("count", 1)
+    if seg.count(e["find"]) < n:
+        raise SystemExit(f"errata: '{e['find']}' no aparece {n} veces en {e['para']}")
+    k = len(notes) + 1
+    ref = f'<sup class="fn"><a href="#fn-{k}" id="fnref-{k}">{k}</a></sup>'
+    seg = seg.replace(e["find"], e["replace"] + "%%REF%%", n)
+    seg = seg.replace("%%REF%%", "", n - 1).replace("%%REF%%", ref)
+    if e.get("after"):
+        seg = seg.replace(e["after"], e["after_replace"], 1)
+    frag = frag[:a] + seg + frag[b:]
+    orig_en = e.get("original", e["find"])
+    orig_es = e.get("original_es", orig_en)
+    times = f" ({n}×)" if n > 1 else ""
+    notes.append((k, e["page"], e["line"], orig_en, orig_es, times))
+
+# --- llamadas a las Animadversions: ya no tienen destino
+frag = re.sub(r"\s?\[\d{1,2}\](?=[^<]*(?:<|$))", "", frag)
+
+notes_html = "".join(
+    f'<li id="fn-{k}"><span class="en">1653 edition, p. {pg}, l. {ln}: <i>{E(oe)}</i>{t}; corrected from the printer’s errata.</span>'
+    f'<span class="es" lang="es">Edición de 1653, p. {pg}, l. {ln}: <i>{E(os_)}</i>{t}; corregido según la fe de erratas del impresor.</span>'
+    f' <a href="#fnref-{k}" aria-label="back">↩</a></li>' for k, pg, ln, oe, os_, t in notes)
+frag += (f'<section id="notes" class="notes"><h2><span class="en">Notes</span><span class="es" lang="es">Notas</span></h2>'
+         f'<ol>{notes_html}</ol></section>')
+
 frag = re.sub(r"%%FIG(\d+)%%", lambda m: fig_html(m.group(1)), frag)
 modern = "".join(f'<template id="mod-{k}">{open(f"{book}/figuras/svg/fig-{k}.moderno.svg").read()}</template>'
                  for k, v in meta.items() if v.get("modern"))
@@ -80,15 +130,12 @@ frag = re.sub(r"%%NOTE-(\w+)%%", lambda m: mensural(m.group(1)), frag)
 LUTE = ('<figure class="fg wood" id="fig-lute" data-fig="laud" tabindex="0"><img src="facsimil/fig-lute.jpg" '
         'alt="Plate: lute with the divided string (Fig. 1) and three strings (Figs. 2–4)" loading="lazy"><figcaption>'
         f'<b><span class="en">Plate</span><span class="es">Lámina</span>.</b> {bi("laud")}</figcaption></figure>')
-i = frag.find("Diesis major")
-j = frag.rfind('<div class="tw">', 0, i)
-if j > 0:
-    frag = frag[:j] + LUTE + frag[j:]
+# (la lámina del laúd pertenece a las Animadversions: se conserva en figuras/ para cuando se estudien)
 
 secs = [("title", "Title|Portada"), ("reader", "The Stationer to the Reader|The Stationer to the Reader"),
         ("treatise", "A Compendium of Musick|A Compendium of Musick")] + \
        [(f"ch-{i}", f"Ch. {r}|Cap. {r}") for i, r in enumerate("I II III IV V VI VII VIII IX X XI XII XIII".split(), 1)] + \
-       [("contents", "Contents|Índice"), ("title-anim", "Animadversions: title|Animadversions: portada"),
+       [("contents", "Contents|Índice"), ("notes", "Notes|Notas"), ("title-anim", "Animadversions: title|Animadversions: portada"),
         ("animadversions", "Animadversions|Animadversions"), ("errata", "Errata|Erratas")]
 
 

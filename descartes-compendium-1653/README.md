@@ -22,3 +22,7 @@ python3 tools/build_texto.py descartes-compendium-1653 tools/texto_tpl.html
 ```
 
 Los identificadores de párrafo dependen del orden del XML: no se debe editar `fuente/`, para que las anotaciones no pierdan su ancla.
+
+## Alcance
+
+La página reproduce solo el tratado de Descartes (portada, capítulos I–XIII e índice). El prólogo del editor, las *Animadversions* de Brouncker (con sus figuras 30–44 y la lámina del laúd) y la fe de erratas se omiten, pero siguen en `fuente/` y `figuras/`. Las erratas del impresor que afectan al tratado se aplican desde `erratas.json`, con nota al pie que da la lectura original.

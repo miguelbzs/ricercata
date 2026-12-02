@@ -1,0 +1,119 @@
+[
+ {
+  "para": "ch-4-p1",
+  "find": "Consonancies",
+  "replace": "Consonances",
+  "count": 3,
+  "page": 7,
+  "line": "24–26"
+ },
+ {
+  "para": "ch-5",
+  "find": "Of Consonancies.",
+  "replace": "Of Consonances.",
+  "original": "Consonancies",
+  "page": 8,
+  "line": "6"
+ },
+ {
+  "para": "ch-6-p2",
+  "find": "Consonancies",
+  "replace": "Consonances",
+  "count": 3,
+  "page": "11–12",
+  "line": "25, 26; 1"
+ },
+ {
+  "para": "ch-6-p13",
+  "find": "Diapasson",
+  "replace": "Diapason",
+  "page": 17,
+  "line": "2"
+ },
+ {
+  "para": "ch-7-p1",
+  "find": "Diapasson",
+  "replace": "Diapason",
+  "page": 19,
+  "line": "13"
+ },
+ {
+  "para": "ch-8-p1",
+  "find": "oFi <span class=\"ill\" title=\"ilegible: illegible: blank\">•</span> dna",
+  "replace": "a Fifth, and",
+  "original": "oFi dna (inverted type)",
+  "original_es": "oFi dna (tipos invertidos)",
+  "page": 21,
+  "line": "1"
+ },
+ {
+  "para": "ch-9-p1",
+  "find": "desumded",
+  "replace": "desumed",
+  "page": 22,
+  "line": "6"
+ },
+ {
+  "para": "ch-9-p3",
+  "find": "proportion <i>For Example,</i> ",
+  "replace": "proportion ",
+  "original": "For Example, (moved to the next line)",
+  "original_es": "For Example, (trasladado a la línea siguiente)",
+  "page": 23,
+  "line": "6–7",
+  "after": "than betweene",
+  "after_replace": "than, for Example, betweene"
+ },
+ {
+  "para": "ch-9-p7",
+  "find": "Musicions",
+  "replace": "Musicians",
+  "page": 25,
+  "line": "10"
+ },
+ {
+  "para": "ch-10-p13",
+  "find": "Musitians",
+  "replace": "Musicians",
+  "page": 34,
+  "line": "8"
+ },
+ {
+  "para": "ch-11-l2",
+  "find": "9/5",
+  "replace": "5/9",
+  "page": 44,
+  "line": "13"
+ },
+ {
+  "para": "*",
+  "find": "observed, that a voyce [65] doth",
+  "replace": "observed, that a voice doth",
+  "original": "voyce",
+  "page": 44,
+  "line": "30"
+ },
+ {
+  "para": "ch-12-p19",
+  "find": "Syncoaep.",
+  "replace": "Syncopa.",
+  "page": 53,
+  "line": "19"
+ },
+ {
+  "para": "ch-12-p21",
+  "find": "by a Eighth,",
+  "replace": "by an Eighth,",
+  "original": "a Eighth",
+  "page": 54,
+  "line": "30"
+ },
+ {
+  "para": "*",
+  "find": "as in a Unison.",
+  "replace": "as in an Unison.",
+  "original": "a Unison",
+  "page": 55,
+  "line": "3"
+ }
+]
