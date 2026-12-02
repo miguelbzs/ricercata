@@ -1,0 +1,90 @@
+{
+ "1": {
+  "en": "Descartes’s line AB divided at D (⅓), C (½) and E (⅔), positions computed. Drawn as Rameau’s Supplément corrects it: the 1722 print sets the letters in a row, A D C E B, under the text line.",
+  "es": "La línea AB de Descartes dividida en D (⅓), C (½) y E (⅔), con las posiciones calculadas. Se dibuja como la corrige el Suplemento de Rameau: el impreso de 1722 pone las letras seguidas, A D C E B, en la línea del texto."
+ },
+ "2": {
+  "en": "Seven strings in unison, divided into 8, 6, 5, 4, 3, 2 and 1 equal parts (the bridges are placed by computation; 7 is replaced by 8). At the left, the note each string sounds on an eleven-line staff with C and F clefs; at the right, the intervals between the strings.",
+  "es": "Siete cuerdas al unísono, divididas en 8, 6, 5, 4, 3, 2 y 1 partes iguales (los puentes se colocan calculando; el 7 se sustituye por el 8). A la izquierda, la nota que da cada cuerda en un pentagrama de once líneas con claves de do y de fa; a la derecha, los intervalos entre las cuerdas."
+ },
+ "3": {
+  "en": "The string with the numbers 2, 3, 4, 5, 6, 8 and 10, each taken from the number to the right-hand end. The points are placed as in the engraving, not in true proportion (at scale, 5, 6, 8 and 10 would almost coincide). Above, the intervals of the octaves 2–4 and 5–10; below, those of 4–8 and the octaves of 1.",
+  "es": "La cuerda con los números 2, 3, 4, 5, 6, 8 y 10, tomada cada vez desde el número hasta el extremo derecho. Los puntos se colocan como en el grabado y no en su proporción real (a escala, 5, 6, 8 y 10 casi coincidirían). Arriba, los intervalos de las octavas 2–4 y 5–10; abajo, los de 4–8 y las octavas de 1."
+ },
+ "4": {
+  "en": "The same divisions with the lengths taken to the left: 3, 5 and 6 compared with 1 give the Fifth and the two Thirds; compared with 2, the Fourth and the two Sixths. Points placed as in the engraving.",
+  "es": "Las mismas divisiones con las longitudes tomadas a la izquierda: 3, 5 y 6 comparados con 1 dan la quinta y las dos terceras; comparados con 2, la cuarta y las dos sextas. Puntos colocados como en el grabado."
+ },
+ "5": {
+  "en": "The Tone (3–4), major Semitone (4–5) and minor Semitone (5–6), taken from the lengths to the left. Drawn as Rameau’s Supplément corrects it (p. 22): the 1722 print joins each pair to the left end with long loops.",
+  "es": "El tono (3–4), el semitono mayor (4–5) y el semitono menor (5–6), tomados de las longitudes a la izquierda. Se dibuja como la corrige el Suplemento de Rameau (p. 22): el impreso de 1722 une cada par al extremo izquierdo con lazos largos."
+ },
+ "6": {
+  "en": "Subtraction of ratios by cross multiplication: the Fifth 2:3 against the Fourth 3:4 gives the Tone 8:9.",
+  "es": "Resta de razones por multiplicación en cruz: la quinta 2:3 frente a la cuarta 3:4 da el tono 8:9."
+ },
+ "7": {
+  "en": "The perfect diatonic system from Ut to Ut, with the ratio of each step; “COMME” marks the steps that repeat the one above.",
+  "es": "El sistema diatónico perfecto de Ut a Ut, con la razón de cada grado; «COMME» señala los grados que repiten el de arriba."
+ },
+ "8": {
+  "en": "The dissonances from the consonances: a Third added to the Fifth, or the squares (and, for the diminished Seventh, the cubes) of a ratio. Each product is given in the print’s own numbers.",
+  "es": "Las disonancias a partir de las consonancias: una tercera sumada a la quinta, o los cuadrados (y, para la séptima disminuida, los cubos) de una razón. Cada producto se da con los números del impreso."
+ },
+ "9": {
+  "en": "The Fourth has two ratios: Ut–Fa (Tone minor, Tone major, Semitone) gives 3:4; Re–Sol (two major Tones and a Semitone) gives 20:27, a comma larger.",
+  "es": "La cuarta tiene dos razones: Ut–Fa (tono menor, tono mayor, semitono) da 3:4; Re–Sol (dos tonos mayores y un semitono) da 20:27, una coma mayor."
+ },
+ "10": {
+  "en": "The minor Semitone as the difference between major and minor, perfect, augmented and diminished forms of an interval, by cross multiplication.",
+  "es": "El semitono menor como diferencia entre las formas mayor y menor, justa, aumentada y disminuida de un intervalo, por multiplicación en cruz."
+ },
+ "11": {
+  "en": "The two Thirds multiplied give the Fifth 20:30; subtracted (in cross) they give its two harmonic means, 24 and 25: the minor and major perfect chords.",
+  "es": "Las dos terceras multiplicadas dan la quinta 20:30; restadas (en cruz) dan sus dos medios armónicos, 24 y 25: los acordes perfectos menor y mayor."
+ },
+ "12": {
+  "en": "The squares of the major Third give the augmented Fifth 16:25 (divided at 20); those of the minor Third, the diminished Fifth 25:36 (divided at 30). The bars mark the products of each column, the diagonal the cross product.",
+  "es": "Los cuadrados de la tercera mayor dan la quinta aumentada 16:25 (dividida en 20); los de la tercera menor, la quinta disminuida 25:36 (dividida en 30). Las barras indican los productos de cada columna; la diagonal, el producto cruzado."
+ },
+ "13": {
+  "en": "A minor or major Third added to the Fifth: the products give the Seventh chords 10. 12. 15. 18. and 8. 10. 12. 15.",
+  "es": "Una tercera menor o mayor sumada a la quinta: los productos dan los acordes de séptima 10. 12. 15. 18. y 8. 10. 12. 15."
+ },
+ "14": {
+  "en": "Each perfect chord multiplied by the minor Third 5:6 (bars: the “perpendicular” products; diagonals: the lower ratio with the two upper numbers) gives two more Seventh chords.",
+  "es": "Cada acorde perfecto multiplicado por la tercera menor 5:6 (barras: los productos «perpendiculares»; diagonales: la razón inferior con los dos números de arriba) da otros dos acordes de séptima."
+ },
+ "15": {
+  "en": "The squares of the Fifth 2:3 give the Ninth 4:9, divided at 6: the chord 4. 6. 9.",
+  "es": "Los cuadrados de la quinta 2:3 dan la novena 4:9, dividida en 6: el acorde 4. 6. 9."
+ },
+ "16": {
+  "en": "The major perfect chord Ut Mi Sol (4. 5. 6.) and its inversions in three triangles: reading round each corner gives the perfect chord, the chord of the Sixth (5. 6. 8.) and of the Six-Four (6. 8. 10.). The engraving writes the corner labels along the sides; here they are set level.",
+  "es": "El acorde perfecto mayor Ut Mi Sol (4. 5. 6.) y sus inversiones en tres triángulos: cada esquina da el acorde perfecto, el de sexta (5. 6. 8.) y el de sexta y cuarta (6. 8. 10.). El grabado escribe los rótulos de las esquinas a lo largo de los lados; aquí van horizontales."
+ },
+ "17": {
+  "en": "The minor perfect chord La Ut Mi (10. 12. 15.) and its two inversions, in the ratios of each chord.",
+  "es": "El acorde perfecto menor La Ut Mi (10. 12. 15.) y sus dos inversiones, con las razones de cada acorde."
+ },
+ "18": {
+  "en": "The Seventh chord La Ut♯ Mi Sol (20. 25. 30. 36.) and its inversions in four nested squares, read round each square from the bottom corner; below, Fa (16.), the added bass of the augmented-Fifth chord. Labels set level, not along the sides as in the engraving.",
+  "es": "El acorde de séptima La Ut♯ Mi Sol (20. 25. 30. 36.) y sus inversiones en cuatro cuadrados encajados, leídos desde la esquina de abajo; debajo, Fa (16.), el bajo añadido del acorde de quinta aumentada. Rótulos horizontales, no a lo largo de los lados como en el grabado."
+ },
+ "19": {
+  "en": "The Seventh chord La Ut Mi Sol (10. 12. 15. 18.) and its inversions; below, Fa (8.), the bass added under it for the Ninth.",
+  "es": "El acorde de séptima La Ut Mi Sol (10. 12. 15. 18.) y sus inversiones; debajo, Fa (8.), el bajo añadido para la novena."
+ },
+ "20": {
+  "en": "The Seventh chord with a major Third added, Ut Mi Sol Si (8. 10. 12. 15.), and its inversions; above, Ré (18), added at the top for the Ninth.",
+  "es": "El acorde de séptima con tercera mayor añadida, Ut Mi Sol Si (8. 10. 12. 15.), y sus inversiones; arriba, Ré (18), añadido en el agudo para la novena."
+ },
+ "21": {
+  "en": "The Seventh chord Mi Sol Si♭ Ré (25. 30. 36. 45.) and its inversions; below, Ut (20.), the bass of the Ninth.",
+  "es": "El acorde de séptima Mi Sol Si♭ Ré (25. 30. 36. 45.) y sus inversiones; debajo, Ut (20.), el bajo de la novena."
+ },
+ "22": {
+  "en": "The augmented Second Si♭ Ut♯ Mi Sol (108. 125. 150. 180.), the diminished Seventh and their derivatives; below, Fa (80), the bass of the augmented Fifth with the Fourth. For the last two chords the print gives two rows of numbers joined by “ou”: either ratio will do.",
+  "es": "La segunda aumentada Si♭ Ut♯ Mi Sol (108. 125. 150. 180.), la séptima disminuida y sus derivados; debajo, Fa (80), el bajo de la quinta aumentada con la cuarta. Para los dos últimos acordes el impreso da dos filas de números unidas por «ou»: vale cualquiera de las dos razones."
+ }
+}

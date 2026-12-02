@@ -1,0 +1,245 @@
+@sec title title_page
+@pb 7
+<span class="tt">TRAITÉ DE L’HARMONIE</span> Reduite à ses Principes naturels;
+
+<i>DIVISÉ EN QUATRE LIVRES.</i>
+
+LIVRE I. Du rapport des Raisons &amp; Proportions Harmoniques.
+
+LIVRE II. De la nature &amp; de la proprieté des Accords; Et de tout ce qui peut servir à rendre une Musique parfaite.
+
+LIVRE III. Principes de Composition.
+
+LIVRE IV. Principes d’Accompagnement.
+
+<i>Par Monsieur</i> RAMEAU, <i>Organiste de la Cathedrale de Clermont en Auvergne.</i>
+
+DE L’IMPRIMERIE De JEAN-BAPTISTE-CHRISTOPHE BALLARD, Seul Imprimeur du Roy pour la Musique. A Paris, ruë Saint Jean-de-Beauvais, au Mont-Parnasse.
+
+M. DCC. XXII.
+
+<i>AVEC PRIVILEGE DU ROY.</i>
+
+@sec preface preface
+@h PREFACE.
+@pb 9
+QUELQUE progrès que la Musique ait fait jusques à nous, il semble que l’esprit ait été moins curieux d’en aprofondir les veritables principes, à mesure que l’oreille est devenuë sensible aux merveilleux effets de cet Art; de sorte qu’on peut dire, que la raison y a perdu de ses droits, tandis que l’experience s’y est acquise quelque autorité.
+
+Les Ecrits qui nous restent des Anciens nous font voir assez sensiblement que la seule raison leur a procuré les moyens de découvrir la plus grande partie des proprietez de la Musique: Cependant, quoique l’experience nous fasse encore approuver la plûpart des Regles qu’ils nous en ont données, on néglige aujourd’huy tous les avantages qu’on pourroit tirer de cette raison, en faveur d’une experience de simple pratique.
+
+Si l’experience peut nous prévenir sur les differentes proprietez de la Musique, elle n’est pas d’ailleurs seule capable de nous faire découvrir le principe de ces proprietez avec toute la précision qui convient à la raison: Les consequences qu’on en tire sont souvent fausses, ou du moins nous laissent dans un certain doute, qu’il n’appartient qu’à la raison de dissiper. Par exemple, comment pourrions-nous prouver que nôtre Musique est plus parfaite que celle des Anciens, pendant qu’elle ne nous paroît plus susceptible des mêmes effets qu’ils ont attribuez à la leur; seroit-ce en disant, que plus les choses deviennent familieres, moins elles causent de surprise; &amp; que l’admiration où elles peuvent nous jetter dans leur origine, dégenere insensiblement à mesure que nous nous y accoûtumons, &amp; se tourne à la fin en un simple amusement? Ce seroit-là tout au plus supposer l’égalité, &amp; non pas la superiorité. Mais si par l’exposition d’un principe évident, dont on tire ensuite des consequences justes &amp; certaines, on peut
+@pb 10
+faire voir que nôtre Musique est dans son dernier degré de perfection, &amp; qu’il s’en faut bien que les Anciens ayent atteint à cette perfection; (on peut voir sur ce sujet le Chapitre XXI. du second Livre,) on sçaura pour lors à quoy s’en tenir, on sentira bien mieux la force de la reflexion précedente; &amp; sçachant par ce moyen les bornes de l’Art, on s’y livrera plus volontiers; les personnes d’un goût &amp; d’un genie superieur dans ce genre, ne craindront plus d’y manquer des connoissances necessaires pour y réüssir: Et en un mot, les lumieres de la raison dissipant ainsi les doutes où l’experience peut nous plonger à tout moment, seront de sûrs garants du succès qu’on pourra se promettre dans cet Art.
+
+Si les Musiciens Modernes (c’est-à-dire, depuis Zarlino[*]) s’étoient appliquez, comme ont fait les Anciens, à rendre raison de ce qu’ils pratiquent, ils auroient fait cesser bien des préjugez qui ne sont pas à leur avantage, &amp; cela les auroit même fait revenir de ceux dont ils sont encore remplis, &amp; dont ils ont beaucoup de peine à se défaire: L’experience leur est donc trop favorable, elle les séduit, en quelque maniere, puisqu’elle est cause du peu de soin qu’ils prennent de s’instruire à fond sur les beautez qu’elle leur fait découvrir chaque jour; leurs connoissances ne sont propres qu’à eux seuls, ils n’ont pas le don de les communiquer; &amp; comme ils ne s’en apperçoivent point, ils sont souvent plus étonnez de ce qu’on ne les entend pas, que de ce qu’ils ne se font point entendre. Ce reproche est un peu vif, je l’avouë; mais je le rapporte tel que je le merite peut-être encore moi-même, malgré tout ce que j’ay pû faire pour m’en mettre à couvert. Quoiqu’il en soit, je voudrois toûjours qu’il pût produire sur eux l’effet qu’il a produit sur moy: Et c’est principalement aussi pour ranimer cette noble émulation qui regnoit autrefois, que j’ai hazardé de faire part au Public de mes nouvelles recherches, dans un Art auquel je tâche de donner toute la simplicité qui
+@note * Zarlino, Auteur celebre en Musique, qui a écrit à peu-prés depuis 150. ans, &amp; dont on ne trouve que de très-foibles Copies, dans les Ouvrages qui ont parû après les siens, sur le même sujet.
+@pb 11
+lui est naturelle, afin que l’esprit en conçoive les proprietez, aussi facilement que l’oreille les sent.
+
+Un seul homme n’est pas capable d’épuiser une matiere aussi profonde que celle-cy; il est presque impossible qu’il n’y oublie toûjours quelque chose, malgré tous ses soins; mais du moins, les nouvelles découvertes qu’il peut joindre à ce qui a déja paru sur le même sujet, sont autant de routes frayées pour ceux qui peuvent aller plus loin.
+
+La Musique est une science qui doit avoir des regles certaines; ces regles doivent être tirées d’un principe évident, &amp; ce principe ne peut gueres nous être connu sans le secours des Mathematiques: Aussi dois-je avoüer que, nonobstant toute l’experience que je pouvois m’être acquise dans la Musique, pour l’avoir pratiquée pendant une assez longue suite de temps, ce n’est cependant que par le secours des Mathematiques que mes idées se sont débroüillées, &amp; que la lumiere y a succedé à une certaine obscurité, dont je ne m’appercevois pas auparavant. Si je ne sçavois pas faire la difference du principe à la regle, bien tôt ce principe s’est offert à moi avec autant de simplicité que d’évidence; les consequences qu’il m’a fournies ensuite, m’ont fait connoître en elles autant de regles, qui devoient se rapporter par consequent à ce principe; le veritable sens de ces regles, leur juste application, leur rapport, &amp; l’ordre qu’elles doivent tenir entr’elles (la plus simple y servant toûjours d’introduction à la moins simple, &amp; ainsi par degrez) enfin le choix des termes; tout cela, dis-je, que j’ignorois auparavant, s’est développé dans mon esprit avec tant de netteté &amp; de précision, que je n’ai pû m’empêcher de convenir qu’il seroit à souhaiter (comme on me le disoit, un jour que j’applaudissois à la perfection de nôtre Musique moderne) que les connoissances des Musiciens de ce siecle répondissent aux beautez de leurs Compositions. Il ne suffit donc pas de sentir les effets d’une Science ou d’un Art, il faut de plus les concevoir de façon qu’on puisse les rendre intelligibles; &amp; c’est à quoi je me suis principalement appliqué dans le corps de cet Ouvrage, que j’ai distribué en quatre Livres.
+@pb 12
+
+LE PREMIER, Contient un abregé du rapport des Sons, des Consonances, des Dissonances, &amp; des Accords en general. Le principe de l’Harmonie s’y découvre dans un Son unique, &amp; ses proprietez les plus essentieles y sont expliquées: On y voit, par exemple, comment par sa premiere division ce Son unique en engendre un autre, qui en est l’Octave, &amp; qui semble ne faire qu’un avec lui; Comment il s’approprie ensuite cette Octave pour former tous les Accords; Que tous ces Accords ne sont composez que de ce principe, de sa Tierce, de sa Quinte, &amp; de sa Septiéme; Et que c’est la force de l’Octave que naît toute la diversité dont ces Accords sont susceptibles: On y trouve encore plusieurs autres proprietez, moins interressantes, à la verité, pour la pratique, mais necessaires, au reste, pour nous y conduire; le tout y étant démontré d’une maniere assez simple.
+
+LE SECOND LIVRE, Regarde également la Théorie &amp; la Pratique: Le principe y est pour lors représenté dans la Partie de Musique qu’on appelle <i>Basse</i>, à laquelle on ajoûte l’épithete de <i>Fondamentale</i>: Toutes ses proprietez, &amp; celles des Intervales, des Accords &amp; des Modes qui en dépendent uniquement, y sont expliquées: On y parle aussi de tout ce qui peut servir à rendre une Musique parfaite dans l’execution: On y rappelle pour cet effet, lorsqu’il est à propos, les raisons du Livre précedent, l’experience, &amp; l’autorité des meilleurs Auteurs en ce genre, sans les épargner néanmoins, lorsqu’ils ont pû se tromper; car dans les nouveautez qu’on y trouvera, on tâche de satisfaire les Sçavans, par la raison; ceux qui ne s’en rapportent qu’à leur oreille, par l’experience; &amp; ceux qui ont trop de condescendence pour les regles de leurs Maîtres, en leur découvrant les erreurs qu’elles peuvent contenir: Enfin, on tâche d’y préparer le Lecteur à recevoir sans contrainte les regles qui y sont prescrites, &amp; qui se trouvent déduites par ordre &amp; plus au long dans les Livres suivants.
+
+LE TROISIEME LIVRE, Renferme une Methode particuliere pour apprendre la Composition en très-peu de temps; l’épreu-
+@pb 13
+ve en a déja été faite: Mais comme on ne se laisse gueres persuader en pareil cas que par sa propre experience, je garderai le silence là-dessus, &amp; je me contenterai de prier les personnes à qui cette Methode ne sera point familiere, de voir les fruits qu’on peut en tirer, avant que de la combattre. Tel qui veut apprendre se met peu en peine de la maniere dont on l’instruit, pourvû qu’il réüssisse.
+
+On n’a point encore vû de regles qui enseignent la Composition dans la perfection où elle est aujourd’hui; il n’y a pas même un habile homme dans ce genre, qui n’avouë sincerement qu’il doit presque toutes ses connoissances à sa seule experience; &amp; lorsqu’il veut les procurer aux autres, il se trouve souvent contraint d’ajoûter à ses leçons ce Proverbe familier aux Musiciens, <i>Cætera docebit usus</i>. Il est vrai qu’il y a de certaines perfections qui dépendent du genie &amp; du goût, ausquelles l’experience est encore plus avantageuse que la science même: Mais cela n’empêche pas qu’une parfaite connoissance ne doive toûjours nous éclairer, crainte que cette experience ne nous trompe; quand ce ne seroit que pour sçavoir appliquer à leur veritable principe, les nouveautez qu’elle pourroit nous faire produire: D’ailleurs cette parfaite connoissance sert à faire mettre en œuvre le genie &amp; le goût, qui sans elle deviendroient souvent des talens inutils. C’est pourquoi j’ai crû devoir chercher les moyens de procurer plus facilement &amp; plus promptement cette perfection, à laquelle on n’a pu encore atteindre que par une experience de simple pratique, en donnant d’abord une intelligence raisonnée, précise, &amp; distincte de toute l’Harmonie, par la seule exposition de trois Intervales, dont se forment deux Accords principaux, &amp; toute la Progression de la Basse-Fondamentale, qui détermine en même temps celle des autres Parties; de sorte que de cette seule intelligence qui peut s’acquerir à la premiere lecture de ce Livre, dépend tout le reste, comme il est facile de s’en éclaircir.
+
+LE QUATRIEME LIVRE, Contient des Regles d’Accompagnement, tant pour le Clavecin que pour l’Orgue; où la position
+@pb 14
+de la main, l’arrangement des doigts, &amp; tout ce qui peut servir à en acquerir la pratique le plus promtement qu’il est possible, se trouve déduit.
+
+Le fond de ces regles peut également servir pour les Instruments sur lesquels on accompagne à peu-près de même que sur le Clavecin.
+
+Ces deux derniers Livres ont beaucoup de rapport ensemble; c’est pourquoi ils seront également utiles aux personnes qui ne voudront s’attacher qu’à la pratique de la Composition, ou à celle de l’Accompagnement; &amp; l’on ne fera pas mal de consulter le second Livre, si l’on veut ne rien ignorer, supposé que je n’aye rien oublié: Car je ne doute pas qu’on ne puisse encore encherir sur moi, malgré le soin que j’ai pris à ne rien laisser échapper, comme mes longs discours &amp; mes repetitions le prouvent assez: Défaut qui vient autant de mon attention à rendre les choses claires &amp; intelligibles, que de la foiblesse de mon genie. Pour ce qui est du premier Livre, il est, en quelque façon, inutile pour la pratique, &amp; l’on en fera tel usage qu’on jugera à propos, ne l’ayant mis à la tête de ce Traité, que pour la preuve de tout ce qu’il contient touchant l’Harmonie.
+
+Comme il ne m’a pas été possible, pour satisfaire à mon Employ, de voir imprimer cet Ouvrage, j’ai été obligé de le relire avec une nouvelle application, &amp; j’ai trouvé que je devois y faire quelques changemens &amp; quelques corrections necessaires, qu’on trouvera à la fin dans un Supplément. J’ai mis au commencement deux Tables; l’une des Matieres de ce Traité; L’autre, contenant une Explication des Termes, dont l’intelligence est necessaire, pour servir d’Introduction à tout cet Ouvrage, que je dédie au Public.
+
+Les Citations de Zarlino dans ses <i>Institutions Harmoniques</i>, sont de l’impression de Venise l’an 1573.
+
+@sec contents contents
+@pb 15
+@h TABLE DES MATIERES CONTENUËS Dans ce Traité, divisé en quatre Livres.
+@tocbook 1 LIVRE PREMIER.|Du rapport des Raisons &amp; Proportions harmoniques.
+@toc 1|<i>De la Musique &amp; du Son.</i>|1
+@toc 2|<i>Des differentes manieres dont le rapport des Sons peut nous être connu.</i>|2
+@toc 3|<i>De l’origine des Consonances &amp; de leur rapport.</i>|3
+@toch ARTICLES.
+@tocart 3.1|Du principe de l’Harmonie <i>ou</i> du Son fondamental.|5
+@tocart 3.2|De l’Unisson.|6
+@tocart 3.3|De l’Octave.|<i>ibid.</i>
+@tocart 3.4|De la Quinte &amp; de la Quarte.|10
+@tocart 3.5|Des Tierces &amp; des Sixtes.|12
+@tocart 3.6|Abregé du contenu de ce Chapitre, où les Proprietez de la démonstration précédente se trouvent renfermées dans une seule corde.|15
+@toc 4|<i>Remarques sur la proprieté des Proportions Harmoniques, &amp; Arithmetiques.</i>|17
+@toc 5|<i>De l’origine des Dissonances &amp; de leur rapport.</i>|22
+@toc 6|<i>Des Intervales doublez, &amp; sur tout, de la Neuviéme &amp; de la Onziéme.</i>|28
+@toc 7|<i>De la Division Harmonique</i> ou <i>de l’Origine des Accords.</i>|29
+@pb 16
+@toc 8|<i>Du renversement des Accords.</i>|34
+@toch ARTICLES.
+@tocart 8.1|De l’Accord parfait majeur, &amp; de ses dérivez.|34
+@tocart 8.2|De l’Accord parfait mineur, &amp; de ses dérivez.|36
+@tocart 8.3|De l’Accord de la Septiéme, composé d’une Tierce mineure ajoûtée à l’Accord parfait majeur, &amp; de ses dérivez.|37
+@tocart 8.4|De l’Accord de la Septiéme, composé de l’addition d’une Tierce mineure, à l’Accord parfait mineur, &amp; de ses dérivez.|39
+@tocart 8.5|De l’Accord de la Septiéme, composé de l’addition d’une Tierce-majeure à l’Accord parfait majeur, &amp; de ses dérivez.|40
+@tocart 8.6|De l’Accord de la Septiéme, composé de l’addition d’une Tierce-mineure au-dessous de l’Accord parfait mineur, &amp; de ses dérivez.|41
+@tocart 8.7|De l’Accord de la Septiéme-diminuée, composé de l’addition d’une Tierce mineure à la fausse-Quinte divisée harmoniquement, &amp; de ses dérivez.|<i>ibid.</i>
+@toc 9|<i>Remarques sur tous les Accords préédents.</i>|45
+@toc 10|<i>Remarques sur les differentes raisons que l’on peut donner à un même Accord.</i>|46
+@toc 11|<i>La maniere de pouvoir rapporter aux Vibrations &amp; aux Multiplications des longueurs, les raisons données sur les Divisions.</i>|47
+@tocbook 2 LIVRE SECOND.|De la nature &amp; de la proprieté des Accords; Et de tout ce qui peut servir à rendre une Musique parfaite.
+@toc 1|<i>Du Son fondamental de l’Harmonie, &amp; de sa progression.</i>|49
+@toc 2|<i>Des Accords affectez aux Sons fondamentaux, &amp; de leur progression.</i>|52
+@toc 3|<i>De la nature &amp; de la proprieté de l’Octave.</i>|54
+@toc 4|<i>De la nature &amp; de la proprieté de la Quinte &amp; de la Quarte.</i>|<i>ibid.</i>
+@pb 17
+@toc 5|<i>De la Cadence parfaite, où la nature &amp; la proprieté de tous les Intervales se rencontrent.</i>|54
+@toc 6|<i>De la Cadence rompuë.</i>|61
+@toc 7|<i>De la Cadence irreguliere.</i>|64
+@toc 8|<i>De l’Imitation des Cadences par renversement.</i>|67
+@toc 9|<i>De la maniere d’éviter les Cadences, en les imitant.</i>|68
+@toc 10|<i>Des Accords par supposition, avec lesquels on peut encore éviter les Cadences, en les imitant.</i>|73
+@toc 11|<i>De la Quarte &amp; de la Onziéme.</i>|77
+@toc 12|<i>Des Accords par emprunt, avec lesquels on peut éviter les Cadences parfaites, en les imitant.</i>|79
+@toc 13|<i>Regle pour la progression des Dissonances, tirée de celle des Accords fondamentaux.</i>|81
+@toc 14|<i>Remarques sur la progression des Tierces &amp; des Sixtes.</i>|87
+@toc 15|<i>Des occasions où la Septiéme doit être retranchée de l’Accord de la Neuviéme.</i>|93
+@toc 16|<i>Des Consonances dissonantes, où il est parlé de la Quarte, &amp; de la fausse idée qu’on y a attachée par des Regles hors d’œuvres.</i>|95
+@toch ARTICLES.
+@tocart 16.1|Du principe de la Dissonance; Lequel des deux Sons d’un Intervale doit être pris pour Dissonant, &amp; pour lequel de ces deux Sons la Regle de préparer, &amp; de sauver la Dissonance, a été établie.|97
+@tocart 16.2|Quel est l’Accord original de tous les Accords dissonans; La quantité des Dissonances, &amp; des Sons qu’il contient; Et quelles en sont les bornes.|100
+@tocart 16.3|Que si l’on traite la Quarte de Dissonance, lorsque la Basse syncope, l’on détruit la Regle la plus belle, &amp; la plus générale qu’il y ait dans la Musique.|104
+@tocart 16.4|Du défaut des Auteurs dans l’établissement des Regles de l’Harmonie: Des differents principes de ces Regles, &amp; des erreurs qu’elles sément.|105
+@toc 17|<i>De la Licence.</i>|109
+@toch ARTICLES.
+@tocart 17.1|De l’Origine de la Licence.|<i>ibid.</i>
+@tocart 17.2|Des Licences tirées de la Cadence rompuë.|112
+@pb 18
+@tocart 17.3|Comment la Dissonance peut être sauvée d’une autre Dissonance.|113
+@tocart 17.4|Que la Septiéme peut être encore sauvée de l’Octave.|118
+@tocart 17.5|Que la Septiéme peut être accompagnée de la Sixte.|122
+@tocart 17.6|Des occasions où il semble que la Dissonance soit preparée d’une autre Dissonance.|123
+@toc 18|<i>Observations sur l’établissement des Regles, où l’on enseigne la maniere de composer une Basse-fondamentale.</i>|125
+@toch ARTICLES.
+@tocart 18.1|De l’établissement des Regles.|<i>ibid.</i>
+@tocart 18.2|De la maniere de composer une Basse-fondamentale au-dessous de toute sorte de Musique.|134
+@toc 19|<i>Suite du Chapitre précedent, où il paroît que la Melodie provient de l’Harmonie.</i>|138
+@toc 20|<i>De la proprieté des Accords.</i>|141
+@toc 21|<i>Des Modes.</i>|143
+@toc 22|<i>D’où provient la liberté que l’on a de passer d’un Mode,</i> ou <i>d’un Ton à un autre.</i>|149
+@toc 23|<i>De la Mesure.</i>|150
+@toc 24|<i>De la proprieté des Modes &amp; des Tons.</i>|157
+@toc 25|<i>De l’utilité que l’on peut tirer de cette nouvelle mamaniere de marquer les differentes Mesures.</i>|158
+@toc 26|<i>De la quantité de Mesures dont chaque Air doit être composé, &amp; de leur mouvement particulier.</i>|159
+@toc 27|<i>Quels sortes de Vers il faut employer pour chacun de ces Airs, &amp; ce qu’il faut observer pour mettre des paroles en chant.</i>|161
+@toc 28|<i>Du Dessein, de l’Imitation, de la Fugue, &amp; de leurs proprietez.</i>|162
+@toc 29|<i>Des Intervales qui doivent être distinguez en majeurs &amp; en mineurs, en justes ou parfaits; en superflus &amp; en diminuez.</i>|163
+@pb 19
+@tocbook 3 LIVRE TROISIEME.|Principes de Composition.
+@toc 1|<i>Introduction à la Musique-pratique.</i>|169
+@toc 2|<i>De la Basse-fondamentale.</i>|185
+@toc 3|<i>De l’Accord parfait, par où commence la Composition à quatre Parties.</i>|186
+@toc 4|<i>De la suite des Accords.</i>|ibid.
+@toc 5|<i>De quelques Regles qu’il faut observer.</i>|191
+@toc 6|<i>De l’Accord de la Septiéme.</i> ART. I. &amp; II.|192
+@toc 7|<i>Remarques sur la Dissonance.</i>|197
+@toc 8|<i>Du Ton &amp; du Mode.</i>|198
+@toc 9|<i>De la maniere de Moduler harmoniquement, lorsqu’on donne à la Basse une progression diatonique.</i>|200
+@toc 10|<i>De la Basse-Continuë.</i>|206
+@toc 11|<i>De la progression de la Basse, qui détermine en même tems celle des Accords; Et comment on peut rapporter un Accord dérivé, à son fondement.</i>|ibid.
+@toc 12|<i>Suite des Regles tirées de l’Exemple précédent.</i>|215
+@toc 13|<i>De la Cadence parfaite.</i>|216
+@toc 14|<i>De la Notte sensible, &amp; de la maniere dont se sauvent toutes les Dissonances.</i>|217
+@toc 15|<i>De la Onziéme</i> dite <i>Quarte.</i>|219
+@toc 16|<i>De la Cadence irreguliere.</i>|221
+@toc 17|<i>Des differentes progressions d’une Basse, qui ont rapport ensemble, &amp; dont l’Harmonie ne change point dans les Parties superieures.</i>|225
+@toc 18|<i>De la maniere de preparer les Dissonances.</i>|229
+@toc 19|<i>Des occasions où l’on ne peut preparer les Dissonances.</i>|233
+@toc 20|<i>Dénombrement exact des differentes progressions de la Basse, selon les differentes Dissonances qu’on y employe.</i>|235
+@toc 21|<i>De l’Accord de la Seconde.</i>|241
+@toc 22|<i>Des Tons &amp; des Modes en general.</i>|244
+@toch ARTICLES.
+@tocart 22.1|Des Tons majeurs.|ibid.
+@tocart 22.2|Des Tons mineurs.|245
+@toc 23|<i>De la maniere de passer d’un Ton à un autre, ce qui s’appelle encore</i> Moduler.|248
+@toc 24|<i>Suite des Regles contenuës dans le Chapitre précédent.</i>|251
+@pb 20
+@toc 25|<i>Comment on peut connoître les Accords qu’il faut donner aux Nottes d’une Basse, dans une progression quelconque.</i>|254
+@toch ARTICLES.
+@tocart 25.1|Des Cadences, &amp; de tout ce qui a rapport à une conclusion de Chant.|<i>ibid.</i>
+@tocart 25.2|Des Cadences imparfaites.|257
+@tocart 25.3|Comment on peut distinguer le Ton dans lequel les progressions de Cadences imparfaites ont lieu.|258
+@tocart 25.4|Comment on peut distinguer dans une progression diatonique, si le Chant va se reposer sur la Notte tonique, ou sur la Dominante.|264
+@toc 26|<i>De la maniere de pratiquer la Septiéme sur toutes les Nottes d’un Ton, en progression diatonique.</i>|266
+@toc 27|<i>Comment la même Dissonance peut avoir lieu dans plusieurs Accords consecutifs sur des Nottes differentes; Et comment elle peut être sauvée sur des Nottes qui nous paroissent étrangeres.</i>|267
+@toc 28|<i>De toutes les Licences; &amp; premierement de la Cadence rompuë.</i>|270
+@toc 29|<i>De l’Accord de la Quinte-superfluë.</i>|273
+@toc 30|<i>De l’Accord de la Neuviéme.</i>|275
+@toc 31|<i>De l’Accord de la Onziéme, dite Quarte.</i>|278
+@toc 32|<i>De l’Accord de la Septiéme-superfluë.</i>|281
+@toc 33|<i>De l’Accord de la Seconde-superfluë, &amp; de ses dérivez.</i>|282
+@toc 34|<i>Du Chromatique.</i>|286
+@toch ARTICLES.
+@tocart 34.1|Du Chromatique en descendant.|<i>ibid.</i>
+@tocart 34.2|Du Chromatique en montant.|288
+@toc 35|<i>De la maniere de pratiquer tout ce qui a été dit jusqu’à présent.</i>|291
+@toch ARTICLES.
+@tocart 35.1|De la Progression de la Basse.|<i>ibid.</i>
+@tocart 35.2|De l’usage des Accords consonans &amp; dissonans.|292
+@tocart 35.3|Des Dissonances majeures causées par la Notte sensible, &amp; des Nottes sur lesquelles elles se font.|294
+@pb 21
+@tocart 35.4|Des Dissonances mineures.|294
+@tocart 35.5|Des Consonances qui doivent être preferées, lorsqu’il s’agit de les doubler.|295
+@tocart 35.6|De la Mesure &amp; du Temps.|<i>ibid.</i>
+@tocart 35.7|De la Syncope.|296
+@toc 36|<i>De la Composition à deux Parties.</i>|299
+@toc 37|<i>Des fausses Relations.</i>|302
+@toc 38|<i>De la maniere de faire un Chant au-dessus d’une Basse.</i>|303
+@toc 39|<i>Du Chant figuré ou de la Supposition.</i>|308
+@toch ARTICLES.
+@tocart 39.1|Du Chant figuré par des Intervales Consonans.|<i>ibid.</i>
+@tocart 39.2|Du Chant figuré par des Intervales diatoniques.|311
+@toc 40|<i>De la maniere de faire une Basse-fondamentale sous un Dessus.</i>|313
+@toc 41|<i>La maniere de composer une Basse-Continuë sous un Dessus.</i>|323
+@toc 42|<i>Remarques utiles sur le Chapitre précedent.</i>|327
+@toc 43|<i>Ce que l’on doit observer dans une Composition à deux, à trois &amp; à quatre Parties.</i>|329
+@toc 44|<i>Du Dessein, de l’Imitation, &amp; de la Fugue.</i>|331
+@tocp A la suite de tous ces Chapitres, on trouvera plusieurs Exemples avec un QUINQUE, &amp; differents CANON.
+@tocbook 4 LIVRE QUATRIE’ME.|Principes d’Accompagnement.
+@toc 1|<i>Comment on distingue les Intervales par la disposition du Clavier.</i>|363
+@toc 2|<i>De la difference des Intervales majeurs, aux mineurs; &amp; de ceux qui sont justes; aux superflus &amp; diminuez.</i>|366
+@toc 3|<i>De la Position de la Main, &amp; de l’Arrangement des Doigts.</i>|371
+@toc 4|<i>De la maniere de trouver les Accords sur le Clavier.</i>|372
+@toc 5|<i>Remarques utiles sur tous les Accords.</i>|377
+@toc 6|<i>Des Tons &amp; des Modes.</i>|381
+@pb 22
+@toc 7|<i>De l’ordre qu’il faut se prescrire pour la suite des Accords qui se rencontrent dans l’étenduë de l’Octave de chaque Ton.</i>|388
+@toc 8|<i>Regles generales.</i>|392
+@toc 9|<i>Des differens Accords qui doivent suivre celui de la Septiéme sur une Notte en même degré.</i> Art. I. &amp; II.|397
+@toc 10|<i>De l’Accord de la Seconde.</i>|401
+@toc 11|<i>Des Accords de Sixte.</i>|402
+@toc 12|<i>De l’Accord de la Seconde superfluë, &amp; de ses dérivez.</i>|404
+@toc 13|<i>Des Accords par supposition.</i>|406
+@toch ARTICLES.
+@tocart 13.1|De la Neuviéme.|<i>ibid.</i>
+@tocart 13.2|De l’Accord de la Quinte-superfluë.|407
+@tocart 13.3|De l’Accord de la Septiéme-superfluë.|<i>ibid.</i>
+@tocart 13.4|De l’Accord de la Onziéme, <i>dite</i> Quarte.|<i>ibid.</i>
+@toc 14|<i>Observations sur le rapport de tous les Accords précédens.</i>|408
+@toc 15|<i>De la maniere de préparer &amp; de sauver toutes les Dissonances, d’où l’on tire la connoissance du Ton dans lequel on est; &amp; des Accords que doit porter chaque Notte de ce Ton.</i>|411
+@toch ARTICLES.
+@tocart 15.1|De la Dissonance majeure.|<i>ibid.</i>
+@tocart 15.2|De la Dissonance mineure.|414
+@toc 16|<i>Du Chromatique.</i>|416
+@toc 17|<i>Récapitulation des differentes suites d’Accords.</i>|418
+@toc 18|<i>Regles necessaires pour bien accompagner.</i>|426
+@toc 19|<i>De la maniere de chiffrer une Basse-Continuë, &amp; de connoître les Accords que chaque chiffre dénotte.</i>|428
+@toc 20|<i>Comment on peut distinguer dans une Basse les Nottes qui doivent porter un Accord.</i>|429
+@tocp FIN DE LA TABLE DES MATIERES.

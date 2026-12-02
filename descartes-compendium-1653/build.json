@@ -1,0 +1,144 @@
+{
+ "omit_figs": [
+  "1"
+ ],
+ "fig_refs": {
+  "20": "19"
+ },
+ "drop_sections": [
+  "reader",
+  "title-anim",
+  "animadversions",
+  "errata"
+ ],
+ "strip_bracket_refs": true,
+ "mensural_notes": true,
+ "groups": {
+  "5": [
+   [
+    "5",
+    "2"
+   ],
+   [
+    "6",
+    "3"
+   ],
+   [
+    "7",
+    "4"
+   ]
+  ],
+  "8": [
+   [
+    "8",
+    "2"
+   ],
+   [
+    "9",
+    "√8"
+   ],
+   [
+    "10",
+    "4"
+   ]
+  ],
+  "6": "5",
+  "7": "5",
+  "9": "8",
+  "10": "8"
+ },
+ "errata_source": {
+  "en": "corrected from the printer’s errata",
+  "es": "corregido según la fe de erratas del impresor"
+ },
+ "greek_translation": {
+  "en": "Translation into present-day English",
+  "es": "Traducción al inglés actual"
+ },
+ "nav": [
+  [
+   "title",
+   "Title|Portada"
+  ],
+  [
+   "reader",
+   "The Stationer to the Reader|The Stationer to the Reader"
+  ],
+  [
+   "treatise",
+   "A Compendium of Musick|A Compendium of Musick"
+  ],
+  [
+   "ch-1",
+   "Ch. I|Cap. I"
+  ],
+  [
+   "ch-2",
+   "Ch. II|Cap. II"
+  ],
+  [
+   "ch-3",
+   "Ch. III|Cap. III"
+  ],
+  [
+   "ch-4",
+   "Ch. IV|Cap. IV"
+  ],
+  [
+   "ch-5",
+   "Ch. V|Cap. V"
+  ],
+  [
+   "ch-6",
+   "Ch. VI|Cap. VI"
+  ],
+  [
+   "ch-7",
+   "Ch. VII|Cap. VII"
+  ],
+  [
+   "ch-8",
+   "Ch. VIII|Cap. VIII"
+  ],
+  [
+   "ch-9",
+   "Ch. IX|Cap. IX"
+  ],
+  [
+   "ch-10",
+   "Ch. X|Cap. X"
+  ],
+  [
+   "ch-11",
+   "Ch. XI|Cap. XI"
+  ],
+  [
+   "ch-12",
+   "Ch. XII|Cap. XII"
+  ],
+  [
+   "ch-13",
+   "Ch. XIII|Cap. XIII"
+  ],
+  [
+   "contents",
+   "Contents|Índice"
+  ],
+  [
+   "notes",
+   "Notes|Notas"
+  ],
+  [
+   "title-anim",
+   "Animadversions: title|Animadversions: portada"
+  ],
+  [
+   "animadversions",
+   "Animadversions|Animadversions"
+  ],
+  [
+   "errata",
+   "Errata|Erratas"
+  ]
+ ]
+}

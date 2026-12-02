@@ -1,0 +1,201 @@
+[
+ {
+  "para": "b1-ch-3-p14",
+  "find": "division de ces deux termes",
+  "replace": "division de ses deux termes",
+  "original": "ces",
+  "page": 8,
+  "line": "5"
+ },
+ {
+  "para": "b1-ch-3-p15",
+  "find": "<i>l’accord parfait</i>, l’on ne peut",
+  "replace": "<i>l’accord parfait</i>, l’on ne peut",
+  "page": 9,
+  "line": "13",
+  "note_en": "Rameau’s Supplément adds here a reference at the foot of the page: <i>voyez le Chap. VII &amp; le Chap. VIII, art. I. Pag. 35 &amp; 36.</i>",
+  "note_es": "el Suplemento de Rameau añade aquí una remisión al pie de la página: <i>voyez le Chap. VII &amp; le Chap. VIII, art. I. Pag. 35 &amp; 36.</i>"
+ },
+ {
+  "para": "b1-ch-3-p23",
+  "find": "genre majeure ou mineure",
+  "replace": "genre majeur ou mineur",
+  "count": 2,
+  "original": "majeure ou mineure",
+  "page": 14,
+  "line": "22–25"
+ },
+ {
+  "para": "b1-ch-3-p25",
+  "find": "depuis le nombre 1. jusqu’au",
+  "replace": "depuis le nombre jusqu’au",
+  "original": "nombre 1.",
+  "page": 15,
+  "line": "5"
+ },
+ {
+  "para": "b1-ch-3-p27",
+  "find": "depuis le nombre 1. jusqu’au",
+  "replace": "depuis le nombre jusqu’au",
+  "original": "nombre 1.",
+  "page": 15,
+  "line": "3 from the foot",
+  "line_es": "3 desde abajo"
+ },
+ {
+  "para": "b1-ch-4-p2",
+  "find": "fait la preuve aussi facilement",
+  "replace": "fait la preuve plus facilement",
+  "original": "aussi",
+  "page": 19,
+  "line": "11"
+ },
+ {
+  "para": "b1-ch-4-p5",
+  "find": "Si nous trouvons des accords",
+  "replace": "Si nous trouvons dans la suite des accords",
+  "original": "si nous trouvons des Accords",
+  "page": 21,
+  "line": "1 of the 2nd paragraph",
+  "line_es": "1 del 2.º párrafo"
+ },
+ {
+  "para": "b1-ch-4-p5",
+  "find": "ne seront pas les premiers: Par exemple",
+  "replace": "ne seront pas les premiers: Par exemple",
+  "page": 21,
+  "note_en": "Rameau’s Supplément adds a reference at the foot of this page: <i>Voyez les Demonstrations du Chap. VIII, pour vous mettre au fait de ce que nous avançons icy.</i>",
+  "note_es": "el Suplemento de Rameau añade una remisión al pie de esta página: <i>Voyez les Demonstrations du Chap. VIII, pour vous mettre au fait de ce que nous avançons icy.</i>"
+ },
+ {
+  "para": "b1-ch-4-p8",
+  "find": "du Chap. VI. Art. VII. &amp; VIII.",
+  "replace": "du Chap. VIII. Art. VI. &amp; VII.",
+  "original": "Chap. VI. Art. VII. &amp; VIII.",
+  "page": 22,
+  "line": "3"
+ },
+ {
+  "para": "b1-ch-5-p4",
+  "find": "doit s’épuiser",
+  "replace": "doit se puiser",
+  "original": "s’épuiser",
+  "page": 24,
+  "line": "2"
+ },
+ {
+  "para": "b1-ch-5-p6",
+  "find": "<i>Quarte</i> double",
+  "replace": "<i>Quarte</i> doublée",
+  "original": "double",
+  "page": 25,
+  "line": "1"
+ },
+ {
+  "para": "b1-ch-5-p11",
+  "find": "le <i>Ton</i>, l’on peut pousser",
+  "replace": "le <i>Ton</i>,<br>l’on peut pousser",
+  "page": 27,
+  "line": "18",
+  "note_en": "Rameau’s Supplément says these words (<i>l’on peut pousser</i>, &amp;c.) should begin a new paragraph.",
+  "note_es": "el Suplemento de Rameau indica que estas palabras (<i>l’on peut pousser</i>, &amp;c.) deben empezar un párrafo nuevo."
+ },
+ {
+  "para": "b1-ch-5-p14",
+  "find": "dont on sert",
+  "replace": "dont on se sert",
+  "original": "dont on sert",
+  "page": 27,
+  "line": "4 from the foot",
+  "line_es": "4 desde abajo"
+ },
+ {
+  "para": "b1-ch-5-p15",
+  "find": "du Systême Chromatique suivant",
+  "replace": "du Systême Chromatique suivant",
+  "page": "27–28",
+  "note_en": "the page ends with <i>Systême</i> and the next begins with the running heading <i>Systême chromatique</i> ] <i>Chromatique suivant</i>; Rameau’s Supplément joins them as here.",
+  "note_es": "la página acaba en <i>Systême</i> y la siguiente empieza con el rótulo <i>Systême chromatique</i> ] <i>Chromatique suivant</i>; el Suplemento de Rameau los une como aquí."
+ },
+ {
+  "para": "b1-ch-5-p16",
+  "find": "dans le Systême les deux",
+  "replace": "dans ce Systême les deux",
+  "original": "le",
+  "page": 28,
+  "line": "1"
+ },
+ {
+  "para": "b1-ch-8-p1",
+  "find": "qu’il n’y avoit aussi",
+  "replace": "qu’il n’y a aussi",
+  "original": "avoit",
+  "page": 34,
+  "line": "2"
+ },
+ {
+  "para": "b1-ch-8-p1",
+  "find": "comment on a fait la distinction",
+  "replace": "comment on fait la distinction",
+  "original": "on a fait",
+  "page": 34,
+  "line": "5"
+ },
+ {
+  "para": "b1-ch-8-p6",
+  "find": "démontré comme <i>majeur</i>",
+  "replace": "démontré comme le <i>majeur</i>",
+  "original": "comme <i>majeur</i>",
+  "page": 36,
+  "line": "1"
+ },
+ {
+  "para": "b1-ch-8-p6",
+  "find": "Nous disposerons donc le dernier",
+  "replace": "Nous disposerons donc ce dernier",
+  "original": "donc le dernier",
+  "page": 36,
+  "line": "9"
+ },
+ {
+  "para": "b1-ch-8-p11",
+  "find": "ou entre 20. &amp; 27. car",
+  "replace": "ou entre 10. &amp; 27. car",
+  "original": "20",
+  "page": 40,
+  "line": "3"
+ },
+ {
+  "para": "b1-ch-8-p13",
+  "find": "qu’en occupant les raisons",
+  "replace": "qu’en octuplant les raisons",
+  "original": "occupant",
+  "page": 41,
+  "line": "6"
+ },
+ {
+  "para": "b1-ch-11-p2",
+  "find": "extrêmes par ce moyen",
+  "replace": "extrêmes par le Moyen",
+  "original": "par ce moyen",
+  "page": 47,
+  "line": "last",
+  "line_es": "última"
+ },
+ {
+  "para": "b1-ch-11-p3",
+  "find": "elle contiendra 4. dans les deux",
+  "replace": "contiendra 4. dans les deux",
+  "original": "elle contiendra",
+  "page": 48,
+  "line": "10"
+ },
+ {
+  "para": "b1-ch-11-p3",
+  "find": "si-bien que les longueurs",
+  "replace": "si-bien que ces longueurs",
+  "original": "que les longueurs",
+  "page": 48,
+  "line": "12"
+ }
+]

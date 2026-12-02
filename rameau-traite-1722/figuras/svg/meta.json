@@ -1,0 +1,90 @@
+{
+ "1": {
+  "mode": "inline",
+  "alt": "La ligne AB divisée en D (1/3), C (1/2) et E (2/3)"
+ },
+ "2": {
+  "mode": "block",
+  "alt": "Sept cordes à l’unisson divisées en 8, 6, 5, 4, 3, 2 et 1 parties égales"
+ },
+ "3": {
+  "mode": "block",
+  "alt": "La corde marquée aux nombres 2, 3, 4, 5, 6, 8, 10 avec les consonances qu’ils forment"
+ },
+ "4": {
+  "mode": "block",
+  "alt": "Les longueurs prises à gauche: Quinte, Tierces, Quarte et Sixtes"
+ },
+ "5": {
+  "mode": "block",
+  "alt": "Le Ton (3–4), le Semi-Ton majeur (4–5) et le Semi-Ton mineur (5–6)"
+ },
+ "6": {
+  "mode": "block",
+  "alt": "La Quinte 2:3 et la Quarte 3:4 multipliées en croix donnent le Ton 8:9"
+ },
+ "7": {
+  "mode": "block",
+  "alt": "Systême diatonique parfait d’Ut à Ut"
+ },
+ "8": {
+  "mode": "block",
+  "alt": "Origine des Dissonances par l’addition ou les quarrez des Consonances premieres"
+ },
+ "9": {
+  "mode": "block",
+  "alt": "La Quarte d’Ut à Fa (3:4) et de Re à Sol (20:27)"
+ },
+ "10": {
+  "mode": "block",
+  "alt": "Le Semi-ton mineur, difference des intervales majeurs et mineurs"
+ },
+ "11": {
+  "mode": "block",
+  "alt": "Les deux Tierces multipliées et soustraites donnent les deux Accords parfaits"
+ },
+ "12": {
+  "mode": "block",
+  "alt": "Quarrez de la Tierce majeure (Quinte superfluë) et de la mineure (fausse-Quinte)"
+ },
+ "13": {
+  "mode": "block",
+  "alt": "La Tierce mineure ou majeure ajoûtée à la Quinte: deux accords de septiéme"
+ },
+ "14": {
+  "mode": "block",
+  "alt": "Les Accords parfaits multipliés par la Tierce mineure: deux autres accords de septiéme"
+ },
+ "15": {
+  "mode": "block",
+  "alt": "Les quarrez de la Quinte donnent l’accord de la neuviéme 4. 6. 9."
+ },
+ "16": {
+  "mode": "block",
+  "alt": "L’accord parfait Ut Mi Sol (4. 5. 6.) et ses dérivez, l’accord de Sixte (5. 6. 8.) et de Sixte-Quarte (6. 8. 10.)"
+ },
+ "17": {
+  "mode": "block",
+  "alt": "L’accord parfait mineur La Ut Mi (10. 12. 15.) et ses dérivez"
+ },
+ "19": {
+  "mode": "block",
+  "alt": "L’accord de septiéme La Ut Mi Sol (10. 12. 15. 18.), ses renversements, et Fa (8.) qui le suppose pour la neuviéme"
+ },
+ "20": {
+  "mode": "block",
+  "alt": "L’accord de septiéme Ut Mi Sol Si (8. 10. 12. 15.), ses renversements, et Ré (18) ajoûté à l’aigu pour la neuviéme"
+ },
+ "21": {
+  "mode": "block",
+  "alt": "L’accord de septiéme Mi Sol Si♭ Ré (25. 30. 36. 45.), ses renversements, et Ut (20.) qui le suppose pour la neuviéme"
+ },
+ "22": {
+  "mode": "block",
+  "alt": "L’accord de la Seconde-superfluë Si♭ Ut♯ Mi Sol (108. 125. 150. 180.), la Septiéme-diminuée et leurs dérivez"
+ },
+ "18": {
+  "mode": "block",
+  "alt": "L’accord de la septiéme La Ut♯ Mi Sol (20. 25. 30. 36.) et ses dérivez en quatre quarrez"
+ }
+}

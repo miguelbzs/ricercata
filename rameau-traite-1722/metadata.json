@@ -1,0 +1,63 @@
+{
+ "slug": "rameau-traite-1722",
+ "author": {
+  "name": "Jean-Philippe Rameau",
+  "dates": "1683–1764"
+ },
+ "work": {
+  "title": "Traité de l’harmonie réduite à ses principes naturels",
+  "language": {
+   "en": "French",
+   "es": "francés"
+  }
+ },
+ "written": "1722",
+ "first_published": {
+  "year": "1722",
+  "place": "Paris"
+ },
+ "edition": {
+  "title": "Traité de l’harmonie reduite à ses principes naturels",
+  "year": "1722",
+  "place": "Paris",
+  "publisher": "Jean-Baptiste-Christophe Ballard",
+  "language": {
+   "en": "French",
+   "es": "francés"
+  }
+ },
+ "facsimile": {
+  "holder": "Internet Archive (University of North Carolina at Chapel Hill, Music Library)",
+  "id": "traitdelharmonie00rame",
+  "url": "https://archive.org/details/traitdelharmonie00rame"
+ },
+ "transcription": {
+  "source": "Ricercata",
+  "id": "OCR proofread against the facsimile",
+  "url": "https://github.com/miguelbzs/ricercata/tree/main/rameau-traite-1722/transcripcion"
+ },
+ "rights": {
+  "en": "Public domain. Facsimile: digitized by the Internet Archive from a public-domain copy; transcription by Ricercata.",
+  "es": "Dominio público. Facsímil: digitalizado por Internet Archive a partir de un ejemplar de dominio público; transcripción de Ricercata."
+ },
+ "cover": "portada/portada.jpg",
+ "cover_crop": [
+  7,
+  [
+   12,
+   10,
+   1020,
+   1325
+  ]
+ ],
+ "stages": {
+  "text": {
+   "en": "Book I",
+   "es": "libro I"
+  },
+  "annotation": false,
+  "synthesis": false,
+  "exploration": false
+ },
+ "short_title": "Traité de l’harmonie"
+}

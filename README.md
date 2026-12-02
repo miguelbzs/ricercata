@@ -17,6 +17,9 @@ Una carpeta por texto, con la misma organización:
 
 ```
 <autor>-<obra>-<año>/
+  build.json        lo propio del libro para build_texto.py (secciones omitidas, navegación, origen de las erratas…)
+  criterios.html    criterios de edición (en/es) del pie de la página
+  transcripcion/    transcripción revisada (si no hay una tecleada como la de TCP), en el formato de tools/txt2html.py
   metadata.json     ficha bibliográfica (autor, obra, fechas, edición, traductor, facsímil, transcripción, derechos, portada)
   erratas.json      erratas del impresor aplicadas al texto, con nota al pie
   fuente/           transcripción de origen, sin modificar
@@ -36,6 +39,7 @@ index.html          portada del sitio
 | Carpeta | Obra | Fuente |
 |---|---|---|
 | `descartes-compendium-1653` | Descartes, *Musicae Compendium* (1618), en la traducción inglesa de Londres, 1653 | EEBO-TCP A35748 (CC0); facsímil Wellcome Collection b30338293 (Public Domain Mark) |
+| `rameau-traite-1722` | Rameau, *Traité de l’harmonie* (París, 1722), primera edición; publicado hasta ahora: prefacio, índice y libro I | OCR propio revisado contra el facsímil; facsímil Internet Archive traitdelharmonie00rame (UNC Chapel Hill) |
 
 ## Convenciones
 

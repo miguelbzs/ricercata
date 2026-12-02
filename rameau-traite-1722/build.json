@@ -1,0 +1,73 @@
+{
+ "fig_scale": 1.2,
+ "errata_source": {
+  "en": "corrected from Rameau’s Supplément",
+  "es": "corregido según el Suplemento de Rameau"
+ },
+ "nav": [
+  [
+   "title",
+   "Title|Portada"
+  ],
+  [
+   "preface",
+   "Préface|Prefacio"
+  ],
+  [
+   "contents",
+   "Contents|Índice"
+  ],
+  [
+   "b1",
+   "Book I|Libro I"
+  ],
+  [
+   "b1-ch-1",
+   "I|I"
+  ],
+  [
+   "b1-ch-2",
+   "II|II"
+  ],
+  [
+   "b1-ch-3",
+   "III|III"
+  ],
+  [
+   "b1-ch-4",
+   "IV|IV"
+  ],
+  [
+   "b1-ch-5",
+   "V|V"
+  ],
+  [
+   "b1-ch-6",
+   "VI|VI"
+  ],
+  [
+   "b1-ch-7",
+   "VII|VII"
+  ],
+  [
+   "b1-ch-8",
+   "VIII|VIII"
+  ],
+  [
+   "b1-ch-9",
+   "IX|IX"
+  ],
+  [
+   "b1-ch-10",
+   "X|X"
+  ],
+  [
+   "b1-ch-11",
+   "XI|XI"
+  ],
+  [
+   "notes",
+   "Notes|Notas"
+  ]
+ ]
+}

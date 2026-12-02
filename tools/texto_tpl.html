@@ -95,6 +95,23 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 .lang{display:flex;gap:4px}.lang button{font:600 13px/1 var(--sans);font-stretch:75%;min-width:44px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--mute);border-radius:18px;cursor:pointer}.lang button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 @media(max-width:1000px){p[id]::before,.p[id]::before{display:none}}
+/* Rameau y otros: títulos de artículo, notas del autor, rótulos impresos de figura, índice, números sobre notas */
+span.hsub{display:block;font:italic 400 .74em/1.35 var(--serif);margin-top:4px}h2.sub{font-size:20px;font-weight:600;margin-top:-8px}
+h3{font:600 19px/1.3 var(--sans);font-stretch:75%;margin:1.6em 0 .8em;text-wrap:balance}
+.tt{display:block;font-size:1.15em;letter-spacing:.04em}
+section.book>h2:first-child{text-align:center}
+sup.am{font-size:.72em;line-height:0}sup.am a,a.am{color:var(--acc);text-decoration:none}
+p.anote{font-size:14.5px;color:var(--mute);margin:-.4em 0 1.1em 1.4em}
+.ftit{text-align:center;font:600 15px/1.35 var(--sans);font-stretch:75%;letter-spacing:.06em;margin:1.4em 0 -.6em}.ftit span{font:italic 15px/1.4 var(--serif);letter-spacing:0}
+.fg>svg.sz{width:100%}
+.br{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.25;font-size:.92em;border-inline:1px solid var(--mute);border-radius:6px;padding:0 6px;margin:0 2px}
+ruby rt{font-size:.62em;color:var(--mute)}
+ul.plain{list-style:none;padding-left:0}
+.ill{color:var(--mute)}
+table.toc{font-size:15px;width:100%}table.toc td{border-bottom:0;padding:2px 10px 2px 0}table.toc td.tl{white-space:nowrap;font:600 13px/1.6 var(--sans);font-stretch:75%;color:var(--mute)}table.toc td.pg{text-align:right;color:var(--mute);white-space:nowrap}table.toc td.art{padding-left:1.4em}table.toc td.th{font:600 13px/1.6 var(--sans);font-stretch:75%;letter-spacing:.08em;color:var(--mute);padding-left:4em}table.toc td.tp{font-style:italic;padding-top:8px}table.toc a{color:var(--ink);text-decoration-color:var(--rule)}table.toc a:hover{color:var(--acc)}
+h3.tocb{text-align:center}h3.tocb span{font:italic 16px/1.4 var(--serif)}
+table.rat,table.sys{font-size:13.5px}table.rat th{font:600 12px/1.3 var(--sans);font-stretch:75%;text-align:left;vertical-align:bottom;border-bottom:1px solid var(--mute);padding:4px 10px 4px 0}table.rat td.span{vertical-align:middle;font-size:16px;text-align:center}
+p.trailer{text-align:center;font:600 16px/1.4 var(--sans);font-stretch:75%;letter-spacing:.1em;margin-top:2em}
 </style>
 </head>
 <body>
@@ -112,20 +129,7 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 </article>
 <section class="ed" id="edition">
 <h2><span class="en">Editorial principles</span><span class="es" lang="es">Criterios de esta edición</span></h2>
-<div class="en">
-<p>The keyed and proofread transcription of the Text Creation Partnership (EEBO-TCP A35748) is reproduced without modernisation; it prints long ſ as <i>s</i> and joins words broken at line ends. The original sections are kept; page breaks are not shown.</p>
-<p>Figures, musical examples and mathematical expressions omitted by the transcription have been redrawn from the facsimile. Where the original measures something (divisions of a string, scales of pitch), positions are computed from the numbers the book itself gives. Click any figure to open a split view: the drawing on the left, the original page on the right.</p>
-<p>Only Descartes’s treatise is given, with the title page and the table of contents. The publisher’s preface (“The Stationer to the Reader”), Brouncker’s <i>Animadversions</i> and the reference numbers that pointed to them are left out; they remain in the repository source. The printer’s errata that concern the treatise have been applied, each with a note giving the original reading.</p>
-<p>Musical examples are encoded in MEI (in the repository) and engraved with Verovio: as printed, with diamond note heads and without the clefs the original omits; clicking also shows a modern transcription.</p>
-<p>Every paragraph has a stable identifier (shown in the margin on hover on wide screens, e.g. <code>ch-2-p6</code>); annotations and concept pages will cite the text by it.</p>
-</div>
-<div class="es" lang="es">
-<p>Se reproduce sin modernizar la transcripción tecleada y revisada del Text Creation Partnership (EEBO-TCP A35748), que transcribe la ſ larga como <i>s</i> y une las palabras partidas a final de línea. Se conservan las secciones originales; se omite la paginación.</p>
-<p>Las figuras, ejemplos musicales y expresiones matemáticas que la transcripción omite se han redibujado leyendo el facsímil. Donde el original mide algo (divisiones de una cuerda, escalas de alturas), las posiciones se calculan con los números que da el propio libro. Al hacer clic en cualquier figura se abre una vista partida: a la izquierda, el dibujo; a la derecha, la página original.</p>
-<p>Solo se reproduce el tratado de Descartes, con la portada y el índice. Se omiten el prólogo del editor («The Stationer to the Reader»), las <i>Animadversions</i> de Brouncker y las llamadas numéricas que remitían a ellas; se conservan en la fuente del repositorio. Se han aplicado las erratas del impresor que afectan al tratado, cada una con una nota que da la lectura original.</p>
-<p>Los ejemplos musicales están codificados en MEI (en el repositorio) y grabados con Verovio: como en el impreso, con cabezas en rombo y sin las claves que el original omite; al hacer clic se ve también una transcripción moderna.</p>
-<p>Cada párrafo tiene un identificador estable (visible al pasar el ratón por el margen en pantallas anchas, p. ej. <code>ch-2-p6</code>), que es el que usarán las anotaciones y las fichas de concepto para citar el texto.</p>
-</div>
+%%EDITORIAL%%
 </section>
 </main>
 <dialog id="dlg" aria-labelledby="dlgT"><div class="dh"><b id="dlgT"></b><button type="button" aria-label="Close">×</button></div><div class="split"><div id="dL"></div><div id="dR"></div></div></dialog>
@@ -133,7 +137,7 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 {
 const D=%%DATA%%;
 const d=document.getElementById('dlg'),L=document.getElementById('dL'),R=document.getElementById('dR'),T=document.getElementById('dlgT');
-const U={en:{printed:'As printed (1653 notation)',modern:'Modern transcription',orig:'Original (1653)',draw:'Drawing',fac:'Facsimile',trans:'Transcription',gr:'Greek',grt:'Translation into present-day English',plate:'Plate, p. 66'},es:{printed:'Como en el impreso (notación de 1653)',modern:'Transcripción moderna',orig:'Original (1653)',draw:'Dibujo',fac:'Facsímil',trans:'Transcripción',gr:'Griego',grt:'Traducción al inglés actual',plate:'Lámina, p. 66'}};
+const U={en:{printed:'As printed (%%YEAR%% notation)',modern:'Modern transcription',orig:'Original (%%YEAR%%)',draw:'Drawing',fac:'Facsimile',trans:'Transcription',gr:'Greek',grt:'%%GRT_EN%%',plate:'Plate, p. 66'},es:{printed:'Como en el impreso (notación de %%YEAR%%)',modern:'Transcripción moderna',orig:'Original (%%YEAR%%)',draw:'Dibujo',fac:'Facsímil',trans:'Transcripción',gr:'Griego',grt:'%%GRT_ES%%',plate:'Lámina, p. 66'}};
 let lang='en';try{lang=localStorage.getItem('lang')||'en'}catch(e){}
 function setLang(l){lang=l==='es'?'es':'en';document.documentElement.dataset.lang=lang;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===lang)));try{localStorage.setItem('lang',lang)}catch(e){}}
 setLang(lang);
