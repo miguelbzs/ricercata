@@ -48,6 +48,9 @@ def fig_html(n):
 
 
 frag = re.sub(r"%%FIG(\d+)%%", lambda m: fig_html(m.group(1)), frag)
+modern = "".join(f'<template id="mod-{k}">{open(f"{book}/figuras/svg/fig-{k}.moderno.svg").read()}</template>'
+                 for k, v in meta.items() if v.get("modern"))
+frag += modern
 frag = re.sub(r"%%GREEK(\d+)%%", lambda m: (f'<button type="button" class="gr" data-gr="{m.group(1)}" lang="grc">'
                                              f'{greek[m.group(1)]["word"]}</button>'), frag)
 

@@ -1,1 +1,81 @@
-<svg class="fig" viewBox="0 0 310 70" role="img" aria-label="" xmlns="http://www.w3.org/2000/svg" font-family="Noto Serif, Noto Music, serif" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><line x1="10.0" y1="14.0" x2="300.0" y2="14.0" stroke-width="1"/><line x1="10.0" y1="24.0" x2="300.0" y2="24.0" stroke-width="1"/><line x1="10.0" y1="34.0" x2="300.0" y2="34.0" stroke-width="1"/><line x1="10.0" y1="44.0" x2="300.0" y2="44.0" stroke-width="1"/><line x1="10.0" y1="54.0" x2="300.0" y2="54.0" stroke-width="1"/><path d="M83.8 44.0 L90.0 36.2 L96.2 44.0 L90.0 51.8 Z" fill="none" stroke-width="1.3"/><text x="74.0" y="38.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">A</text><path d="M153.8 39.0 L160.0 31.2 L166.2 39.0 L160.0 46.8 Z" fill="none" stroke-width="1.3"/><text x="144.0" y="33.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">C</text><path d="M223.8 34.0 L230.0 26.2 L236.2 34.0 L230.0 41.8 Z" fill="none" stroke-width="1.3"/><text x="214.0" y="28.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">B</text></svg>
+<svg class="fig vrv" role="img" aria-label="Fig. 21" fill="currentColor" stroke="currentColor" viewBox="0 0 223 120" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="s14dmu2h">
+   <desc>Engraved by Verovio 6.4.1-fbe8f46</desc>
+   <defs>
+      <g id="E0D9-s14dmu2h">
+         <path transform="scale(1,-1)" d="M0 0c0 3 1 4 3 6c53 47 102 98 151 153c2 2 5 3 8 3s5 -1 7 -3c49 -55 89 -106 142 -153c2 -2 3 -3 3 -6s-1 -4 -3 -6c-53 -47 -93 -98 -142 -153c-2 -2 -4 -3 -7 -3s-6 1 -8 3c-49 55 -98 106 -151 153c-2 2 -3 3 -3 6zM83 36c-2 -2 -3 -4 -3 -6s1 -4 3 -6l96 -101 c2 -2 4 -3 7 -3s5 1 7 3l40 41c2 2 3 4 3 6s-1 4 -3 6l-96 101c-2 2 -4 3 -7 3s-5 -1 -7 -3z" />
+      </g>
+   </defs>
+   <style type="text/css">#s14dmu2h g.ending, #s14dmu2h g.fing, #s14dmu2h g.reh, #s14dmu2h g.tempo {font-weight:bold;}#s14dmu2h g.dir, #s14dmu2h g.dynam, #s14dmu2h g.mNum {font-style:italic;}#s14dmu2h g.label {font-weight:normal;}#s14dmu2h ellipse, #s14dmu2h path, #s14dmu2h polygon, #s14dmu2h polyline, #s14dmu2h rect {stroke:currentColor}#s14dmu2h g.cursor {fill:dodgerblue; color:dodgerblue;}#s14dmu2h g.cursor.chord {fill:limegreen; color:limegreen;}#s14dmu2h g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 5570 3000">
+      <g class="page-margin" transform="translate(300, 600)">
+         <g id="t8sf62t" class="mdiv pageMilestone" />
+         <g id="u1frkppn" class="score pageMilestone" />
+         <g id="k1awqfn1" class="system">
+            <path d="M13 540 L13 1260" stroke-width="27" />
+            <g id="y136w0u0" class="grpSym" />
+            <g id="i16ew3jw" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="jdpwkko" class="measure">
+               <g id="s1e48olq" class="staff">
+                  <path d="M0 540 L4977 540" stroke-width="13" />
+                  <path d="M0 720 L4977 720" stroke-width="13" />
+                  <path d="M0 900 L4977 900" stroke-width="13" />
+                  <path d="M0 1080 L4977 1080" stroke-width="13" />
+                  <path d="M0 1260 L4977 1260" stroke-width="13" />
+                  <g id="t14d05x0" class="clef" visibility="hidden" />
+                  <g id="uocl0ok" class="keySig" />
+                  <g id="t1h81j2y" class="layer">
+                     <g id="a21" class="note">
+                        <g class="notehead">
+                           <use href="#E0D9-s14dmu2h" transform="translate(207, 1080) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="c21" class="note">
+                        <g class="notehead">
+                           <use href="#E0D9-s14dmu2h" transform="translate(1797, 990) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="b21" class="note">
+                        <g class="notehead">
+                           <use href="#E0D9-s14dmu2h" transform="translate(3387, 900) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="xdfv9lh" class="dir">
+                  <text x="320" y="407" font-size="0px">
+                     <tspan id="y16gin8t" class="rend" font-style="normal">
+                        <tspan id="z1bcgh6f" class="text">
+                           <tspan font-size="405px">A</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="aavz1ja" class="dir">
+                  <text x="1910" y="407" font-size="0px">
+                     <tspan id="befhi3e" class="rend" font-style="normal">
+                        <tspan id="c1cbvdkz" class="text">
+                           <tspan font-size="405px">C</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="d1odk48l" class="dir">
+                  <text x="3500" y="407" font-size="0px">
+                     <tspan id="ek51q0w" class="rend" font-style="normal">
+                        <tspan id="fof8xh9" class="text">
+                           <tspan font-size="405px">B</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="r14zh6br" class="barLine" />
+            </g>
+            <g id="n7l020m" class="systemMilestoneEnd i16ew3jw" />
+         </g>
+         <g id="oy9vrs2" class="pageMilestoneEnd u1frkppn" />
+         <g id="pj0xpg4" class="pageMilestoneEnd t8sf62t" />
+      </g>
+   </svg>
+</svg>

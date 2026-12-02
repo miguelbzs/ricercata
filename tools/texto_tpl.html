@@ -51,6 +51,9 @@ abbr.exp{text-decoration:none;border-bottom:1px dotted var(--mute)}
 /* figuras */
 .fi{display:inline-block;vertical-align:middle;cursor:zoom-in;line-height:0;margin:0 .15em;border-radius:3px}
 .fi svg{overflow:visible;vertical-align:middle}
+.fi svg.vrv{height:2.8em;width:auto}
+.fg>svg.vrv{max-width:100%}
+.mus{display:flex;flex-direction:column;gap:14px;align-self:stretch}.mus>div{background:var(--bg);border-radius:4px;padding:8px}.mus svg{width:100%;height:auto;max-height:40vh}
 .fi:hover,.fm:hover,.fg:hover{outline:1px solid var(--rule);outline-offset:3px}
 .fm{display:inline-block;cursor:zoom-in;padding:0 .2em;border-radius:3px;white-space:nowrap}
 .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.82em;line-height:1.15;margin:0 .15em}
@@ -115,12 +118,14 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 <p>The keyed and proofread transcription of the Text Creation Partnership (EEBO-TCP A35748) is reproduced without modernisation; it prints long ſ as <i>s</i> and joins words broken at line ends. The original sections are kept; page breaks are not shown.</p>
 <p>Figures, musical examples and mathematical expressions omitted by the transcription have been redrawn from the facsimile. Where the original measures something (divisions of a string, scales of pitch), positions are computed from the numbers the book itself gives. The two decorative woodcuts and the lute plate are shown in facsimile. Clicking opens a split view: the drawing on the left, the original page on the right.</p>
 <p>The Greek words in the preface are transcribed from the original; click one to see its translation into present-day English. Brouncker’s own signs (table at the start of the <i>Animadversions</i>) are shown in <span class="sym">colour</span>.</p>
+<p>Musical examples are encoded in MEI (in the repository) and engraved with Verovio: as printed, with diamond note heads and without the clefs the original omits; clicking also shows a modern transcription.</p>
 <p>Every paragraph has a stable identifier (shown in the margin on hover on wide screens, e.g. <code>ch-2-p6</code>); annotations and concept pages will cite the text by it.</p>
 </div>
 <div class="es" lang="es">
 <p>Se reproduce sin modernizar la transcripción tecleada y revisada del Text Creation Partnership (EEBO-TCP A35748), que transcribe la ſ larga como <i>s</i> y une las palabras partidas a final de línea. Se conservan las secciones originales; se omite la paginación.</p>
 <p>Las figuras, ejemplos musicales y expresiones matemáticas que la transcripción omite se han redibujado leyendo el facsímil. Donde el original mide algo (divisiones de una cuerda, escalas de alturas), las posiciones se calculan con los números que da el propio libro. Los dos grabados decorativos y la lámina del laúd se reproducen en facsímil. Al hacer clic se abre una vista partida: a la izquierda, el dibujo; a la derecha, la página original.</p>
 <p>Las palabras griegas del prefacio se transcriben del original; al hacer clic se muestra su traducción al inglés actual. Los signos propios de Brouncker (tabla al comienzo de las <i>Animadversions</i>) aparecen en <span class="sym">color</span>.</p>
+<p>Los ejemplos musicales están codificados en MEI (en el repositorio) y grabados con Verovio: como en el impreso, con cabezas en rombo y sin las claves que el original omite; al hacer clic se ve también una transcripción moderna.</p>
 <p>Cada párrafo tiene un identificador estable (visible al pasar el ratón por el margen en pantallas anchas, p. ej. <code>ch-2-p6</code>), que es el que usarán las anotaciones y las fichas de concepto para citar el texto.</p>
 </div>
 </section>
@@ -130,7 +135,7 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 {
 const D=%%DATA%%;
 const d=document.getElementById('dlg'),L=document.getElementById('dL'),R=document.getElementById('dR'),T=document.getElementById('dlgT');
-const U={en:{orig:'Original (1653)',draw:'Drawing',fac:'Facsimile',trans:'Transcription',gr:'Greek',grt:'Translation into present-day English',plate:'Plate, p. 66'},es:{orig:'Original (1653)',draw:'Dibujo',fac:'Facsímil',trans:'Transcripción',gr:'Griego',grt:'Traducción al inglés actual',plate:'Lámina, p. 66'}};
+const U={en:{printed:'As printed (1653 notation)',modern:'Modern transcription',orig:'Original (1653)',draw:'Drawing',fac:'Facsimile',trans:'Transcription',gr:'Greek',grt:'Translation into present-day English',plate:'Plate, p. 66'},es:{printed:'Como en el impreso (notación de 1653)',modern:'Transcripción moderna',orig:'Original (1653)',draw:'Dibujo',fac:'Facsímil',trans:'Transcripción',gr:'Griego',grt:'Traducción al inglés actual',plate:'Lámina, p. 66'}};
 let lang='en';try{lang=localStorage.getItem('lang')||'en'}catch(e){}
 function setLang(l){lang=l==='es'?'es':'en';document.documentElement.dataset.lang=lang;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===lang)));try{localStorage.setItem('lang',lang)}catch(e){}}
 setLang(lang);
@@ -145,6 +150,7 @@ function openFig(el){
  let left;
  if(el.classList.contains('wood')){left=`<span class="lab">${u('fac')}</span><p class="dcap">${esc(capOf(n))}</p>`}
  else if(el.classList.contains('fm')){left=`<span class="lab">${u('trans')}</span><div class="zoomfm">${el.innerHTML}</div><p class="dcap">${esc(capOf(n))}</p>`}
+ else if(document.getElementById('mod-'+n)){const s=el.querySelector('svg');left=`<div class="mus"><span class="lab">${u('printed')}</span><div>${s.outerHTML}</div><span class="lab">${u('modern')}</span><div>${document.getElementById('mod-'+n).innerHTML}</div></div><p class="dcap">${esc(capOf(n))}</p>`}
  else if(D.groups[n]){left=`<span class="lab">${u('draw')}</span><div class="grp">`+D.groups[n].map(([k,l])=>{const s=document.querySelector(`#fig-${k} svg`);return `<div><span>${esc(l)}</span>${s?s.outerHTML:''}</div>`}).join('')+`</div><p class="dcap">${esc(capOf(n))}</p>`}
  else{const s=el.querySelector('svg:not(.mn)');left=`<span class="lab">${u('draw')}</span>${s?s.outerHTML.replace(/ id="(t\d+\w)"/g,' id="z$1"').replace(/href="#(t\d+\w)"/g,'href="#z$1"'):''}<p class="dcap">${esc(capOf(n))}</p>`}
  L.innerHTML=left;R.innerHTML=orig(n);show();

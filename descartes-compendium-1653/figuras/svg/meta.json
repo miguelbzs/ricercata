@@ -57,22 +57,30 @@
  "11": {
   "mode": "inline",
   "caption": "Una semibreve contra una semimínima: la segunda es la cuarta parte de la primera.",
-  "alt": "Pentagrama con una semibreve y una semimínima"
+  "alt": "Pentagrama con una semibreve y una semimínima",
+  "modern": true,
+  "engraver": "verovio"
  },
  "12": {
   "mode": "inline",
   "caption": "Semibreve seguida de dos semimínimas: sólo se multiplica la proporción doble.",
-  "alt": "Pentagrama con una semibreve y dos semimínimas"
+  "alt": "Pentagrama con una semibreve y dos semimínimas",
+  "modern": true,
+  "engraver": "verovio"
  },
  "19": {
   "mode": "block",
   "caption": "De A a B una quinta, de A a C una sexta menor; de B a C, su diferencia. Las líneas cruzadas unen D–G y F–E.",
-  "alt": "Dos pentagramas: arriba B, C | E, G; abajo A | D, F, con líneas cruzadas"
+  "alt": "Dos pentagramas: arriba B, C | E, G; abajo A | D, F, con líneas cruzadas",
+  "modern": true,
+  "engraver": "verovio"
  },
  "21": {
   "mode": "block",
   "caption": "Para subir de A a B se intercala C, un grado, que modera la desigualdad.",
-  "alt": "Pentagrama con tres semibreves A, C, B"
+  "alt": "Pentagrama con tres semibreves A, C, B",
+  "modern": true,
+  "engraver": "verovio"
  },
  "22": {
   "mode": "block",
@@ -132,7 +140,9 @@
  "29": {
   "mode": "block",
   "caption": "Disminución: contra cada nota del bajo, cuatro del superius; la primera consonante, la segunda puede disonar si va por grado. Síncopa: el final de una nota suena con el comienzo de otra en la voz contraria.",
-  "alt": "Ejemplo a dos voces de disminución y síncopa"
+  "alt": "Ejemplo a dos voces de disminución y síncopa",
+  "modern": true,
+  "engraver": "verovio"
  },
  "31": {
   "mode": "block",
