@@ -22,7 +22,7 @@ Cada texto lleva un `metadata.json` con la misma ficha (autor, obra, fechas, edi
 
 ## Estructura
 
-Web: GitHub Pages desde `main`, raíz.
+Web: https://miguelbzs.github.io/ricercata/ (GitHub Pages desde `main`, raíz).
 
 Una carpeta por texto:
 
