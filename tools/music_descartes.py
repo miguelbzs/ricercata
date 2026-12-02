@@ -165,6 +165,7 @@ for n, (orig, mod, pairs) in FIGS.items():
     sm = re.sub(r'<svg ', f'<svg class="fig vrv modern" role="img" aria-label="Fig. {n}, modern transcription" ', sm, count=1)
     open(os.path.join(SVG_DIR, f"fig-{n}.svg"), "w").write(so)
     open(os.path.join(SVG_DIR, f"fig-{n}.moderno.svg"), "w").write(sm)
+    meta.setdefault(n, {})["mode"] = "inline" if n in ("11", "12") else "block"
     meta[n]["modern"] = True
     meta[n]["engraver"] = "verovio"
 json.dump(meta, open(meta_p, "w"), ensure_ascii=False, indent=1)

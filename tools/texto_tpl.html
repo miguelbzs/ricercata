@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>%%PAGETITLE%% · Ricercata</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="-2 4 118 118" fill="#9e1b24"%3E%3Cellipse cx="30" cy="109" rx="16.5" ry="11.5" transform="rotate(-22 30 109)"/%3E%3Cpath d="M39.69 104.89 L39.69 8 Q39.69 8 40.69 8 L45.89 8 L45.89 105.59 Z"/%3E%3Cpath fill-rule="evenodd" d="M44.893389330200314 8 L45.893389330200314 8 C69.8933893302003 8 87.8933893302003 17 87.8933893302003 35 C87.8933893302003 50 75.8933893302003 57 59.893389330200314 59 C75.8933893302003 64 87.8933893302003 76 87.8933893302003 90 C87.8933893302003 100 92.8933893302003 106 99.8933893302003 108 C87.8933893302003 110 73.8933893302003 104 71.8933893302003 92 C70.8933893302003 80 61.893389330200314 70 44.893389330200314 66 Z M45.893389330200314 14 C59.893389330200314 14 70.8933893302003 19 70.8933893302003 33 C70.8933893302003 46 60.893389330200314 52 45.893389330200314 53 Z"/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="../../logo/icono-32.png">
+<link rel="apple-touch-icon" href="../../logo/icono-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wdth,wght@62.5..100,400..700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Music&display=swap" rel="stylesheet">
@@ -43,9 +46,6 @@ ul{padding-left:1.3em;margin:0 0 1em}
 .verse .l{display:block}
 .lbl{font-weight:600;margin-right:.3em}
 .inter{font-size:.85em;vertical-align:super}
-.glyph,.sym{color:var(--acc)}
-svg.gl{width:.85em;height:1em;vertical-align:-.12em;color:var(--acc)}
-svg.mn{width:22px;height:24px;vertical-align:middle}
 abbr.exp{text-decoration:none;border-bottom:1px dotted var(--mute)}
 .ill{color:var(--mute);letter-spacing:.1em}
 /* figuras */
@@ -54,21 +54,12 @@ abbr.exp{text-decoration:none;border-bottom:1px dotted var(--mute)}
 .fi svg.vrv{height:2.8em;width:auto}
 .fg>svg.vrv{max-width:100%}
 .mus{display:flex;flex-direction:column;gap:14px;align-self:stretch}.mus>div{background:var(--bg);border-radius:4px;padding:8px}.mus svg{width:100%;height:auto;max-height:40vh}
-.fi:hover,.fm:hover,.fg:hover{outline:1px solid var(--rule);outline-offset:3px}
-.fm{display:inline-block;cursor:zoom-in;padding:0 .2em;border-radius:3px;white-space:nowrap}
-.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.82em;line-height:1.15;margin:0 .15em}
-.fr>span:first-child{border-bottom:1px solid currentColor;padding:0 .15em}
+.fi:hover,.fg:hover{outline:1px solid var(--rule);outline-offset:3px}
 .fg{display:block;margin:1.4em 0 1.8em;padding:16px;background:var(--card);border-radius:6px;cursor:zoom-in;text-align:center}
 .fg>svg{width:100%;max-width:620px;height:auto;max-height:640px;display:block;margin:0 auto}
-.fg.wood img{max-width:100%;max-height:520px;display:block;margin:0 auto;border-radius:3px}
 .fg figcaption{font-size:14px;color:var(--mute);margin-top:10px;text-align:left}
 .fg figcaption b{color:var(--ink);font-family:var(--sans);font-stretch:75%}
-.eqs{font-size:16px;text-align:left;margin:0 auto 12px;max-width:520px}
-.eqs p{margin:.25em 0}
-.eqs p::before{display:none}
 a.ref{color:var(--acc);text-decoration:none;white-space:nowrap}
-button.gr{font:inherit;color:inherit;background:none;border:0;border-bottom:1px dotted var(--acc);padding:0;cursor:help}
-button.gr:hover{color:var(--acc)}
 /* vista partida */
 dialog{border:0;padding:0;width:min(1200px,96vw);max-height:94vh;background:var(--bg);color:var(--ink);border-radius:8px;overflow:hidden}
 dialog::backdrop{background:rgb(0 0 0/.7)}
@@ -82,12 +73,7 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 .split>div>svg:not(.gl){width:100%;height:auto;max-height:76vh}
 .split>div>svg.inl{width:min(100%,520px)!important;height:auto!important}
 .grp{display:flex;flex-direction:column;gap:18px;align-self:stretch;padding:10px 20px}.grp>div{display:flex;align-items:center;gap:16px;font-size:22px}.grp>div>span{width:2em;text-align:right}.grp svg{font-size:34px}
-.split .zoomfm{font-size:30px}
 .split img{max-width:100%;max-height:76vh;object-fit:contain;border-radius:3px}
-.gw{font-size:44px;line-height:1.2}
-.gt{color:var(--mute);font-style:italic}
-.ge{font-size:20px;text-align:center;max-width:32ch}
-.gn{font-size:14.5px;color:var(--mute);max-width:46ch}
 .dcap{font-size:14px;color:var(--mute);max-width:60ch;text-align:left}
 @media(max-width:760px){.split{grid-template-columns:1fr}.split>div+div{border-left:0;border-top:1px solid var(--rule)}}
 .fn{font-size:.7em;line-height:0}.fn a{color:var(--acc);text-decoration:none;padding:0 1px}
@@ -95,7 +81,7 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 .ed{font-size:14.5px;color:var(--mute);margin-top:56px;border-top:1px solid var(--rule);padding-top:18px}
 .ed h2{font-size:20px;color:var(--ink);margin-bottom:8px}
 :root:not([data-lang=es]) .es,:root[data-lang=es] .en{display:none}
-.top{display:flex;justify-content:space-between;align-items:center;margin:0 0 26px}.brand{font:700 20px/1 var(--sans);font-stretch:75%;color:var(--ink);text-decoration:none;letter-spacing:.01em}.brand:hover{color:var(--acc)}
+.top{display:flex;justify-content:space-between;align-items:center;margin:0 0 26px}.brand{display:inline-flex;align-items:flex-end;gap:3px;font:700 20px/1 var(--sans);}.brand .logo{height:30px;width:auto;color:var(--acc);margin-bottom:-2px}.brand{font-stretch:75%;color:var(--ink);text-decoration:none;letter-spacing:.01em}.brand:hover{color:var(--acc)}
 .au{font:600 16px/1.3 var(--sans);font-stretch:75%;color:var(--mute);margin:0 0 6px}
 .bib{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 18px;margin:18px 0 0;font-size:15px}.bib dt{font:600 13.5px/1.6 var(--sans);font-stretch:75%;color:var(--mute)}.bib dd{margin:0}.bib a{color:var(--acc)}
 @media(max-width:600px){.bib{grid-template-columns:1fr}.bib dd{margin-bottom:6px}}
@@ -107,7 +93,7 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 <body>
 <main>
 <header>
-<div class="top"><a class="brand" href="../../">Ricercata</a><div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div></div>
+<div class="top"><a class="brand" href="../../"><svg class="logo" aria-hidden="true" viewBox="0 0 100 130" fill="currentColor"><ellipse cx="30" cy="109" rx="16.5" ry="11.5" transform="rotate(-22 30 109)"/><path d="M39.69 104.89 L39.69 8 Q39.69 8 40.69 8 L45.89 8 L45.89 105.59 Z"/><path fill-rule="evenodd" d="M44.893389330200314 8 L45.893389330200314 8 C69.8933893302003 8 87.8933893302003 17 87.8933893302003 35 C87.8933893302003 50 75.8933893302003 57 59.893389330200314 59 C75.8933893302003 64 87.8933893302003 76 87.8933893302003 90 C87.8933893302003 100 92.8933893302003 106 99.8933893302003 108 C87.8933893302003 110 73.8933893302003 104 71.8933893302003 92 C70.8933893302003 80 61.893389330200314 70 44.893389330200314 66 Z M45.893389330200314 14 C59.893389330200314 14 70.8933893302003 19 70.8933893302003 33 C70.8933893302003 46 60.893389330200314 52 45.893389330200314 53 Z"/></svg><span>Ricercata</span></a><div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div></div>
 <p class="au">%%AUTHOR%%</p>
 <h1>%%TITLE%%</h1>
 <dl class="bib">%%BIB%%</dl>
@@ -147,28 +133,18 @@ const u=k=>U[lang][k];
 const capOf=n=>{const c=D.caps[n];return c?c[lang]:''};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function show(){if(d.showModal)d.showModal();else d.setAttribute('open','')}
-function orig(n){return `<span class="lab">${u('orig')}</span><img src="facsimil/fig-${n==='laud'?'lute':n}.jpg" alt="Facsímil de la figura ${esc(n)}">`}
+function orig(n){return `<span class="lab">${u('orig')}</span><img src="facsimil/fig-${n}.jpg" alt="Facsímil de la figura ${esc(n)}">`}
 function openFig(el){
  const n=el.dataset.fig;
- T.textContent=n==='laud'?u('plate'):`Fig. ${n}`;
+ T.textContent=`Fig. ${n}`;
  let left;
- if(el.classList.contains('wood')){left=`<span class="lab">${u('fac')}</span><p class="dcap">${esc(capOf(n))}</p>`}
- else if(el.classList.contains('fm')){left=`<span class="lab">${u('trans')}</span><div class="zoomfm">${el.innerHTML}</div><p class="dcap">${esc(capOf(n))}</p>`}
- else if(document.getElementById('mod-'+n)){const s=el.querySelector('svg');left=`<div class="mus"><span class="lab">${u('printed')}</span><div>${s.outerHTML}</div><span class="lab">${u('modern')}</span><div>${document.getElementById('mod-'+n).innerHTML}</div></div><p class="dcap">${esc(capOf(n))}</p>`}
+ if(document.getElementById('mod-'+n)){const s=el.querySelector('svg');left=`<div class="mus"><span class="lab">${u('printed')}</span><div>${s.outerHTML}</div><span class="lab">${u('modern')}</span><div>${document.getElementById('mod-'+n).innerHTML}</div></div><p class="dcap">${esc(capOf(n))}</p>`}
  else if(D.groups[n]){left=`<span class="lab">${u('draw')}</span><div class="grp">`+D.groups[n].map(([k,l])=>{const s=document.querySelector(`#fig-${k} svg`);return `<div><span>${esc(l)}</span>${s?s.outerHTML:''}</div>`}).join('')+`</div><p class="dcap">${esc(capOf(n))}</p>`}
  else{const s=el.querySelector('svg:not(.mn)');left=`<span class="lab">${u('draw')}</span>${s?s.outerHTML.replace(/ id="(t\d+\w)"/g,' id="z$1"').replace(/href="#(t\d+\w)"/g,'href="#z$1"'):''}<p class="dcap">${esc(capOf(n))}</p>`}
  L.innerHTML=left;R.innerHTML=orig(n);show();
 }
-function openGr(el){
- const g=D.greek[el.dataset.gr];
- T.textContent=u('gr');
- const es=lang==='es';
- L.innerHTML=`<span class="lab">${u('grt')}</span><div class="gw" lang="grc">${esc(g.word)}</div><div class="gt">${esc(g.translit)} · ${esc(g.lemma)}</div><div class="ge" lang="en">“${esc(g.en)}”</div>${es?`<div class="gt" lang="es">(${esc(g.es)})</div>`:''}<p class="gn">${esc(es?g.note_es:g.note)}</p>`;
- R.innerHTML=orig(el.dataset.gr);show();
-}
 document.addEventListener('click',e=>{
  const lb=e.target.closest('.lang button');if(lb){setLang(lb.dataset.l);return}
- const g=e.target.closest('button.gr');if(g){openGr(g);return}
  const r=e.target.closest('a.ref');if(r){return}
  const f=e.target.closest('[data-fig]');if(f&&!e.target.closest('dialog')){e.preventDefault();openFig(f);return}
  if(e.target===d||e.target.closest('.dh button'))d.close();

@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ricercata · an online music theory encyclopedia</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="-2 4 118 118" fill="#9e1b24"%3E%3Cellipse cx="30" cy="109" rx="16.5" ry="11.5" transform="rotate(-22 30 109)"/%3E%3Cpath d="M39.69 104.89 L39.69 8 Q39.69 8 40.69 8 L45.89 8 L45.89 105.59 Z"/%3E%3Cpath fill-rule="evenodd" d="M44.893389330200314 8 L45.893389330200314 8 C69.8933893302003 8 87.8933893302003 17 87.8933893302003 35 C87.8933893302003 50 75.8933893302003 57 59.893389330200314 59 C75.8933893302003 64 87.8933893302003 76 87.8933893302003 90 C87.8933893302003 100 92.8933893302003 106 99.8933893302003 108 C87.8933893302003 110 73.8933893302003 104 71.8933893302003 92 C70.8933893302003 80 61.893389330200314 70 44.893389330200314 66 Z M45.893389330200314 14 C59.893389330200314 14 70.8933893302003 19 70.8933893302003 33 C70.8933893302003 46 60.893389330200314 52 45.893389330200314 53 Z"/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="logo/icono-32.png">
+<link rel="apple-touch-icon" href="logo/icono-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wdth,wght@62.5..100,400..700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -16,6 +19,7 @@ h1,h2,h3,.flow b,.lang button,.st{font-family:var(--sans);font-stretch:75%}
 :root:not([data-lang=es]) .es,:root[data-lang=es] .en{display:none}
 .top{display:flex;justify-content:flex-end;margin-bottom:18px}
 .lang{display:flex;gap:4px}.lang button{font-weight:600;font-size:13px;min-width:44px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--mute);border-radius:18px;cursor:pointer}.lang button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.brandh{display:flex;align-items:flex-end;gap:.12em}.brandh .logo{height:1.32em;width:auto;color:var(--acc);flex:none;margin-bottom:-.06em}
 h1{font-weight:700;font-size:clamp(46px,8vw,72px);line-height:1;margin:0 0 10px;letter-spacing:-.01em}
 .sub{font-size:clamp(19px,2.6vw,23px);font-style:italic;color:var(--mute);margin:0 0 44px}
 h2{font-size:15px;font-weight:600;color:var(--mute);margin:40px 0 12px}
@@ -42,7 +46,7 @@ footer a{color:var(--acc)}
 <body>
 <main>
 <div class="top"><div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div></div>
-<h1>Ricercata</h1>
+<h1 class="brandh"><svg class="logo" aria-hidden="true" viewBox="0 0 100 130" fill="currentColor"><ellipse cx="30" cy="109" rx="16.5" ry="11.5" transform="rotate(-22 30 109)"/><path d="M39.69 104.89 L39.69 8 Q39.69 8 40.69 8 L45.89 8 L45.89 105.59 Z"/><path fill-rule="evenodd" d="M44.893389330200314 8 L45.893389330200314 8 C69.8933893302003 8 87.8933893302003 17 87.8933893302003 35 C87.8933893302003 50 75.8933893302003 57 59.893389330200314 59 C75.8933893302003 64 87.8933893302003 76 87.8933893302003 90 C87.8933893302003 100 92.8933893302003 106 99.8933893302003 108 C87.8933893302003 110 73.8933893302003 104 71.8933893302003 92 C70.8933893302003 80 61.893389330200314 70 44.893389330200314 66 Z M45.893389330200314 14 C59.893389330200314 14 70.8933893302003 19 70.8933893302003 33 C70.8933893302003 46 60.893389330200314 52 45.893389330200314 53 Z"/></svg><span>Ricercata</span></h1>
 <p class="sub"><span class="en">an online music theory encyclopedia</span><span class="es" lang="es">una enciclopedia de teoría musical en línea</span></p>
 
 <h2><span class="en">Method</span><span class="es" lang="es">Método</span></h2>

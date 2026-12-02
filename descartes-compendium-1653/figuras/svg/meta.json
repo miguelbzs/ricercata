@@ -54,34 +54,6 @@
   "caption": "Proporción geométrica: 2, √8 y 4; a, b, c marcan 2, √8 y 4 sobre la última.",
   "alt": "Línea de 4 unidades con a, b, c"
  },
- "11": {
-  "mode": "inline",
-  "caption": "Una semibreve contra una semimínima: la segunda es la cuarta parte de la primera.",
-  "alt": "Pentagrama con una semibreve y una semimínima",
-  "modern": true,
-  "engraver": "verovio"
- },
- "12": {
-  "mode": "inline",
-  "caption": "Semibreve seguida de dos semimínimas: sólo se multiplica la proporción doble.",
-  "alt": "Pentagrama con una semibreve y dos semimínimas",
-  "modern": true,
-  "engraver": "verovio"
- },
- "19": {
-  "mode": "block",
-  "caption": "De A a B una quinta, de A a C una sexta menor; de B a C, su diferencia. Las líneas cruzadas unen D–G y F–E.",
-  "alt": "Dos pentagramas: arriba B, C | E, G; abajo A | D, F, con líneas cruzadas",
-  "modern": true,
-  "engraver": "verovio"
- },
- "21": {
-  "mode": "block",
-  "caption": "Para subir de A a B se intercala C, un grado, que modera la desigualdad.",
-  "alt": "Pentagrama con tres semibreves A, C, B",
-  "modern": true,
-  "engraver": "verovio"
- },
  "22": {
   "mode": "block",
   "caption": "La octava (288–576) en círculo: C 360, D 324, E 288/576, F 540, G 486/480, A 432, b 405. El cisma separa G 486 de G 480.",
@@ -91,21 +63,6 @@
   "mode": "block",
   "caption": "Segunda división: el semitono entre A 432 y C 360 pasa por b 405 y ♮ 384 (semitono menor + cisma).",
   "alt": "Círculo con la octava dividida incluyendo b 405 y ♮ 384"
- },
- "35": {
-  "mode": "block",
-  "caption": "Anim. 51: la octava CB dividida en D y E y luego subdividida (pp. 14 y 27).",
-  "alt": "Círculo con tonos y semitonos; radios discontinuos en 324, 540, 480, 405"
- },
- "36": {
-  "mode": "block",
-  "caption": "Anim. 54: la octava dividida primero en tres partes iguales y luego subdividida; empieza una cuarta más allá que la anterior.",
-  "alt": "Círculo con radios en 360, 320, 288/576, 540, 480, 432, 384"
- },
- "37": {
-  "mode": "block",
-  "caption": "Anim. 55: la misma figura girada sobre su centro; el cisma queda entre 324 y 320.",
-  "alt": "Círculo con el cisma entre 324 y 320"
  },
  "16": {
   "mode": "block",
@@ -137,42 +94,29 @@
   "caption": "Contratenor y Bassus.",
   "alt": "Dos pentagramas con letras y números"
  },
- "29": {
-  "mode": "block",
-  "caption": "Disminución: contra cada nota del bajo, cuatro del superius; la primera consonante, la segunda puede disonar si va por grado. Síncopa: el final de una nota suena con el comienzo de otra en la voz contraria.",
-  "alt": "Ejemplo a dos voces de disminución y síncopa",
+ "11": {
+  "mode": "inline",
   "modern": true,
   "engraver": "verovio"
  },
- "31": {
-  "mode": "block",
-  "caption": "Contando exclusivamente, la quinta está 4 notas por encima (1 + 4) y la octava 7; contando inclusivamente, quinta + cuarta = octava.",
-  "alt": "Ocho puntos con arcos exclusivos arriba e inclusivos abajo"
+ "12": {
+  "mode": "inline",
+  "modern": true,
+  "engraver": "verovio"
  },
- "32": {
+ "21": {
   "mode": "block",
-  "caption": "Anim. 10: el espacio AB dividido realmente en 2, 3, 4, 5 y 6 partes iguales; debajo, las longitudes de cuerda (sobre 540) y los intervalos entre ellas.",
-  "alt": "Diagrama de cajas: divisiones de una cuerda con los nombres de las consonancias"
+  "modern": true,
+  "engraver": "verovio"
  },
- "33": {
+ "19": {
   "mode": "block",
-  "caption": "Las cuatro cuerdas de 12 partes que acompañan a los ejemplos: ¾ · ⅔ = ½ (cuarta + quinta = octava), y ⅔ : ¾ = 8/9 (quinta − cuarta = tono mayor). Ver las ecuaciones en el texto.",
-  "alt": "Cuatro cuerdas de 12 partes con las divisiones 12, 9, 8 y 6",
-  "html": "<div class=\"eqs\"><p><span class=\"fr\"><sup>3</sup><sub>4</sub></span> + <span class=\"fr\"><sup>2</sup><sub>3</sub></span> = <span class=\"fr\"><sup>6</sup><sub>12</sub></span> = <span class=\"fr\"><sup>1</sup><sub>2</sub></span>, i.e. ▽4 + ▽5 = ▽8.</p><p><span class=\"fr\"><sup>4</sup><sub>3</sub></span> + <span class=\"fr\"><sup>3</sup><sub>2</sub></span> = <span class=\"fr\"><sup>12</sup><sub>6</sub></span> = <span class=\"fr\"><sup>2</sup><sub>1</sub></span>, i.e. △4 + △5 = △8.</p><p><span class=\"fr\"><sup>2</sup><sub>3</sub></span> − <span class=\"fr\"><sup>3</sup><sub>4</sub></span> = <span class=\"fr\"><sup>8</sup><sub>9</sub></span>, i.e. ▽5 − ▽4 = ▽2 Major.</p><p><span class=\"fr\"><sup>3</sup><sub>2</sub></span> − <span class=\"fr\"><sup>4</sup><sub>3</sub></span> = <span class=\"fr\"><sup>9</sup><sub>8</sub></span>, i.e. △5 − △4 = △2 Major.</p></div>"
+  "modern": true,
+  "engraver": "verovio"
  },
- "34": {
+ "29": {
   "mode": "block",
-  "caption": "Anim. 17: la octava de 6 a 3 convertida en círculo y dividida en tres partes iguales en 4 y 5.",
-  "alt": "Círculos concéntricos con tres radios en 4, 5 y 3·6"
- },
- "38": {
-  "mode": "block",
-  "caption": "Anim. 56: dos octavas, divididas como CB (p. 14) y como CI (An. 10); las posiciones, en escala logarítmica.",
-  "alt": "Dos líneas divididas con números arriba y abajo"
- },
- "44": {
-  "mode": "block",
-  "caption": "SA dividida en 17 semitonos iguales (posiciones geométricas desde Z): SN 5, NI 4, IF 3, FA 5; NA 12, IA 8, SI 9, NF 7.",
-  "alt": "Línea ZA con puntos S, N, I, F, A y segmentos medidos en semitonos"
+  "modern": true,
+  "engraver": "verovio"
  }
 }

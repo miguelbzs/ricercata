@@ -1,21 +1,60 @@
 {
   "slug": "descartes-compendium-1653",
-  "author": {"name": "René Descartes", "dates": "1596–1650"},
-  "work": {"title": "Musicae Compendium", "language": {"en": "Latin", "es": "latín"}},
+  "author": {
+    "name": "René Descartes",
+    "dates": "1596–1650"
+  },
+  "work": {
+    "title": "Musicae Compendium",
+    "language": {
+      "en": "Latin",
+      "es": "latín"
+    }
+  },
   "written": "1618",
-  "first_published": {"year": "1650", "place": "Utrecht"},
+  "first_published": {
+    "year": "1650",
+    "place": "Utrecht"
+  },
   "edition": {
     "title": "Renatus Des-Cartes Excellent Compendium of Musick",
     "year": "1653",
     "place": "London",
     "publisher": "Thomas Harper for Humphrey Moseley",
-    "language": {"en": "English", "es": "inglés"},
+    "language": {
+      "en": "English",
+      "es": "inglés"
+    },
     "translator": "William Brouncker (anonymous, “a Person of Honour”)"
   },
-  "facsimile": {"holder": "Wellcome Collection", "id": "b30338293", "url": "https://archive.org/details/b30338293"},
-  "transcription": {"source": "EEBO-TCP", "id": "A35748", "url": "https://github.com/textcreationpartnership/A35748"},
-  "rights": {"en": "Public domain. Transcription CC0 1.0; facsimile Public Domain Mark.",
-             "es": "Dominio público. Transcripción CC0 1.0; facsímil Public Domain Mark."},
+  "facsimile": {
+    "holder": "Wellcome Collection",
+    "id": "b30338293",
+    "url": "https://archive.org/details/b30338293"
+  },
+  "transcription": {
+    "source": "EEBO-TCP",
+    "id": "A35748",
+    "url": "https://github.com/textcreationpartnership/A35748"
+  },
+  "rights": {
+    "en": "Public domain. Transcription CC0 1.0; facsimile Public Domain Mark.",
+    "es": "Dominio público. Transcripción CC0 1.0; facsímil Public Domain Mark."
+  },
   "cover": "portada/portada.jpg",
-  "stages": {"text": true, "annotation": false, "synthesis": false, "exploration": false}
+  "stages": {
+    "text": true,
+    "annotation": false,
+    "synthesis": false,
+    "exploration": false
+  },
+  "cover_crop": [
+    9,
+    [
+      84,
+      160,
+      1086,
+      1580
+    ]
+  ]
 }

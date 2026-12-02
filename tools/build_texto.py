@@ -9,9 +9,7 @@ book, tpl_p = sys.argv[1:3]
 frag = open(f"{book}/texto/_fragmento.html").read()
 figs = {str(f["n"]): f for f in json.load(open(f"{book}/texto/figuras.json"))}
 meta = json.load(open(f"{book}/figuras/svg/meta.json"))
-greek = json.load(open(f"{book}/figuras/griego.json"))
 caps = json.load(open(f"{book}/figuras/leyendas.json"))
-formulas = json.load(open(f"{book}/figuras/formulas.json"))
 
 
 def svgfile(n):
@@ -21,9 +19,6 @@ def svgfile(n):
 
 def fac(n):
     return f"facsimil/fig-{n}.jpg"
-
-
-WOODCUT = {"1", "30"}
 
 
 def bi(k):
@@ -38,13 +33,8 @@ def fig_html(n):
     n = str(n)
     if n in OMIT:
         return ""
-    if n in WOODCUT:
-        return (f'<figure class="fg wood" id="fig-{n}" data-fig="{n}" tabindex="0"><img src="{fac(n)}" alt="{html.escape(caps[n]["en"])}" loading="lazy">'
-                f'<figcaption><b>Fig. {n}.</b> {bi(n)}</figcaption></figure>')
     if n == "20":
         return '<a class="ref" href="#fig-19" data-fig="19">(fig. 19)</a>'
-    if n in formulas:
-        return f'<span class="fm" id="fig-{n}" data-fig="{n}" tabindex="0" role="button">{formulas[n]}</span>'
     m = meta[n]
     if m["mode"] == "inline":
         return f'<span class="fi" id="fig-{n}" data-fig="{n}" tabindex="0" role="button" aria-label="Fig. {n}">{svgfile(n)}</span>'
@@ -106,8 +96,6 @@ frag = re.sub(r"%%FIG(\d+)%%", lambda m: fig_html(m.group(1)), frag)
 modern = "".join(f'<template id="mod-{k}">{open(f"{book}/figuras/svg/fig-{k}.moderno.svg").read()}</template>'
                  for k, v in meta.items() if v.get("modern"))
 frag += modern
-frag = re.sub(r"%%GREEK(\d+)%%", lambda m: (f'<button type="button" class="gr" data-gr="{m.group(1)}" lang="grc">'
-                                             f'{greek[m.group(1)]["word"]}</button>'), frag)
 
 
 def mensural(kind):
@@ -127,10 +115,7 @@ def mensural(kind):
 frag = re.sub(r"%%NOTE-(\w+)%%", lambda m: mensural(m.group(1)), frag)
 
 # lámina del laúd (Anim. p. 66): la transcripción sólo recoge la tabla
-LUTE = ('<figure class="fg wood" id="fig-lute" data-fig="laud" tabindex="0"><img src="facsimil/fig-lute.jpg" '
-        'alt="Plate: lute with the divided string (Fig. 1) and three strings (Figs. 2–4)" loading="lazy"><figcaption>'
-        f'<b><span class="en">Plate</span><span class="es">Lámina</span>.</b> {bi("laud")}</figcaption></figure>')
-# (la lámina del laúd pertenece a las Animadversions: se conserva en figuras/ para cuando se estudien)
+
 
 secs = [("title", "Title|Portada"), ("reader", "The Stationer to the Reader|The Stationer to the Reader"),
         ("treatise", "A Compendium of Musick|A Compendium of Musick")] + \
@@ -145,7 +130,7 @@ def lab(t):
 
 
 nav = "".join(f'<a href="#{i}">{lab(t)}</a>' for i, t in secs if f'id="{i}"' in frag)
-data = {"greek": greek, "caps": caps, "groups": {"5": [["5", "2"], ["6", "3"], ["7", "4"]], "8": [["8", "2"], ["9", "√8"], ["10", "4"]]}}
+data = {"caps": caps, "groups": {"5": [["5", "2"], ["6", "3"], ["7", "4"]], "8": [["8", "2"], ["9", "√8"], ["10", "4"]]}}
 for a, b in (("6", "5"), ("7", "5"), ("9", "8"), ("10", "8")):
     data["groups"][a] = data["groups"][b]
 md = json.load(open(f"{book}/metadata.json"))

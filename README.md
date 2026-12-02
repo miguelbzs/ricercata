@@ -2,7 +2,7 @@
 
 *An online music theory encyclopedia* · *Una enciclopedia de teoría musical en línea*. El nombre es un homenaje a la *Musica ricercata* de Ligeti: música buscada.
 
-Estudio de la armonía musical a partir de tratados clásicos de armonía y acústica, leídos como un libro de matemáticas: conceptos, axiomas, proposiciones, ejemplos y sus relaciones, siempre con la cita exacta del texto original.
+Web: https://miguelbzs.github.io/ricercata/ (GitHub Pages desde `main`, raíz).
 
 ## Método
 
@@ -11,32 +11,31 @@ Estudio de la armonía musical a partir de tratados clásicos de armonía y acú
 3. **Síntesis**: la información esencial del texto, ordenada.
 4. **Exploración**: comparación de una misma idea tratada en diferentes textos.
 
-Cada texto lleva un `metadata.json` con la misma ficha (autor, obra, fechas, edición consultada, traductor, facsímil, transcripción, derechos, portada) y una `portada/portada.jpg` recortada al papel.
-
-## Flujo de trabajo
-
-1. **Texto base**: el tratado íntegro, en su versión original, con secciones originales e identificadores estables por párrafo (`cap-2-p6`).
-2. **Anotación**: sobre el texto base se marcan conceptos, axiomas, relaciones y ejemplos, que aparecen como destacados.
-3. **Versión esquemática**: los conceptos del tratado reunidos en su orden de exposición, con texto simplificado.
-4. **Fichas de concepto** (castellano e inglés): páginas independientes que se actualizan al incorporar la visión de otros autores, con sus confluencias y divergencias.
-
 ## Estructura
 
-Web: https://miguelbzs.github.io/ricercata/ (GitHub Pages desde `main`, raíz).
-
-Una carpeta por texto:
+Una carpeta por texto, con la misma organización:
 
 ```
 <autor>-<obra>-<año>/
-  fuente/      transcripción de origen (sin modificar)
-  texto/       texto íntegro en HTML + facsímiles de figuras
-  conceptos/   (próximamente) anotaciones y fichas
-tools/         scripts de conversión compartidos
-logo/          propuestas de logo (SVG)
+  metadata.json     ficha bibliográfica (autor, obra, fechas, edición, traductor, facsímil, transcripción, derechos, portada)
+  erratas.json      erratas del impresor aplicadas al texto, con nota al pie
+  fuente/           transcripción de origen, sin modificar
+  figuras/          figuras redibujadas (svg/), ejemplos musicales (mei/), leyendas en/es, recortes del facsímil
+  portada/          miniatura de la portada original, recortada al papel
+  texto/            página publicada (index.html) y recortes del facsímil para la vista partida
+tools/              scripts de conversión y plantilla de la página
+logo/               logo e icono
+index.html          portada del sitio
 ```
 
 ## Textos
 
 | Carpeta | Obra | Fuente |
 |---|---|---|
-| `descartes-compendium-1653` | Descartes, *Excellent Compendium of Musick*, trad. Brouncker, Londres 1653 | EEBO-TCP A35748 (CC0); facsímiles Wellcome Collection b30338293 (Public Domain Mark) |
+| `descartes-compendium-1653` | Descartes, *Musicae Compendium* (1618), en la traducción inglesa de Londres, 1653 | EEBO-TCP A35748 (CC0); facsímil Wellcome Collection b30338293 (Public Domain Mark) |
+
+## Convenciones
+
+- La web está en inglés por defecto, con versión en castellano seleccionable. El texto original no se traduce.
+- Los identificadores de párrafo están siempre en inglés (`ch-2-p6`) y son estables: no se edita `fuente/`.
+- Tipografía: Noto Serif (texto) y Noto Sans condensada (títulos); fondo `#F2F0EF`, acento carmín `#9e1b24`.
