@@ -1,6 +1,17 @@
-# Harmony
+# Ricercata
+
+*An online music theory encyclopedia* · *Una enciclopedia de teoría musical en línea*. El nombre es un homenaje a la *Musica ricercata* de Ligeti: música buscada.
 
 Estudio de la armonía musical a partir de tratados clásicos de armonía y acústica, leídos como un libro de matemáticas: conceptos, axiomas, proposiciones, ejemplos y sus relaciones, siempre con la cita exacta del texto original.
+
+## Método
+
+1. **Texto base**: de dominio público, íntegro y original.
+2. **Anotación**: extracción de conceptos, axiomas, relaciones y ejemplos.
+3. **Síntesis**: la información esencial del texto, ordenada.
+4. **Exploración**: comparación de una misma idea tratada en diferentes textos.
+
+Cada texto lleva un `metadata.json` con la misma ficha (autor, obra, fechas, edición consultada, traductor, facsímil, transcripción, derechos, portada) y una `portada/portada.jpg` recortada al papel.
 
 ## Flujo de trabajo
 
@@ -11,7 +22,7 @@ Estudio de la armonía musical a partir de tratados clásicos de armonía y acú
 
 ## Estructura
 
-Web: https://miguelbzs.github.io/harmony/ (GitHub Pages desde `main`, raíz).
+Web: GitHub Pages desde `main`, raíz.
 
 Una carpeta por texto:
 

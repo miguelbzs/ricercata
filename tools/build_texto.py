@@ -30,8 +30,13 @@ def bi(k):
     return f'<span class="en">{c["en"]}</span><span class="es" lang="es">{c["es"]}</span>'
 
 
+OMIT = {"1"}  # ilustraciones superfluas (grabado decorativo de la portada)
+
+
 def fig_html(n):
     n = str(n)
+    if n in OMIT:
+        return ""
     if n in WOODCUT:
         return (f'<figure class="fg wood" id="fig-{n}" data-fig="{n}" tabindex="0"><img src="{fac(n)}" alt="{html.escape(caps[n]["en"])}" loading="lazy">'
                 f'<figcaption><b>Fig. {n}.</b> {bi(n)}</figcaption></figure>')
@@ -96,7 +101,34 @@ nav = "".join(f'<a href="#{i}">{lab(t)}</a>' for i, t in secs if f'id="{i}"' in 
 data = {"greek": greek, "caps": caps, "groups": {"5": [["5", "2"], ["6", "3"], ["7", "4"]], "8": [["8", "2"], ["9", "√8"], ["10", "4"]]}}
 for a, b in (("6", "5"), ("7", "5"), ("9", "8"), ("10", "8")):
     data["groups"][a] = data["groups"][b]
-out = open(tpl_p).read().replace("%%NAV%%", nav).replace("%%TEXT%%", frag).replace(
+md = json.load(open(f"{book}/metadata.json"))
+E = html.escape
+
+
+def b2(en, es):
+    return en if en == es else f'<span class="en">{en}</span><span class="es" lang="es">{es}</span>'
+
+
+def link(o):
+    t = E(f'{o.get("holder", o.get("source"))}, {o["id"]}')
+    return f'<a href="{E(o["url"])}">{t}</a>' if o.get("url") else t
+
+
+ed = md["edition"]
+rows = [
+    (b2("Work", "Obra"), f'<i>{E(md["work"]["title"])}</i> ({b2(md["work"]["language"]["en"], md["work"]["language"]["es"])})'),
+    (b2("Written", "Escrita"), E(md["written"])),
+    (b2("First published", "Primera edición"), f'{E(md["first_published"]["place"])}, {E(md["first_published"]["year"])}'),
+    (b2("Edition used", "Edición consultada"), f'{E(ed["place"])}: {E(ed["publisher"])}, {E(ed["year"])} ({b2(ed["language"]["en"], ed["language"]["es"])})'),
+]
+if ed.get("translator"):
+    rows.append((b2("Translator", "Traductor"), E(ed["translator"])))
+rows += [(b2("Facsimile", "Facsímil"), link(md["facsimile"])),
+         (b2("Transcription", "Transcripción"), link(md["transcription"])),
+         (b2("Rights", "Derechos"), b2(E(md["rights"]["en"]), E(md["rights"]["es"])))]
+bib = "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in rows)
+out = open(tpl_p).read().replace("%%BIB%%", bib).replace("%%AUTHOR%%", f'{E(md["author"]["name"])} ({E(md["author"]["dates"])})').replace(
+    "%%TITLE%%", E(ed["title"])).replace("%%PAGETITLE%%", E(f'{md["author"]["name"].split()[-1]}, {md["work"]["title"]}')).replace("%%NAV%%", nav).replace("%%TEXT%%", frag).replace(
     "%%DATA%%", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
 open(f"{book}/texto/index.html", "w").write(out)
 print("ok", len(out))

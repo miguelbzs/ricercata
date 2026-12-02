@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Descartes, Compendium of Musick (1653)</title>
+<title>%%PAGETITLE%% · Ricercata</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wdth,wght@62.5..100,400..700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Music&display=swap" rel="stylesheet">
@@ -20,7 +20,7 @@ html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--serif);overflow-x:clip}
 main{max-width:780px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 96px}
 h1,h2,nav,.ed h2{font-family:var(--sans);font-stretch:75%}
-header h1{font-weight:700;font-size:clamp(34px,5.5vw,50px);line-height:1.05;margin:0 0 12px;text-wrap:balance}
+header h1{font-weight:700;font-size:clamp(30px,4.6vw,42px);line-height:1.05;margin:0 0 12px;text-wrap:balance}
 header p{margin:0 0 8px;color:var(--mute);font-size:15px}
 header a,.ed a{color:var(--acc)}
 nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px;padding:12px 0;margin:22px 0 10px;border-block:1px solid var(--rule);background:var(--bg)}
@@ -93,7 +93,11 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 .ed{font-size:14.5px;color:var(--mute);margin-top:56px;border-top:1px solid var(--rule);padding-top:18px}
 .ed h2{font-size:20px;color:var(--ink);margin-bottom:8px}
 :root:not([data-lang=es]) .es,:root[data-lang=es] .en{display:none}
-.lang{display:flex;gap:4px;margin:0 0 14px}.lang button{font:600 13px/1 var(--sans);font-stretch:75%;min-width:44px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--mute);border-radius:18px;cursor:pointer}.lang button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:center;margin:0 0 26px}.brand{font:700 20px/1 var(--sans);font-stretch:75%;color:var(--ink);text-decoration:none;letter-spacing:.01em}.brand:hover{color:var(--acc)}
+.au{font:600 16px/1.3 var(--sans);font-stretch:75%;color:var(--mute);margin:0 0 6px}
+.bib{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 18px;margin:18px 0 0;font-size:15px}.bib dt{font:600 13.5px/1.6 var(--sans);font-stretch:75%;color:var(--mute)}.bib dd{margin:0}.bib a{color:var(--acc)}
+@media(max-width:600px){.bib{grid-template-columns:1fr}.bib dd{margin-bottom:6px}}
+.lang{display:flex;gap:4px}.lang button{font:600 13px/1 var(--sans);font-stretch:75%;min-width:44px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--mute);border-radius:18px;cursor:pointer}.lang button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 @media(max-width:1000px){p[id]::before,.p[id]::before{display:none}}
 </style>
@@ -101,12 +105,10 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 <body>
 <main>
 <header>
-<div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div>
-<h1>Renatus Des-Cartes Excellent Compendium of Musick</h1>
-<p class="en">London: Thomas Harper for Humphrey Moseley, 1653. English translation of the <i>Musicae Compendium</i> (written 1618; Utrecht, 1650), with the <i>Animadversions</i> of William Brouncker (“a Person of Honour”).</p>
-<p class="es" lang="es">Londres: Thomas Harper para Humphrey Moseley, 1653. Traducción inglesa del <i>Musicae Compendium</i> (escrito en 1618; Utrecht, 1650), con las <i>Animadversions</i> de William Brouncker («a Person of Honour»).</p>
-<p class="en">Complete text in its original spelling, from the EEBO-TCP transcription (A35748, CC0). Figures redrawn as SVG from the Wellcome Collection copy (b30338293, Public Domain Mark); click any figure to compare it with the original.</p>
-<p class="es" lang="es">Texto íntegro en su ortografía original, según la transcripción de EEBO-TCP (A35748, CC0). Figuras redibujadas en SVG a partir del ejemplar de la Wellcome Collection (b30338293, Public Domain Mark); haz clic en cualquier figura para compararla con el original.</p>
+<div class="top"><a class="brand" href="../../">Ricercata</a><div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div></div>
+<p class="au">%%AUTHOR%%</p>
+<h1>%%TITLE%%</h1>
+<dl class="bib">%%BIB%%</dl>
 </header>
 <nav aria-label="Sections">%%NAV%%</nav>
 <article id="texto">
@@ -116,14 +118,14 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 <h2><span class="en">Editorial principles</span><span class="es" lang="es">Criterios de esta edición</span></h2>
 <div class="en">
 <p>The keyed and proofread transcription of the Text Creation Partnership (EEBO-TCP A35748) is reproduced without modernisation; it prints long ſ as <i>s</i> and joins words broken at line ends. The original sections are kept; page breaks are not shown.</p>
-<p>Figures, musical examples and mathematical expressions omitted by the transcription have been redrawn from the facsimile. Where the original measures something (divisions of a string, scales of pitch), positions are computed from the numbers the book itself gives. The two decorative woodcuts and the lute plate are shown in facsimile. Clicking opens a split view: the drawing on the left, the original page on the right.</p>
+<p>Figures, musical examples and mathematical expressions omitted by the transcription have been redrawn from the facsimile. Where the original measures something (divisions of a string, scales of pitch), positions are computed from the numbers the book itself gives. Plates that are not redrawn are shown in facsimile. Click any figure to open a split view: the drawing on the left, the original page on the right. a split view: the drawing on the left, the original page on the right.</p>
 <p>The Greek words in the preface are transcribed from the original; click one to see its translation into present-day English. Brouncker’s own signs (table at the start of the <i>Animadversions</i>) are shown in <span class="sym">colour</span>.</p>
 <p>Musical examples are encoded in MEI (in the repository) and engraved with Verovio: as printed, with diamond note heads and without the clefs the original omits; clicking also shows a modern transcription.</p>
 <p>Every paragraph has a stable identifier (shown in the margin on hover on wide screens, e.g. <code>ch-2-p6</code>); annotations and concept pages will cite the text by it.</p>
 </div>
 <div class="es" lang="es">
 <p>Se reproduce sin modernizar la transcripción tecleada y revisada del Text Creation Partnership (EEBO-TCP A35748), que transcribe la ſ larga como <i>s</i> y une las palabras partidas a final de línea. Se conservan las secciones originales; se omite la paginación.</p>
-<p>Las figuras, ejemplos musicales y expresiones matemáticas que la transcripción omite se han redibujado leyendo el facsímil. Donde el original mide algo (divisiones de una cuerda, escalas de alturas), las posiciones se calculan con los números que da el propio libro. Los dos grabados decorativos y la lámina del laúd se reproducen en facsímil. Al hacer clic se abre una vista partida: a la izquierda, el dibujo; a la derecha, la página original.</p>
+<p>Las figuras, ejemplos musicales y expresiones matemáticas que la transcripción omite se han redibujado leyendo el facsímil. Donde el original mide algo (divisiones de una cuerda, escalas de alturas), las posiciones se calculan con los números que da el propio libro. Las láminas que no se redibujan se reproducen en facsímil. Al hacer clic en cualquier figura se abre una vista partida: a la izquierda, el dibujo; a la derecha, la página original.</p>
 <p>Las palabras griegas del prefacio se transcriben del original; al hacer clic se muestra su traducción al inglés actual. Los signos propios de Brouncker (tabla al comienzo de las <i>Animadversions</i>) aparecen en <span class="sym">color</span>.</p>
 <p>Los ejemplos musicales están codificados en MEI (en el repositorio) y grabados con Verovio: como en el impreso, con cabezas en rombo y sin las claves que el original omite; al hacer clic se ve también una transcripción moderna.</p>
 <p>Cada párrafo tiene un identificador estable (visible al pasar el ratón por el margen en pantallas anchas, p. ej. <code>ch-2-p6</code>), que es el que usarán las anotaciones y las fichas de concepto para citar el texto.</p>
