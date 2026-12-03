@@ -44,8 +44,13 @@ h2{font-size:15px;font-weight:600;color:var(--mute);margin:40px 0 12px}
 .find{margin:0 0 6px}
 .find input{width:100%;font:17px/1.2 "Noto Serif",Georgia,serif;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:var(--r-pill);padding:12px 20px;min-height:50px}
 .find input:focus{outline:2px solid var(--acc);outline-offset:1px}
-.count{font-size:14px;color:var(--mute);margin:8px 0 0}
-.none{padding:22px 0;color:var(--mute);border-top:1px solid var(--rule)}
+.find{margin:40px 0 8px}
+h2 .n{font-weight:400;color:var(--mute);margin-left:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:4px 0 8px;padding:0}
+.chips a{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--r-pill);color:var(--ink);text-decoration:none;font:15px/1.2 "Noto Serif",Georgia,serif}
+.chips a:hover{border-color:var(--acc);color:var(--acc)}
+.chips small{font:600 12px/1 var(--sans);font-stretch:75%;color:var(--mute);margin-left:6px}
+.none{padding:14px 0;color:var(--mute);border-top:1px solid var(--rule);margin:0}
 footer{margin-top:48px;font-size:14px;color:var(--mute)}footer p{margin:0 0 6px}
 footer a{color:var(--acc)}
 @media(max-width:640px){.flow{grid-template-columns:1fr 1fr}.book{grid-template-columns:minmax(0,1fr) 84px;gap:16px}}
@@ -58,28 +63,35 @@ footer a{color:var(--acc)}
 .hs{font-size:14.5px;color:var(--mute);margin-top:4px;line-height:1.5}
 .hs mark,.hn mark{background:color-mix(in srgb,var(--acc) 18%,transparent);color:inherit;border-radius:var(--r-sm);padding:0 1px}
 .sh{font:600 13px/1 var(--sans);font-stretch:75%;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin:22px 0 4px}
-/* portada: degradado carmesí y azul, sin grano; las manchas cruzan la cabecera y se mezclan entre sí */
+/* portada: degradado carmesí claro, sin grano; ocho manchas repartidas por todo el ancho que bailan y se mezclan.
+   El alto del degradado llega hasta el buscador (--aura-h, calculado en el script). */
 body{position:relative}
-.aura{position:absolute;inset:0 0 auto 0;height:min(720px,96vh);overflow:hidden;z-index:-1;pointer-events:none;
- -webkit-mask-image:linear-gradient(#000 45%,transparent 100%);mask-image:linear-gradient(#000 45%,transparent 100%)}
-.aura i{position:absolute;border-radius:50%;filter:blur(56px);will-change:transform;mix-blend-mode:multiply;animation:ease-in-out infinite alternate}
-.aura i:nth-child(1){width:52vw;height:38vw;max-width:680px;max-height:480px;left:-6vw;top:-10vw;background:light-dark(#cf5d65,#7a1720);opacity:.42;animation-name:windA;animation-duration:11s}
-.aura i:nth-child(2){width:48vw;height:36vw;max-width:620px;max-height:460px;left:44vw;top:-8vw;background:light-dark(#6f93c4,#1e3a63);opacity:.42;animation-name:windB;animation-duration:13s;animation-delay:-5s}
-.aura i:nth-child(3){width:40vw;height:30vw;max-width:520px;max-height:380px;left:20vw;top:2vw;background:light-dark(#e6a9ad,#8c2a33);opacity:.45;animation-name:windC;animation-duration:9s;animation-delay:-3s}
-.aura i:nth-child(4){width:36vw;height:28vw;max-width:460px;max-height:360px;left:58vw;top:6vw;background:light-dark(#9db7dc,#2b5a8c);opacity:.4;animation-name:windD;animation-duration:12s;animation-delay:-8s}
-.aura i:nth-child(5){width:30vw;height:24vw;max-width:400px;max-height:320px;left:4vw;top:8vw;background:light-dark(#9e1b24,#9e1b24);opacity:.2;animation-name:windB;animation-duration:10s;animation-delay:-2s}
-.aura i:nth-child(6){width:30vw;height:24vw;max-width:400px;max-height:320px;left:36vw;top:-6vw;background:light-dark(#4a6fa8,#24497a);opacity:.24;animation-name:windA;animation-duration:14s;animation-delay:-9s}
-@keyframes windA{0%{transform:translate3d(0,0,0) scale(1) rotate(0)}33%{transform:translate3d(26vw,8vw,0) scale(1.2) rotate(14deg)}66%{transform:translate3d(12vw,-6vw,0) scale(.9) rotate(-8deg)}100%{transform:translate3d(34vw,2vw,0) scale(1.1) rotate(6deg)}}
-@keyframes windB{0%{transform:translate3d(0,0,0) scale(1) rotate(0)}33%{transform:translate3d(-28vw,6vw,0) scale(1.15) rotate(-12deg)}66%{transform:translate3d(-12vw,-4vw,0) scale(.92) rotate(6deg)}100%{transform:translate3d(-34vw,4vw,0) scale(1.08) rotate(-4deg)}}
-@keyframes windC{0%{transform:translate3d(0,0,0) scale(1)}33%{transform:translate3d(-18vw,-6vw,0) scale(1.25)}66%{transform:translate3d(16vw,4vw,0) scale(.85)}100%{transform:translate3d(24vw,-3vw,0) scale(1.15)}}
-@keyframes windD{0%{transform:translate3d(0,0,0) scale(1) rotate(0)}33%{transform:translate3d(-30vw,-5vw,0) scale(1.1) rotate(10deg)}66%{transform:translate3d(-8vw,6vw,0) scale(1.2) rotate(-6deg)}100%{transform:translate3d(-40vw,0,0) scale(.95) rotate(4deg)}}
-@media(prefers-color-scheme:dark){.aura i{mix-blend-mode:screen}}
+.aura{position:absolute;inset:0 0 auto 0;height:var(--aura-h,640px);overflow:hidden;z-index:-1;pointer-events:none;
+ -webkit-mask-image:linear-gradient(#000 calc(100% - 90px),transparent);mask-image:linear-gradient(#000 calc(100% - 90px),transparent)}
+.aura i{position:absolute;border-radius:50%;filter:blur(54px);will-change:transform;mix-blend-mode:multiply;animation:ease-in-out infinite alternate}
+.aura i:nth-child(1){left:-8vw;top:-10vw;width:40vw;height:30vw;background:light-dark(#e9a7ac,#6e1219);opacity:0.55;animation-name:windA;animation-duration:12s;animation-delay:0s}
+.aura i:nth-child(2){left:14vw;top:2vw;width:34vw;height:26vw;background:light-dark(#f2c9cc,#7d1a22);opacity:0.6;animation-name:windC;animation-duration:10s;animation-delay:-3s}
+.aura i:nth-child(3){left:34vw;top:-8vw;width:38vw;height:28vw;background:light-dark(#dd8a90,#5f1017);opacity:0.45;animation-name:windB;animation-duration:13s;animation-delay:-6s}
+.aura i:nth-child(4){left:56vw;top:0vw;width:36vw;height:28vw;background:light-dark(#f0bfc3,#7a1720);opacity:0.6;animation-name:windD;animation-duration:11s;animation-delay:-2s}
+.aura i:nth-child(5){left:74vw;top:-10vw;width:40vw;height:30vw;background:light-dark(#e39aa0,#6a141b);opacity:0.5;animation-name:windA;animation-duration:14s;animation-delay:-8s}
+.aura i:nth-child(6){left:86vw;top:6vw;width:30vw;height:24vw;background:light-dark(#f4d3d5,#8a2a31);opacity:0.6;animation-name:windB;animation-duration:9s;animation-delay:-4s}
+.aura i:nth-child(7){left:4vw;top:12vw;width:28vw;height:22vw;background:light-dark(#d9757c,#9e1b24);opacity:0.3;animation-name:windD;animation-duration:12s;animation-delay:-5s}
+.aura i:nth-child(8){left:64vw;top:14vw;width:28vw;height:22vw;background:light-dark(#cf5d65,#9e1b24);opacity:0.28;animation-name:windC;animation-duration:13s;animation-delay:-9s}
+@keyframes windA{0%{transform:translate3d(0,0,0) scale(1) rotate(0)}33%{transform:translate3d(12vw,6vw,0) scale(1.18) rotate(12deg)}66%{transform:translate3d(-6vw,10vw,0) scale(.9) rotate(-8deg)}100%{transform:translate3d(8vw,-4vw,0) scale(1.1) rotate(5deg)}}
+@keyframes windB{0%{transform:translate3d(0,0,0) scale(1) rotate(0)}33%{transform:translate3d(-12vw,8vw,0) scale(1.15) rotate(-12deg)}66%{transform:translate3d(6vw,-4vw,0) scale(.92) rotate(6deg)}100%{transform:translate3d(-8vw,12vw,0) scale(1.08) rotate(-4deg)}}
+@keyframes windC{0%{transform:translate3d(0,0,0) scale(1)}33%{transform:translate3d(10vw,-6vw,0) scale(1.22)}66%{transform:translate3d(-10vw,8vw,0) scale(.88)}100%{transform:translate3d(6vw,14vw,0) scale(1.12)}}
+@keyframes windD{0%{transform:translate3d(0,0,0) scale(1) rotate(0)}33%{transform:translate3d(-10vw,-6vw,0) scale(1.1) rotate(10deg)}66%{transform:translate3d(12vw,6vw,0) scale(1.2) rotate(-6deg)}100%{transform:translate3d(-4vw,16vw,0) scale(.95) rotate(4deg)}}
+/* superficies translúcidas sobre el degradado: método, idioma y buscador */
+.flow li,.find input,.lang button{background:color-mix(in srgb,var(--bg) 48%,transparent);-webkit-backdrop-filter:blur(14px) saturate(1.15);backdrop-filter:blur(14px) saturate(1.15)}
+.flow li{border:1px solid color-mix(in srgb,var(--bg) 70%,transparent)}
+.find input{border-color:color-mix(in srgb,var(--ink) 14%,transparent)}
+@media(prefers-color-scheme:dark){.aura i{mix-blend-mode:screen}.aura{opacity:.5}}
 @media(prefers-reduced-motion:reduce){.aura i{animation:none}}
 .find input::-webkit-search-cancel-button{filter:grayscale(1);opacity:.6;cursor:pointer}
 </style>
 </head>
 <body>
-<div class="aura" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="aura" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <main>
 <div class="top"><div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div></div>
 <h1 class="brandh"><svg class="logo" aria-hidden="true" viewBox="18.6 10 61.4 80.5" fill="currentColor"><path d="M38 79.94V10H54C63.94 10 72 18.06 72 28C72 34.82 65.67 40.76 56.35 43.81C65.56 47.2 72 54.96 72 64C72 74 75 80 80 82C62 82 60 73 60 64C60 59 59.5 53.7 55.9 50.1C53.27 47.47 49.71 46 46 46H42V79.94ZM42 14V42H46C53.73 42 60 35.73 60 28C60 20.27 53.73 14 46 14ZM41.72 78.21C43.12 82.4 39.16 87.49 32.87 89.59C26.58 91.69 20.35 89.99 18.95 85.79C17.56 81.6 21.52 76.51 27.81 74.41C34.1 72.31 40.33 74.01 41.72 78.21Z"/></svg><span>Ricercata</span></h1>
@@ -93,13 +105,11 @@ body{position:relative}
 <li><b><span class="en">Exploration</span><span class="es" lang="es">Exploración</span></b><span class="en">One idea compared across different texts</span><span class="es" lang="es">Comparación de una misma idea tratada en diferentes textos</span></li>
 </ol>
 
-<h2><span class="en">Texts and concepts</span><span class="es" lang="es">Textos y conceptos</span></h2>
 <form class="find" role="search" onsubmit="return false">
 <input id="fq" type="search" autocomplete="off" spellcheck="false" aria-label="Search texts and concepts" data-en="Search texts and concepts" data-es="Buscar textos y conceptos" placeholder="Search texts and concepts">
 </form>
-<p class="count" id="fcount" aria-live="polite"></p>
-<div id="concepts"></div>
-<div id="books"></div>
+<section aria-labelledby="hT"><h2 id="hT"><span class="en">Texts</span><span class="es" lang="es">Textos</span> <span class="n" id="nT"></span></h2><div id="books"></div></section>
+<section aria-labelledby="hC"><h2 id="hC"><span class="en">Concepts</span><span class="es" lang="es">Conceptos</span> <span class="n" id="nC"></span></h2><div id="concepts"></div></section>
 
 <footer><p><span class="en">Original texts: public domain. Edition, annotations, explanations and figures: <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Code: MIT.</span><span class="es" lang="es">Textos originales: dominio público. Edición, anotaciones, explicaciones y figuras: <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>. Código: MIT.</span></p>
 <p><span class="en">Sources and code on</span><span class="es" lang="es">Fuentes y código en</span> <a href="https://github.com/miguelbzs/ricercata">github.com/miguelbzs/ricercata</a>.</p></footer>
@@ -150,17 +160,24 @@ function render(){
     return {c,score:(all(head)?2:0)+(words.some(w=>head.includes(w))?1:0)}}).filter(Boolean)
    .sort((x,y)=>y.score-x.score||x.c.label[L].localeCompare(y.c.label[L]));
  }
- $('concepts').innerHTML=hits.length?`<p class="sh">${bi({en:'Concepts',es:'Conceptos'})}</p><ul class="hits">${hits.map(({c})=>{
+ const none=bi({en:'Nothing matches this search.',es:'Nada coincide con la búsqueda.'});
+ if(!words.length){
+  const cs=[...CONCEPTS].sort((x,y)=>x.label[L].localeCompare(y.label[L],L));
+  $('concepts').innerHTML=cs.length?`<ul class="chips">${cs.map(c=>`<li><a href="${esc(c.url)}" title="${esc(c.author)} · ${esc(c.work)}">${esc(c.label[L])}</a></li>`).join('')}</ul>`:'';
+ }else{
+  $('concepts').innerHTML=hits.length?`<ul class="hits">${hits.map(({c})=>{
    const lab=c.label[L],tx=c.text[L],head=fold(lab+' '+c.term+' '+c.latin);
-   const sn=words.some(w=>head.includes(w))?'':snippet(tx,words);
-   return `<li><a href="${esc(c.url)}"><div class="hn">${mark(lab,words)}</div><div class="hm">${esc(c.author)} · ${esc(c.work)} · “${mark(c.term,words)}”${c.latin?` · <i>${mark(c.latin,words)}</i>`:''}</div>${sn?`<div class="hs">${sn}</div>`:''}</a></li>`}).join('')}</ul>`:'';
- $('books').innerHTML=(words.length&&books.length?`<p class="sh">${bi({en:'Texts',es:'Textos'})}</p>`:'')+(books.length?books.map(card).join(''):'');
- const nb=books.length,nc=hits.length,t=BOOKS.length;
- $('fcount').innerHTML=!words.length?bi({en:`${t} text${t>1?'s':''}`,es:`${t} texto${t>1?'s':''}`})
-  :(nb+nc?bi({en:`${nb} text${nb===1?'':'s'} · ${nc} concept${nc===1?'':'s'}`,es:`${nb} texto${nb===1?'':'s'} · ${nc} concepto${nc===1?'':'s'}`})
-  :bi({en:'Nothing matches this search.',es:'Nada coincide con la búsqueda.'}));
+   const sn=words.some(w=>head.includes(w))?'':(snippet(tx,words)||snippet(c.text[L==='es'?'en':'es'],words));
+   return `<li><a href="${esc(c.url)}"><div class="hn">${mark(lab,words)}</div><div class="hm">${esc(c.author)} · ${esc(c.work)} · “${mark(c.term,words)}”${c.latin?` · <i>${mark(c.latin,words)}</i>`:''}</div>${sn?`<div class="hs">${sn}</div>`:''}</a></li>`}).join('')}</ul>`:`<p class="none">${none}</p>`;
+ }
+ $('books').innerHTML=books.length?books.map(card).join(''):`<p class="none">${none}</p>`;
+ $('nT').textContent=words.length?`${books.length} / ${BOOKS.length}`:BOOKS.length;
+ $('nC').textContent=words.length?`${hits.length} / ${CONCEPTS.length}`:(CONCEPTS.length||'');
 }
 $('fq').addEventListener('input',render);
+const aura=document.querySelector('.aura');
+function auraH(){const r=$('fq').getBoundingClientRect();aura.style.setProperty('--aura-h',Math.round(r.bottom+scrollY+70)+'px')}
+auraH();addEventListener('resize',auraH);document.fonts&&document.fonts.ready.then(auraH);
 render();
 function setLang(l){document.documentElement.dataset.lang=l;const q=document.getElementById('fq');q.placeholder=q.dataset[l];q.setAttribute('aria-label',q.dataset[l]);render();document.querySelectorAll('.lang button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.l===l)));try{localStorage.setItem('lang',l)}catch(e){}}
 let l0='en';try{l0=localStorage.getItem('lang')||'en'}catch(e){}setLang(l0);
