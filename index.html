@@ -16,15 +16,17 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Serif",Georgia,serif}
 main{max-width:860px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 80px}
 h1,h2,h3,.flow b,.lang button,.st{font-family:var(--sans);font-stretch:75%}
+/* Radios derivados del isotipo (1 m = 4 px): trazo fino 1 m → 4 px; contraforma r 3,5 m → 14 px; panza r 4,5 m → 18 px; los controles de altura fija acaban en semicírculo, como la panza (radio = media altura). */
+:root{--r-sm:4px;--r-md:14px;--r-lg:18px;--r-pill:999px}
 :root:not([data-lang=es]) .es,:root[data-lang=es] .en{display:none}
 .top{display:flex;justify-content:flex-end;margin-bottom:18px}
-.lang{display:flex;gap:4px}.lang button{font-weight:600;font-size:13px;min-width:44px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--mute);border-radius:18px;cursor:pointer}.lang button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.lang{display:flex;gap:4px}.lang button{font-weight:600;font-size:13px;min-width:44px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--mute);border-radius:var(--r-pill);cursor:pointer}.lang button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
 .brandh{display:flex;align-items:flex-end;gap:.12em}.brandh .logo{height:1.32em;width:auto;color:var(--acc);flex:none;margin-bottom:-.06em}
 h1{font-weight:700;font-size:clamp(46px,8vw,72px);line-height:1;margin:0 0 10px;letter-spacing:-.01em}
 .sub{font-size:clamp(19px,2.6vw,23px);font-style:italic;color:var(--mute);margin:0 0 44px}
 h2{font-size:15px;font-weight:600;color:var(--mute);margin:40px 0 12px}
 .flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none;counter-reset:s}
-.flow li{background:var(--card);border-radius:6px;padding:14px;font-size:14.5px;line-height:1.45;counter-increment:s}
+.flow li{background:var(--card);border-radius:var(--r-lg);padding:14px;font-size:14.5px;line-height:1.45;counter-increment:s}
 .flow li::before{content:counter(s);display:block;font:700 20px/1.2 var(--sans);color:var(--acc)}
 .flow b{display:block;font-size:17px;font-weight:700;margin:2px 0 4px}
 .book{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:24px;align-items:start;border-top:1px solid var(--rule);padding:22px 0}
@@ -32,19 +34,19 @@ h2{font-size:15px;font-weight:600;color:var(--mute);margin:40px 0 12px}
 .book h3 a{color:var(--ink);text-decoration:none}.book h3 a:hover{color:var(--acc)}
 .book .au{margin:0 0 4px;font:600 15px/1.3 var(--sans);font-stretch:75%;color:var(--mute)}
 .book p{margin:0 0 14px;color:var(--mute);font-size:15px}
-.cover{display:block;border-radius:2px;box-shadow:0 1px 2px rgb(0 0 0/.18),0 6px 18px rgb(0 0 0/.12);overflow:hidden}
+.cover{display:block;border-radius:var(--r-sm);box-shadow:0 1px 2px rgb(0 0 0/.18),0 6px 18px rgb(0 0 0/.12);overflow:hidden}
 .cover img{display:block;width:100%;height:auto}
 .st{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none;font-size:14px}
-.st li{border:1px solid var(--rule);border-radius:20px;padding:3px 12px}
+.st li{border:1px solid var(--rule);border-radius:var(--r-pill);padding:3px 12px}
 .st li.ok{border-color:var(--acc);color:var(--acc)}
 .st a{color:inherit}
 .find{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:flex-end;margin:0 0 6px}
 .find label{display:flex;flex-direction:column;gap:4px;font:600 13px/1.2 var(--sans);font-stretch:75%;color:var(--mute)}
-.find input,.find select{font:16px/1.2 "Noto Serif",Georgia,serif;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:9px 10px;min-height:44px}
+.find input,.find select{font:16px/1.2 "Noto Serif",Georgia,serif;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:var(--r-pill);padding:9px 10px;min-height:44px}
 .find input:focus,.find select:focus{outline:2px solid var(--acc);outline-offset:1px}
 .find .q{flex:1 1 240px}.find .q input{width:100%}
 .find .yr input{width:6.5em}
-.find button{font:600 14px/1 var(--sans);font-stretch:75%;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--mute);cursor:pointer}
+.find button{font:600 14px/1 var(--sans);font-stretch:75%;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--r-pill);background:none;color:var(--mute);cursor:pointer}
 .find button:hover{color:var(--ink);border-color:var(--ink)}
 .count{font-size:14px;color:var(--mute);margin:8px 0 0}
 .none{padding:22px 0;color:var(--mute);border-top:1px solid var(--rule)}
@@ -99,7 +101,7 @@ const bi=o=>`<span class="en">${esc(o.en)}</span><span class="es" lang="es">${es
 const card=b=>`<article class="book"><div>
 <p class="au">${esc(b.author)}</p>
 <h3><a href="${esc(b.dir)}/texto/">${esc(b.work)}</a></h3><p>${bi(b.meta)}</p>
-<ul class="st">${STAGES.map(([k,n,h])=>{const ok=b.stages[k];return `<li class="${ok?'ok':''}">${ok?'✓ ':''}${ok&&h?`<a href="${esc(b.dir)}/${esc(h)}">${bi(n)}</a>`:bi(n)}${ok&&typeof ok==='object'?` <small>(${bi(ok)})</small>`:''}</li>`}).join('')}</ul></div>
+<ul class="st">${STAGES.map(([k,n,h])=>{const ok=b.stages[k];return `<li class="${ok?'ok':''}">${ok&&h?`<a href="${esc(b.dir)}/${esc(h)}">${bi(n)}</a>`:bi(n)}${ok&&typeof ok==='object'?` <small>(${bi(ok)})</small>`:''}</li>`}).join('')}</ul></div>
 <a class="cover" href="${esc(b.dir)}/texto/"><img src="${esc(b.dir)}/${esc(b.cover)}" alt="${esc(b.edition)}: title page" loading="lazy"></a></article>`;
 // buscador: autor u obra (sin tildes ni mayúsculas) y rango de años
 const fold=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();

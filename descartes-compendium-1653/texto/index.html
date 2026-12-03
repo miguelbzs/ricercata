@@ -17,6 +17,8 @@
    COLOUR and TYPE: fondo #F2F0EF, tinta casi negra, acento carmín; Noto Serif (texto, griego), Noto Sans condensada (títulos)
    LAYOUT: columna de lectura, índice arriba, identificador de párrafo en el margen */
 :root{color-scheme:light dark;--bg:light-dark(#F2F0EF,#1b1a19);--ink:light-dark(#1d1b19,#e9e6e3);--mute:light-dark(#6b645e,#a39b94);--rule:light-dark(#d8d3cf,#3a3633);--acc:light-dark(#9e1b24,#e07a7f);--card:light-dark(#ebe8e6,#242220);--serif:"Noto Serif","Noto Music",Georgia,serif;--sans:"Noto Sans",system-ui,sans-serif}
+/* Radios derivados del isotipo (1 m = 4 px): trazo fino 1 m → 4 px; contraforma r 3,5 m → 14 px; panza r 4,5 m → 18 px; los controles de altura fija acaban en semicírculo, como la panza (radio = media altura). */
+:root{--r-sm:4px;--r-md:14px;--r-lg:18px;--r-pill:999px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -27,7 +29,7 @@ header h1{font-weight:700;font-size:clamp(30px,4.6vw,42px);line-height:1.05;marg
 header p{margin:0 0 8px;color:var(--mute);font-size:15px}
 header a,.ed a{color:var(--acc)}
 .stg{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;font:600 15px/1 var(--sans);font-stretch:75%}
-.stg a{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 16px;border:1px solid var(--rule);border-radius:19px;color:var(--ink);text-decoration:none}
+.stg a{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 16px;border:1px solid var(--rule);border-radius:var(--r-pill);color:var(--ink);text-decoration:none}
 .stg a[href]:hover{color:var(--acc);border-color:var(--acc)}
 .stg a[aria-current]{color:var(--bg);background:var(--acc);border-color:var(--acc)}
 .stg a[aria-disabled]{color:var(--mute);border-style:dashed;cursor:default}
@@ -56,23 +58,23 @@ ul{padding-left:1.3em;margin:0 0 1em}
 abbr.exp{text-decoration:none;border-bottom:1px dotted var(--mute)}
 .ill{color:var(--mute);letter-spacing:.1em}
 /* figuras */
-.fi{display:inline-block;vertical-align:middle;cursor:zoom-in;line-height:0;margin:0 .15em;border-radius:3px}
+.fi{display:inline-block;vertical-align:middle;cursor:zoom-in;line-height:0;margin:0 .15em;border-radius:var(--r-sm)}
 .fi svg{overflow:visible;vertical-align:middle}
 .fi svg.vrv{height:2.8em;width:auto}
 .fg>svg.vrv{max-width:100%}
-.mus{display:flex;flex-direction:column;gap:14px;align-self:stretch}.mus>div{background:var(--bg);border-radius:4px;padding:8px}.mus svg{width:100%;height:auto;max-height:40vh}
+.mus{display:flex;flex-direction:column;gap:14px;align-self:stretch}.mus>div{background:var(--bg);border-radius:var(--r-md);padding:8px}.mus svg{width:100%;height:auto;max-height:40vh}
 .fi:hover,.fg:hover{outline:1px solid var(--rule);outline-offset:3px}
-.fg{display:block;margin:1.4em 0 1.8em;padding:16px;background:var(--card);border-radius:6px;cursor:zoom-in;text-align:center}
+.fg{display:block;margin:1.4em 0 1.8em;padding:16px;background:var(--card);border-radius:var(--r-lg);cursor:zoom-in;text-align:center}
 .fg>svg{width:100%;max-width:620px;height:auto;max-height:640px;display:block;margin:0 auto}
 .fg figcaption{font-size:14px;color:var(--mute);margin-top:10px;text-align:left}
 .fg figcaption b{color:var(--ink);font-family:var(--sans);font-stretch:75%}
 a.ref{color:var(--acc);text-decoration:none;white-space:nowrap}
 /* vista partida */
-dialog{border:0;padding:0;width:min(1200px,96vw);max-height:94vh;background:var(--bg);color:var(--ink);border-radius:8px;overflow:hidden}
+dialog{border:0;padding:0;width:min(1200px,96vw);max-height:94vh;background:var(--bg);color:var(--ink);border-radius:var(--r-lg);overflow:hidden}
 dialog::backdrop{background:rgb(0 0 0/.7)}
 .dh{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 18px;border-bottom:1px solid var(--rule)}
 .dh b{font:600 17px/1.2 var(--sans);font-stretch:75%;flex:1}
-.dh button{width:44px;height:44px;border-radius:22px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer}
+.dh button{width:44px;height:44px;border-radius:var(--r-pill);border:1px solid var(--rule);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer}
 .split{display:grid;grid-template-columns:1fr 1fr;max-height:calc(94vh - 66px);overflow:auto}
 .split>div{padding:18px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;min-height:200px}
 .split>div+div{border-left:1px solid var(--rule);background:var(--card)}
@@ -80,7 +82,7 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 .split>div>svg:not(.gl){width:100%;height:auto;max-height:76vh}
 .split>div>svg.inl{width:min(100%,520px)!important;height:auto!important}
 .grp{display:flex;flex-direction:column;gap:18px;align-self:stretch;padding:10px 20px}.grp>div{display:flex;align-items:center;gap:16px;font-size:22px}.grp>div>span{width:2em;text-align:right}.grp svg{font-size:34px}
-.split img{max-width:100%;max-height:76vh;object-fit:contain;border-radius:3px}
+.split img{max-width:100%;max-height:76vh;object-fit:contain;border-radius:var(--r-md)}
 .dcap{font-size:14px;color:var(--mute);max-width:60ch;text-align:left}
 @media(max-width:760px){.split{grid-template-columns:1fr}.split>div+div{border-left:0;border-top:1px solid var(--rule)}}
 .fn{font-size:.7em;line-height:0}.fn a{color:var(--acc);text-decoration:none;padding:0 1px}
@@ -92,7 +94,7 @@ dialog::backdrop{background:rgb(0 0 0/.7)}
 .au{font:600 16px/1.3 var(--sans);font-stretch:75%;color:var(--mute);margin:0 0 6px}
 .bib{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 18px;margin:18px 0 0;font-size:15px}.bib dt{font:600 13.5px/1.6 var(--sans);font-stretch:75%;color:var(--mute)}.bib dd{margin:0}.bib a{color:var(--acc)}
 @media(max-width:600px){.bib{grid-template-columns:1fr}.bib dd{margin-bottom:6px}}
-.lang{display:flex;gap:4px}.lang button{font:600 13px/1 var(--sans);font-stretch:75%;min-width:44px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--mute);border-radius:18px;cursor:pointer}.lang button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.lang{display:flex;gap:4px}.lang button{font:600 13px/1 var(--sans);font-stretch:75%;min-width:44px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--mute);border-radius:var(--r-pill);cursor:pointer}.lang button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 @media(max-width:1000px){p[id]::before,.p[id]::before{display:none}}
 /* Rameau y otros: títulos de artículo, notas del autor, rótulos impresos de figura, índice, números sobre notas */
@@ -104,7 +106,7 @@ sup.am{font-size:.72em;line-height:0}sup.am a,a.am{color:var(--acc);text-decorat
 p.anote{font-size:14.5px;color:var(--mute);margin:-.4em 0 1.1em 1.4em}
 .ftit{text-align:center;font:600 15px/1.35 var(--sans);font-stretch:75%;letter-spacing:.06em;margin:1.4em 0 -.6em}.ftit span{font:italic 15px/1.4 var(--serif);letter-spacing:0}
 .fg>svg.sz{width:100%}
-.br{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.25;font-size:.92em;border-inline:1px solid var(--mute);border-radius:6px;padding:0 6px;margin:0 2px}
+.br{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.25;font-size:.92em;border-inline:1px solid var(--mute);border-radius:var(--r-sm);padding:0 6px;margin:0 2px}
 ruby rt{font-size:.62em;color:var(--mute)}
 ul.plain{list-style:none;padding-left:0}
 .ill{color:var(--mute)}
