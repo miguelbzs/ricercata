@@ -7,6 +7,9 @@ on:
     paths:
       - "conceptos/**"
       - "*/anotaciones/anotaciones.json"
+      - "*/sintesis/sintesis.html"
+      - "tools/build_sintesis.py"
+      - "tools/figs_sintesis.py"
       - "bibliografia.json"
       - "tools/anotaciones.*"
       - "tools/editor.js"
@@ -31,10 +34,14 @@ jobs:
             python3 tools/build_anotaciones.py "$(dirname "$(dirname "$f")")"
           done
           python3 tools/build_indice.py
+          python3 tools/figs_sintesis.py
+          for f in */sintesis/sintesis.html; do
+            python3 tools/build_sintesis.py "$(dirname "$(dirname "$f")")"
+          done
       - name: Guardar los cambios
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add -A conceptos/figuras */anotaciones/index.html indice.json
+          git add -A conceptos/figuras */anotaciones/index.html */sintesis indice.json
           git diff --cached --quiet || git commit -m "Reconstrucción automática de anotaciones e índice"
           git push

@@ -27,6 +27,7 @@ Una carpeta por texto, con la misma organización:
   portada/          miniatura de la portada original, recortada al papel
   texto/            página publicada (index.html) y recortes del facsímil para la vista partida
   anotaciones/      anotaciones.json (marcas sobre el texto) y la página publicada (index.html)
+  sintesis/         sintesis.html (fuente en/es de la síntesis), figuras/ propias y la página publicada (index.html)
 conceptos/          un archivo por concepto (<id>.json, id en inglés actual), con una sección por texto; figuras/ explicativas
 bibliografia.json   estudios citados en las explicaciones
 tools/              scripts de conversión y plantilla de la página
@@ -51,6 +52,17 @@ index.html          portada del sitio
 
 - Buscador de la portada: busca en textos (autor, obra, edición, fechas) y en conceptos (nombre, término del autor, término latino y explicación). Tras cambiar conceptos o anotaciones, regenerar el índice con `python3 tools/build_indice.py` (escribe `indice.json`).
 - Paleta de las anotaciones: rojo para definiciones y axiomas, azul para proposiciones y relaciones, gris para ejemplos.
+
+## Síntesis
+
+La síntesis (`<libro>/sintesis/`) reordena lo extraído en las anotaciones para leerlo de corrido, con tablas y esquemas nuevos. Se escribe en `sintesis.html`, en las dos lenguas, con marcas que resuelve el montaje: `<a data-p="ch-6-p7"></a>` (remisión al párrafo, se escribe «VI.7»), `<a data-c="fifth">` (concepto), `<a data-f="16">` (figura del tratado), `<a data-s="sepper1996">` (estudio, que entra en «Fuentes» solo si tiene enlace) y `<figure data-cfig="…">` / `<figure data-sfig="…">` (figura de concepto o propia). Para montarla:
+
+```
+python3 tools/figs_sintesis.py                        # esquemas propios de la síntesis
+python3 tools/build_sintesis.py descartes-compendium-1653   # comprueba las remisiones y escribe sintesis/index.html
+```
+
+El enlace «Síntesis» del texto base y de las anotaciones aparece solo si existe `sintesis/sintesis.html`.
 
 ## Licencia
 

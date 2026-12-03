@@ -169,7 +169,12 @@ rows += [(b2("Facsimile", "Facsímil"), link(md["facsimile"])),
 bib = "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in rows)
 gt = cfg.get("greek_translation", {"en": "Translation", "es": "Traducción"})
 short = md.get("short_title", md["work"]["title"])
-out = open(tpl_p).read().replace("%%BIB%%", bib).replace("%%AUTHOR%%", f'{E(md["author"]["name"])} ({E(md["author"]["dates"])})').replace(
+import os
+SYNTH = ('<a href="../sintesis/" data-st="synthesis"><span class="en">Synthesis</span><span class="es" lang="es">Síntesis</span></a>'
+         if os.path.exists(f"{book}/sintesis/sintesis.html") else
+         '<a data-st="synthesis" aria-disabled="true"><span class="en">Synthesis</span><span class="es" lang="es">Síntesis</span> '
+         '<small><span class="en">soon</span><span class="es" lang="es">pronto</span></small></a>')
+out = open(tpl_p).read().replace("%%SYNTH%%", SYNTH).replace("%%BIB%%", bib).replace("%%AUTHOR%%", f'{E(md["author"]["name"])} ({E(md["author"]["dates"])})').replace(
     "%%TITLE%%", E(ed["title"])).replace("%%PAGETITLE%%", E(f'{md["author"]["name"].split()[-1]}, {short}')).replace("%%NAV%%", nav).replace(
     "%%EDITORIAL%%", open(f"{book}/criterios.html").read().strip()).replace("%%YEAR%%", E(year)).replace(
     "%%GRT_EN%%", gt["en"]).replace("%%GRT_ES%%", gt["es"]).replace("%%TEXT%%", frag).replace(

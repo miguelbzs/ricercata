@@ -133,13 +133,13 @@ const BOOKS=[
  {dir:'descartes-compendium-1653',author:'René Descartes',work:'Musicae Compendium',edition:'Renatus Des-Cartes Excellent Compendium of Musick',
   written:1618,edition_year:1653,
   meta:{en:'Written 1618 · English edition, London 1653',es:'Escrita en 1618 · edición inglesa, Londres 1653'},
-  cover:'portada/portada.jpg',stages:{text:true,annotation:true,synthesis:false,exploration:false}},
+  cover:'portada/portada.jpg',stages:{text:true,annotation:true,synthesis:true,exploration:false}},
  {dir:'rameau-traite-1722',author:'Jean-Philippe Rameau',work:'Traité de l’harmonie',edition:'Traité de l’harmonie reduite à ses principes naturels',
   written:1722,edition_year:1722,
   meta:{en:'Written and published 1722 · first edition, Paris 1722',es:'Escrito y publicado en 1722 · primera edición, París 1722'},
   cover:'portada/portada.jpg',stages:{text:{en:'Book I',es:'libro I'},annotation:false,synthesis:false,exploration:false}}
 ];
-const STAGES=[['text',{en:'Base text',es:'Texto base'},'texto/'],['annotation',{en:'Annotation',es:'Anotación'},'anotaciones/'],['synthesis',{en:'Synthesis',es:'Síntesis'}],['exploration',{en:'Exploration',es:'Exploración'}]];
+const STAGES=[['text',{en:'Base text',es:'Texto base'},'texto/'],['annotation',{en:'Annotation',es:'Anotación'},'anotaciones/'],['synthesis',{en:'Synthesis',es:'Síntesis'},'sintesis/'],['exploration',{en:'Exploration',es:'Exploración'}]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const bi=o=>`<span class="en">${esc(o.en)}</span><span class="es" lang="es">${esc(o.es)}</span>`;
 const card=b=>`<article class="book"><div>

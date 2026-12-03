@@ -11,6 +11,7 @@ Traducción inglesa del *Musicae Compendium* (escrito en 1618, publicado en Utre
 - `texto/figuras.json`: índice de figuras → página del PDF.
 - `anotaciones/anotaciones.json`: marcas de anotación (párrafo, cita literal, concepto, clase, nota en/es; figuras marcadas). Anotados: caps. I–XIII. Las explicaciones están en `../conceptos/<id>.json`.
 - `anotaciones/index.html`: el texto con las marcas y el panel de conceptos.
+- `sintesis/sintesis.html`: la síntesis de los caps. I–XIII (fuente en/es); `sintesis/figuras/`: esquemas propios; `sintesis/index.html`: la página publicada.
 
 La web está en inglés por defecto, con versión en castellano seleccionable; el texto original no se traduce.
 
@@ -26,4 +27,5 @@ python3 tools/revisar_figuras.py $D/figuras/svg            # debe decir «sin so
 python3 tools/build_texto.py $D tools/texto_tpl.html
 python3 tools/figs_conceptos.py                       # figuras explicativas de conceptos/
 python3 tools/build_anotaciones.py $D                 # comprueba las citas y monta anotaciones/index.html
+python3 tools/figs_sintesis.py && python3 tools/build_sintesis.py $D   # síntesis
 ```
