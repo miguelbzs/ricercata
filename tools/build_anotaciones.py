@@ -78,11 +78,15 @@ ED = """<section class="ed" id="edition">
 <p>The text is the base text of this edition (see <a href="../texto/#edition">its editorial principles</a>), unchanged; paragraph identifiers are the same. Only substantive occurrences are marked, not every mention of a term.</p>
 <p>The explanation in each panel is the Descartes section of the concept’s entry (<code>conceptos/&lt;id&gt;.json</code> in the repository), so that the annotation and the future concept page say the same thing. Explanations follow the text closely and rely, for interpretation, on published studies, cited at the end of each panel. Figures in the panels are new drawings made to explain the concept, not reproductions of the original figures.</p>
 <p>Concept identifiers are in present-day English; each panel also gives the term used by the 1653 translation and the Latin original.</p>
+<p>Colours mark the kind of passage:</p>
+<ul class="kleg"><li class="k-definition"><i></i>definitions and axioms</li><li class="k-proposition"><i></i>propositions and relations</li><li class="k-example"><i></i>examples</li></ul>
 </div>
 <div class="es" lang="es">
 <p>El texto es el texto base de esta edición (véanse <a href="../texto/#edition">sus criterios</a>), sin cambios; los identificadores de párrafo son los mismos. Solo se marcan las apariciones sustantivas, no cada mención de un término.</p>
 <p>La explicación de cada panel es la sección de Descartes de la ficha del concepto (<code>conceptos/&lt;id&gt;.json</code> en el repositorio), de modo que la anotación y la futura página del concepto dicen lo mismo. Las explicaciones siguen de cerca el texto y se apoyan, para la interpretación, en estudios publicados, citados al final de cada panel. Las figuras de los paneles son dibujos nuevos hechos para explicar el concepto, no reproducciones de las figuras originales.</p>
 <p>Los identificadores de los conceptos están en inglés actual; cada panel da también el término de la traducción de 1653 y el del original latino.</p>
+<p>Los colores indican el tipo de pasaje:</p>
+<ul class="kleg"><li class="k-definition"><i></i>definiciones y axiomas</li><li class="k-proposition"><i></i>proposiciones y relaciones</li><li class="k-example"><i></i>ejemplos</li></ul>
 </div>
 </section>"""
 out = re.sub(r'<section class="ed" id="edition">.*?</section>', lambda m: ED, out, count=1, flags=re.S)

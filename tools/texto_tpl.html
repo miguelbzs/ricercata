@@ -27,7 +27,8 @@ main{max-width:780px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 96
 h1,h2,nav,.ed h2{font-family:var(--sans);font-stretch:75%}
 header h1{font-weight:700;font-size:clamp(30px,4.6vw,42px);line-height:1.05;margin:0 0 12px;text-wrap:balance}
 header p{margin:0 0 8px;color:var(--mute);font-size:15px}
-header a,.ed a{color:var(--acc)}
+header a,.ed a,.lic a{color:var(--acc)}
+.lic{font-size:13.5px;color:var(--mute);margin-top:28px;padding-top:14px;border-top:1px solid var(--rule)}
 .stg{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;font:600 15px/1 var(--sans);font-stretch:75%}
 .stg a{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 16px;border:1px solid var(--rule);border-radius:var(--r-pill);color:var(--ink);text-decoration:none}
 .stg a[href]:hover{color:var(--acc);border-color:var(--acc)}
@@ -133,6 +134,7 @@ p.trailer{text-align:center;font:600 16px/1.4 var(--sans);font-stretch:75%;lette
 <h2><span class="en">Editorial principles</span><span class="es" lang="es">Criterios de esta edición</span></h2>
 %%EDITORIAL%%
 </section>
+<footer class="lic"><span class="en">Original text: public domain. Edition, annotations, explanations and figures: <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Code: MIT. <a href="https://github.com/miguelbzs/ricercata">Sources on GitHub</a>.</span><span class="es" lang="es">Texto original: dominio público. Edición, anotaciones, explicaciones y figuras: <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>. Código: MIT. <a href="https://github.com/miguelbzs/ricercata">Fuentes en GitHub</a>.</span></footer>
 </main>
 <dialog id="dlg" aria-labelledby="dlgT"><div class="dh"><b id="dlgT"></b><button type="button" aria-label="Close">×</button></div><div class="split"><div id="dL"></div><div id="dR"></div></div></dialog>
 <script>

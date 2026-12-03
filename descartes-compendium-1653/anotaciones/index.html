@@ -27,7 +27,8 @@ main{max-width:780px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 96
 h1,h2,nav,.ed h2{font-family:var(--sans);font-stretch:75%}
 header h1{font-weight:700;font-size:clamp(30px,4.6vw,42px);line-height:1.05;margin:0 0 12px;text-wrap:balance}
 header p{margin:0 0 8px;color:var(--mute);font-size:15px}
-header a,.ed a{color:var(--acc)}
+header a,.ed a,.lic a{color:var(--acc)}
+.lic{font-size:13.5px;color:var(--mute);margin-top:28px;padding-top:14px;border-top:1px solid var(--rule)}
 .stg{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;font:600 15px/1 var(--sans);font-stretch:75%}
 .stg a{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 16px;border:1px solid var(--rule);border-radius:var(--r-pill);color:var(--ink);text-decoration:none}
 .stg a[href]:hover{color:var(--acc);border-color:var(--acc)}
@@ -115,25 +116,29 @@ h3.tocb{text-align:center}h3.tocb span{font:italic 16px/1.4 var(--serif)}
 table.rat,table.sys{font-size:13.5px}table.rat th{font:600 12px/1.3 var(--sans);font-stretch:75%;text-align:left;vertical-align:bottom;border-bottom:1px solid var(--mute);padding:4px 10px 4px 0}table.rat td.span{vertical-align:middle;font-size:16px;text-align:center}
 p.trailer{text-align:center;font:600 16px/1.4 var(--sans);font-stretch:75%;letter-spacing:.1em;margin-top:2em}
 /* ---------- anotaciones ---------- */
-:root{--hl:color-mix(in srgb,var(--acc) 15%,transparent);--hl2:color-mix(in srgb,var(--acc) 28%,transparent);--pw:min(500px,40vw)}
+:root{--k-red:var(--acc);--k-blue:light-dark(#2b5a8c,#8bb1dc);--k-grey:light-dark(#857d76,#a29a93);--hl:color-mix(in srgb,var(--acc) 15%,transparent);--hl2:color-mix(in srgb,var(--acc) 28%,transparent);--pw:min(500px,40vw)}
 .hl{background:var(--hl);border-radius:var(--r-sm);padding:0 2px;color:var(--ink)}
 .ul{text-decoration:underline var(--acc) 1.5px;text-underline-offset:.22em;color:var(--ink)}
-.mk{text-decoration:underline var(--acc) 1.5px;text-underline-offset:.22em;text-decoration-skip-ink:auto;cursor:pointer}
-.mt{background:var(--hl);border-radius:var(--r-sm);box-decoration-break:clone;-webkit-box-decoration-break:clone;cursor:pointer}
+.k-definition,.k-axiom{--kc:var(--k-red)}.k-proposition,.k-relation{--kc:var(--k-blue)}.k-example{--kc:var(--k-grey)}
+.k-definition,.k-axiom,.k-proposition,.k-relation,.k-example{--kt:color-mix(in srgb,var(--kc) 15%,transparent);--kt2:color-mix(in srgb,var(--kc) 28%,transparent)}
+.kleg{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;padding:0;margin:8px 0 14px}.kleg li{display:flex;align-items:center;gap:6px}
+.kleg i{display:inline-block;width:22px;height:0;border-bottom:2px solid var(--kc)}
+.mk{text-decoration:underline var(--kc,var(--acc)) 1.5px;text-underline-offset:.22em;text-decoration-skip-ink:auto;cursor:pointer}
+.mt{background:var(--kt,var(--hl));border-radius:var(--r-sm);box-decoration-break:clone;-webkit-box-decoration-break:clone;cursor:pointer}
 .mk:hover,.mk.hov{text-decoration-thickness:2.5px}
-.mt:hover,.mt.hov{background:var(--hl2)}
-.mk.on{background:color-mix(in srgb,var(--acc) 9%,transparent);text-decoration-thickness:2.5px}
-.mt.on{background:var(--hl2);outline:1px solid color-mix(in srgb,var(--acc) 55%,transparent)}
-.fi.fmk,.fg.fmk{outline:1.5px solid var(--acc);outline-offset:3px;cursor:pointer}
-.bmk{box-shadow:-10px 0 0 -7px var(--acc);cursor:pointer;border-radius:var(--r-sm)}
-.bmk:hover,.bmk.hov,.bmk.on{background:var(--hl)}
-.fi.fmk.on,.fg.fmk.on{outline-width:2.5px;background:var(--hl)}
+.mt:hover,.mt.hov{background:var(--kt2,var(--hl2))}
+.mk.on{background:color-mix(in srgb,var(--kc,var(--acc)) 9%,transparent);text-decoration-thickness:2.5px}
+.mt.on{background:var(--kt2,var(--hl2));outline:1px solid color-mix(in srgb,var(--kc,var(--acc)) 55%,transparent)}
+.fi.fmk,.fg.fmk{outline:1.5px solid var(--kc,var(--acc));outline-offset:3px;cursor:pointer}
+.bmk{box-shadow:-10px 0 0 -7px var(--kc,var(--acc));cursor:pointer;border-radius:var(--r-sm)}
+.bmk:hover,.bmk.hov,.bmk.on{background:var(--kt,var(--hl))}
+.fi.fmk.on,.fg.fmk.on{outline-width:2.5px;background:var(--kt,var(--hl))}
 @keyframes flash{0%{box-shadow:0 0 0 6px var(--hl2)}100%{box-shadow:0 0 0 6px transparent}}
 .flash{animation:flash 1.4s ease-out}
 p[id].flashp,.p[id].flashp{animation:flash 1.4s ease-out;border-radius:var(--r-sm)}
 #tip{position:absolute;z-index:20;max-width:320px;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:var(--r-md);box-shadow:0 6px 24px rgb(0 0 0/.14);padding:10px 12px;font-size:14px;line-height:1.45;pointer-events:none}
 #tip b{display:block;font:700 15px/1.2 var(--sans);font-stretch:75%;margin:4px 0 3px}
-#tip .k{font:600 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+#tip .k{font:600 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--kc,var(--acc))}
 #tip .h{display:block;color:var(--mute);font-size:12.5px;margin-top:5px}
 /* panel */
 #pnl{position:fixed;z-index:10;top:0;right:0;bottom:0;width:var(--pw);background:var(--bg);border-left:1px solid var(--rule);box-shadow:-8px 0 30px rgb(0 0 0/.07);overflow:hidden;display:flex;flex-direction:column}
@@ -147,7 +152,7 @@ p[id].flashp,.p[id].flashp{animation:flash 1.4s ease-out;border-radius:var(--r-s
  body.pin main{padding-bottom:calc(min(72vh,640px) + 40px)}
 }
 .ph{display:flex;align-items:center;gap:8px;position:sticky;top:-16px;background:var(--bg);padding:12px 0 10px;margin-top:-12px;z-index:1}
-.ph .k{font:600 11.5px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--acc);border:1px solid var(--acc);border-radius:var(--r-pill);padding:4px 8px}
+.ph .k{font:600 11.5px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--kc,var(--acc));border:1px solid var(--kc,var(--acc));border-radius:var(--r-pill);padding:4px 8px}
 .ph a.pid{font:12px/1 var(--sans);color:var(--mute);text-decoration:none}
 .ph a.pid:hover{color:var(--acc)}
 .ph .sp{flex:1}
@@ -2383,13 +2388,18 @@ p[id].flashp,.p[id].flashp{animation:flash 1.4s ease-out;border-radius:var(--r-s
 <p>The text is the base text of this edition (see <a href="../texto/#edition">its editorial principles</a>), unchanged; paragraph identifiers are the same. Only substantive occurrences are marked, not every mention of a term.</p>
 <p>The explanation in each panel is the Descartes section of the concept’s entry (<code>conceptos/&lt;id&gt;.json</code> in the repository), so that the annotation and the future concept page say the same thing. Explanations follow the text closely and rely, for interpretation, on published studies, cited at the end of each panel. Figures in the panels are new drawings made to explain the concept, not reproductions of the original figures.</p>
 <p>Concept identifiers are in present-day English; each panel also gives the term used by the 1653 translation and the Latin original.</p>
+<p>Colours mark the kind of passage:</p>
+<ul class="kleg"><li class="k-definition"><i></i>definitions and axioms</li><li class="k-proposition"><i></i>propositions and relations</li><li class="k-example"><i></i>examples</li></ul>
 </div>
 <div class="es" lang="es">
 <p>El texto es el texto base de esta edición (véanse <a href="../texto/#edition">sus criterios</a>), sin cambios; los identificadores de párrafo son los mismos. Solo se marcan las apariciones sustantivas, no cada mención de un término.</p>
 <p>La explicación de cada panel es la sección de Descartes de la ficha del concepto (<code>conceptos/&lt;id&gt;.json</code> en el repositorio), de modo que la anotación y la futura página del concepto dicen lo mismo. Las explicaciones siguen de cerca el texto y se apoyan, para la interpretación, en estudios publicados, citados al final de cada panel. Las figuras de los paneles son dibujos nuevos hechos para explicar el concepto, no reproducciones de las figuras originales.</p>
 <p>Los identificadores de los conceptos están en inglés actual; cada panel da también el término de la traducción de 1653 y el del original latino.</p>
+<p>Los colores indican el tipo de pasaje:</p>
+<ul class="kleg"><li class="k-definition"><i></i>definiciones y axiomas</li><li class="k-proposition"><i></i>proposiciones y relaciones</li><li class="k-example"><i></i>ejemplos</li></ul>
 </div>
 </section>
+<footer class="lic"><span class="en">Original text: public domain. Edition, annotations, explanations and figures: <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Code: MIT. <a href="https://github.com/miguelbzs/ricercata">Sources on GitHub</a>.</span><span class="es" lang="es">Texto original: dominio público. Edición, anotaciones, explicaciones y figuras: <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>. Código: MIT. <a href="https://github.com/miguelbzs/ricercata">Fuentes en GitHub</a>.</span></footer>
 </main>
 <dialog id="dlg" aria-labelledby="dlgT"><div class="dh"><b id="dlgT"></b><button type="button" aria-label="Close">×</button></div><div class="split"><div id="dL"></div><div id="dR"></div></div></dialog>
 <script>
@@ -2459,12 +2469,13 @@ function wrap(root,a,b,cls,mi){
 const marks=A.marks;
 marks.forEach((m,i)=>{
  const p=document.getElementById(m.para);if(!p)return;
- if(m.block){p.classList.add('bmk');p.dataset.m=i;p.tabIndex=0;p.setAttribute('role','button');m.el=[p];return}
+ if(m.block){p.classList.add('bmk','k-'+m.kind);p.dataset.m=i;p.tabIndex=0;p.setAttribute('role','button');m.el=[p];return}
  const a=find(p,m.quote,m.occ||1);if(a<0){console.warn('cita no encontrada',m);return}
  const b=a+m.quote.length;
- m.el=m.style==='term'?wrap(p,a,b,'mt',i):wrap(p,a,b,'mk',i);
- if(m.term&&m.style!=='term'){const t=a+m.quote.indexOf(m.term);m.el=m.el.concat(wrap(p,t,t+m.term.length,'mt',i))}
- (m.figs||[]).forEach(f=>{const e=document.getElementById('fig-'+f);if(e){e.classList.add('fmk');e.dataset.m=i;m.el.push(e)}});
+ const kc=' k-'+m.kind;
+ m.el=m.style==='term'?wrap(p,a,b,'mt'+kc,i):wrap(p,a,b,'mk'+kc,i);
+ if(m.term&&m.style!=='term'){const t=a+m.quote.indexOf(m.term);m.el=m.el.concat(wrap(p,t,t+m.term.length,'mt'+kc,i))}
+ (m.figs||[]).forEach(f=>{const e=document.getElementById('fig-'+f);if(e){e.classList.add('fmk','k-'+m.kind);e.dataset.m=i;m.el.push(e)}});
  if(m.el.length){const f=m.el.find(e=>!e.dataset.fig)||m.el[0];if(!f.dataset.fig){f.tabIndex=0;f.setAttribute('role','button')}}
 });
 // orden de lectura y paradas de cada concepto
@@ -2492,7 +2503,7 @@ function render(i,keep){
  const m=marks[i],c=A.concepts[m.concept],st=stops[m.concept],k=st.indexOf(i);
  const prev=k>0?st[k-1]:null,next=k<st.length-1?st[k+1]:null;
  const sc=pin.scrollTop;
- pin.innerHTML=`<div class="ph"><span class="k">${bi(...KIND[m.kind])}</span><a class="pid" href="#${m.para}" data-go="${i}">${m.para}</a><span class="sp"></span><button type="button" class="x" aria-label="Close">×</button></div>
+ pin.innerHTML=`<div class="ph"><span class="k k-${m.kind}">${bi(...KIND[m.kind])}</span><a class="pid" href="#${m.para}" data-go="${i}">${m.para}</a><span class="sp"></span><button type="button" class="x" aria-label="Close">×</button></div>
 <h2>${biO(c.label)}</h2>
 <p class="pterm">${bi('Descartes (1653 translation)','Descartes (traducción de 1653)')}: “${esc(c.term)}” · ${bi('Latin','latín')} <i>${esc(c.latin)}</i></p>
 <p class="pnote">${biO(m.note)}</p>
@@ -2548,7 +2559,7 @@ if(hover){
   const s=e.target.closest('[data-m]');if(!s){hideTip();return}
   const i=+s.dataset.m,m=marks[i],c=A.concepts[m.concept];
   document.querySelectorAll('.hov').forEach(x=>x.classList.remove('hov'));m.el.forEach(x=>x.classList.add('hov'));
-  tip.innerHTML=`<span class="k">${bi(...KIND[m.kind])}</span><b>${biO(c.label)}</b>${biO(m.note)}<span class="h">${bi('Click to open the explanation','Haz clic para abrir la explicación')}</span>`;
+  tip.innerHTML=`<span class="k k-${m.kind}">${bi(...KIND[m.kind])}</span><b>${biO(c.label)}</b>${biO(m.note)}<span class="h">${bi('Click to open the explanation','Haz clic para abrir la explicación')}</span>`;
   tip.hidden=false;
   const r=s.getBoundingClientRect(),tw=tip.offsetWidth,th=tip.offsetHeight;
   let x=Math.min(Math.max(8,r.left),document.documentElement.clientWidth-tw-8),y=r.bottom+8;

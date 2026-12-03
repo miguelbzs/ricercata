@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ricercata · an online music theory encyclopedia</title>
+<title>Ricercata</title>
+<meta name="description" content="Music theory from its sources: public-domain treatises, annotated and compared. · La teoría musical desde sus fuentes.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii02LjY2IC01Ljc2IDExMiAxMTIiPjxwYXRoIGZpbGw9IiM5ZTFiMjQiIGQ9Ik0zOCA3OS45NFYxMEg1NEM2My45NCAxMCA3MiAxOC4wNiA3MiAyOEM3MiAzNC44MiA2NS42NyA0MC43NiA1Ni4zNSA0My44MUM2NS41NiA0Ny4yIDcyIDU0Ljk2IDcyIDY0QzcyIDc0IDc1IDgwIDgwIDgyQzYyIDgyIDYwIDczIDYwIDY0QzYwIDU5IDU5LjUgNTMuNyA1NS45IDUwLjFDNTMuMjcgNDcuNDcgNDkuNzEgNDYgNDYgNDZINDJWNzkuOTRaTTQyIDE0VjQySDQ2QzUzLjczIDQyIDYwIDM1LjczIDYwIDI4QzYwIDIwLjI3IDUzLjczIDE0IDQ2IDE0Wk00MS43MiA3OC4yMUM0My4xMiA4Mi40IDM5LjE2IDg3LjQ5IDMyLjg3IDg5LjU5QzI2LjU4IDkxLjY5IDIwLjM1IDg5Ljk5IDE4Ljk1IDg1Ljc5QzE3LjU2IDgxLjYgMjEuNTIgNzYuNTEgMjcuODEgNzQuNDFDMzQuMSA3Mi4zMSA0MC4zMyA3NC4wMSA0MS43MiA3OC4yMVoiLz48L3N2Zz4=">
 <link rel="icon" type="image/png" sizes="32x32" href="logo/icono-32.png">
 <link rel="apple-touch-icon" href="logo/icono-180.png">
@@ -40,26 +41,46 @@ h2{font-size:15px;font-weight:600;color:var(--mute);margin:40px 0 12px}
 .st li{border:1px solid var(--rule);border-radius:var(--r-pill);padding:3px 12px}
 .st li.ok{border-color:var(--acc);color:var(--acc)}
 .st a{color:inherit}
-.find{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:flex-end;margin:0 0 6px}
-.find label{display:flex;flex-direction:column;gap:4px;font:600 13px/1.2 var(--sans);font-stretch:75%;color:var(--mute)}
-.find input,.find select{font:16px/1.2 "Noto Serif",Georgia,serif;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:var(--r-pill);padding:9px 10px;min-height:44px}
-.find input:focus,.find select:focus{outline:2px solid var(--acc);outline-offset:1px}
-.find .q{flex:1 1 240px}.find .q input{width:100%}
-.find .yr input{width:6.5em}
-.find button{font:600 14px/1 var(--sans);font-stretch:75%;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--r-pill);background:none;color:var(--mute);cursor:pointer}
-.find button:hover{color:var(--ink);border-color:var(--ink)}
+.find{margin:0 0 6px}
+.find input{width:100%;font:17px/1.2 "Noto Serif",Georgia,serif;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:var(--r-pill);padding:12px 20px;min-height:50px}
+.find input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .count{font-size:14px;color:var(--mute);margin:8px 0 0}
 .none{padding:22px 0;color:var(--mute);border-top:1px solid var(--rule)}
-footer{margin-top:48px;font-size:14px;color:var(--mute)}
+footer{margin-top:48px;font-size:14px;color:var(--mute)}footer p{margin:0 0 6px}
 footer a{color:var(--acc)}
 @media(max-width:640px){.flow{grid-template-columns:1fr 1fr}.book{grid-template-columns:minmax(0,1fr) 84px;gap:16px}}
+.hits{list-style:none;margin:6px 0 10px;padding:0}
+.hits li{border-top:1px solid var(--rule)}
+.hits a{display:block;padding:12px 2px;color:inherit;text-decoration:none}
+.hits a:hover .hn{color:var(--acc)}
+.hn{font:700 19px/1.2 var(--sans);font-stretch:75%}
+.hm{font:600 13.5px/1.3 var(--sans);font-stretch:75%;color:var(--mute);margin-top:2px}
+.hs{font-size:14.5px;color:var(--mute);margin-top:4px;line-height:1.5}
+.hs mark,.hn mark{background:color-mix(in srgb,var(--acc) 18%,transparent);color:inherit;border-radius:var(--r-sm);padding:0 1px}
+.sh{font:600 13px/1 var(--sans);font-stretch:75%;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin:22px 0 4px}
+/* portada: degradado carmesí muy ligero, con grano y movimiento lento de viento */
+body{position:relative}
+.aura{position:absolute;inset:0 0 auto 0;height:min(680px,92vh);overflow:hidden;z-index:-1;pointer-events:none;
+ -webkit-mask-image:linear-gradient(#000 35%,transparent 100%);mask-image:linear-gradient(#000 35%,transparent 100%)}
+.aura i{position:absolute;border-radius:50%;filter:blur(70px);will-change:transform;animation:wind 34s ease-in-out infinite alternate}
+.aura i:nth-child(1){width:62vw;height:42vw;max-width:760px;max-height:520px;left:-12vw;top:-14vw;background:light-dark(#d3767c,#6e1219);opacity:.34;animation-duration:38s}
+.aura i:nth-child(2){width:48vw;height:36vw;max-width:620px;max-height:460px;right:-10vw;top:-6vw;background:light-dark(#b3343c,#5a0f15);opacity:.24;animation-duration:31s;animation-delay:-12s}
+.aura i:nth-child(3){width:44vw;height:30vw;max-width:560px;max-height:380px;left:24vw;top:6vw;background:light-dark(#e7b3b6,#8a2a31);opacity:.38;animation-duration:44s;animation-delay:-20s}
+.aura i:nth-child(4){width:30vw;height:22vw;max-width:400px;max-height:300px;left:52vw;top:-4vw;background:light-dark(#9e1b24,#9e1b24);opacity:.14;animation-duration:27s;animation-delay:-6s}
+.aura::after{content:"";position:absolute;inset:0;opacity:.45;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.1 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@keyframes wind{0%{transform:translate3d(0,0,0) scale(1) rotate(0deg)}33%{transform:translate3d(4vw,1.5vw,0) scale(1.08) rotate(4deg)}66%{transform:translate3d(-2vw,3vw,0) scale(.96) rotate(-3deg)}100%{transform:translate3d(3vw,-1vw,0) scale(1.05) rotate(2deg)}}
+@media(prefers-color-scheme:dark){.aura::after{opacity:.16;mix-blend-mode:soft-light}}
+@media(prefers-reduced-motion:reduce){.aura i{animation:none}}
+.find input::-webkit-search-cancel-button{filter:grayscale(1);opacity:.6;cursor:pointer}
 </style>
 </head>
 <body>
+<div class="aura" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <main>
 <div class="top"><div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div></div>
 <h1 class="brandh"><svg class="logo" aria-hidden="true" viewBox="18.6 10 61.4 80.5" fill="currentColor"><path d="M38 79.94V10H54C63.94 10 72 18.06 72 28C72 34.82 65.67 40.76 56.35 43.81C65.56 47.2 72 54.96 72 64C72 74 75 80 80 82C62 82 60 73 60 64C60 59 59.5 53.7 55.9 50.1C53.27 47.47 49.71 46 46 46H42V79.94ZM42 14V42H46C53.73 42 60 35.73 60 28C60 20.27 53.73 14 46 14ZM41.72 78.21C43.12 82.4 39.16 87.49 32.87 89.59C26.58 91.69 20.35 89.99 18.95 85.79C17.56 81.6 21.52 76.51 27.81 74.41C34.1 72.31 40.33 74.01 41.72 78.21Z"/></svg><span>Ricercata</span></h1>
-<p class="sub"><span class="en">an online music theory encyclopedia</span><span class="es" lang="es">una enciclopedia de teoría musical en línea</span></p>
+<p class="sub"><span class="en">Music theory from its sources</span><span class="es" lang="es">La teoría musical desde sus fuentes</span></p>
 
 <h2><span class="en">Method</span><span class="es" lang="es">Método</span></h2>
 <ol class="flow">
@@ -69,19 +90,16 @@ footer a{color:var(--acc)}
 <li><b><span class="en">Exploration</span><span class="es" lang="es">Exploración</span></b><span class="en">One idea compared across different texts</span><span class="es" lang="es">Comparación de una misma idea tratada en diferentes textos</span></li>
 </ol>
 
-<h2><span class="en">Texts</span><span class="es" lang="es">Textos</span></h2>
+<h2><span class="en">Texts and concepts</span><span class="es" lang="es">Textos y conceptos</span></h2>
 <form class="find" role="search" onsubmit="return false">
-<label class="q"><span class="en">Author or title</span><span class="es" lang="es">Autor u obra</span><input id="fq" type="search" autocomplete="off" list="authors"></label>
-<datalist id="authors"></datalist>
-<label class="yr"><span class="en">From</span><span class="es" lang="es">Desde</span><input id="fy0" type="number" inputmode="numeric" min="0" max="2100" step="1" placeholder="1500"></label>
-<label class="yr"><span class="en">To</span><span class="es" lang="es">Hasta</span><input id="fy1" type="number" inputmode="numeric" min="0" max="2100" step="1" placeholder="1950"></label>
-<label class="by"><span class="en">Date</span><span class="es" lang="es">Fecha</span><select id="fby"><option value="written" data-en="written" data-es="de escritura">written</option><option value="edition" data-en="of the edition" data-es="de la edición">of the edition</option></select></label>
-<button type="button" id="freset"><span class="en">Clear</span><span class="es" lang="es">Borrar</span></button>
+<input id="fq" type="search" autocomplete="off" spellcheck="false" aria-label="Search texts and concepts" data-en="Search texts and concepts" data-es="Buscar textos y conceptos" placeholder="Search texts and concepts">
 </form>
 <p class="count" id="fcount" aria-live="polite"></p>
+<div id="concepts"></div>
 <div id="books"></div>
 
-<footer><span class="en">Sources and code on</span><span class="es" lang="es">Fuentes y código en</span> <a href="https://github.com/miguelbzs/ricercata">github.com/miguelbzs/ricercata</a>.</footer>
+<footer><p><span class="en">Original texts: public domain. Edition, annotations, explanations and figures: <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Code: MIT.</span><span class="es" lang="es">Textos originales: dominio público. Edición, anotaciones, explicaciones y figuras: <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>. Código: MIT.</span></p>
+<p><span class="en">Sources and code on</span><span class="es" lang="es">Fuentes y código en</span> <a href="https://github.com/miguelbzs/ricercata">github.com/miguelbzs/ricercata</a>.</p></footer>
 </main>
 <script>
 {
@@ -103,23 +121,45 @@ const card=b=>`<article class="book"><div>
 <h3><a href="${esc(b.dir)}/texto/">${esc(b.work)}</a></h3><p>${bi(b.meta)}</p>
 <ul class="st">${STAGES.map(([k,n,h])=>{const ok=b.stages[k];return `<li class="${ok?'ok':''}">${ok&&h?`<a href="${esc(b.dir)}/${esc(h)}">${bi(n)}</a>`:bi(n)}${ok&&typeof ok==='object'?` <small>(${bi(ok)})</small>`:''}</li>`}).join('')}</ul></div>
 <a class="cover" href="${esc(b.dir)}/texto/"><img src="${esc(b.dir)}/${esc(b.cover)}" alt="${esc(b.edition)}: title page" loading="lazy"></a></article>`;
-// buscador: autor u obra (sin tildes ni mayúsculas) y rango de años
-const fold=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+// buscador único: textos (autor, obra, edición, fechas) y conceptos (indice.json), sin tildes ni mayúsculas
+const fold=t=>String(t).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const $=id=>document.getElementById(id);
-$('authors').innerHTML=[...new Set(BOOKS.map(b=>b.author))].map(a=>`<option value="${esc(a)}">`).join('');
+let CONCEPTS=[];
+fetch('indice.json').then(r=>r.ok?r.json():{concepts:[]}).then(d=>{CONCEPTS=d.concepts||[];render()}).catch(()=>{});
+const lang=()=>document.documentElement.dataset.lang==='es'?'es':'en';
+function mark(t,words){t=String(t);const f=fold(t),R=[];
+  for(const w of words){let i=f.indexOf(w);while(w&&i>=0){R.push([i,i+w.length]);i=f.indexOf(w,i+w.length)}}
+  R.sort((x,y)=>x[0]-y[0]);let out='',p=0;
+  for(const [x,y] of R){if(x<p)continue;out+=esc(t.slice(p,x))+'<mark>'+esc(t.slice(x,y))+'</mark>';p=y}
+  return out+esc(t.slice(p))}
+function snippet(t,words){const f=fold(t);let i=-1;for(const w of words){i=f.indexOf(w);if(i>=0)break}
+  if(i<0)return '';const a=Math.max(0,t.lastIndexOf(' ',Math.max(0,i-70))),b=Math.min(t.length,t.indexOf(' ',i+110)<0?t.length:t.indexOf(' ',i+110));
+  return (a>0?'… ':'')+mark(t.slice(a,b).trim(),words)+(b<t.length?' …':'')}
 function render(){
- const q=fold($('fq').value.trim()),y0=parseInt($('fy0').value,10),y1=parseInt($('fy1').value,10),by=$('fby').value;
- const lo=isNaN(y0)?-Infinity:y0,hi=isNaN(y1)?Infinity:y1;
- const list=BOOKS.filter(b=>{const y=by==='edition'?b.edition_year:b.written;
-  return (!q||fold(b.author+' '+b.work+' '+b.edition).includes(q))&&y>=Math.min(lo,hi)&&y<=Math.max(lo,hi)});
- $('books').innerHTML=list.length?list.map(card).join(''):`<p class="none">${bi({en:'No texts match this search.',es:'Ningún texto coincide con la búsqueda.'})}</p>`;
- const n=list.length,t=BOOKS.length;
- $('fcount').innerHTML=n===t?bi({en:`${t} text${t>1?'s':''}`,es:`${t} texto${t>1?'s':''}`}):bi({en:`${n} of ${t} texts`,es:`${n} de ${t} textos`});
+ const q=fold($('fq').value.trim()),words=q.split(/\s+/).filter(Boolean),L=lang();
+ const all=hay=>words.every(w=>hay.includes(w));
+ const books=BOOKS.filter(b=>!words.length||all(fold([b.author,b.work,b.edition,b.meta.en,b.meta.es,b.written,b.edition_year].join(' '))));
+ let hits=[];
+ if(words.length){
+  hits=CONCEPTS.map(c=>{const head=fold([c.id.replace(/-/g,' '),c.label.en,c.label.es,c.term,c.latin].join(' '));
+    const body=fold(c.text.en+' '+c.text.es),meta=fold(c.author+' '+c.work);
+    if(!all(head+' '+body+' '+meta))return null;
+    return {c,score:(all(head)?2:0)+(words.some(w=>head.includes(w))?1:0)}}).filter(Boolean)
+   .sort((x,y)=>y.score-x.score||x.c.label[L].localeCompare(y.c.label[L]));
+ }
+ $('concepts').innerHTML=hits.length?`<p class="sh">${bi({en:'Concepts',es:'Conceptos'})}</p><ul class="hits">${hits.map(({c})=>{
+   const lab=c.label[L],tx=c.text[L],head=fold(lab+' '+c.term+' '+c.latin);
+   const sn=words.some(w=>head.includes(w))?'':snippet(tx,words);
+   return `<li><a href="${esc(c.url)}"><div class="hn">${mark(lab,words)}</div><div class="hm">${esc(c.author)} · ${esc(c.work)} · “${mark(c.term,words)}”${c.latin?` · <i>${mark(c.latin,words)}</i>`:''}</div>${sn?`<div class="hs">${sn}</div>`:''}</a></li>`}).join('')}</ul>`:'';
+ $('books').innerHTML=(words.length&&books.length?`<p class="sh">${bi({en:'Texts',es:'Textos'})}</p>`:'')+(books.length?books.map(card).join(''):'');
+ const nb=books.length,nc=hits.length,t=BOOKS.length;
+ $('fcount').innerHTML=!words.length?bi({en:`${t} text${t>1?'s':''}`,es:`${t} texto${t>1?'s':''}`})
+  :(nb+nc?bi({en:`${nb} text${nb===1?'':'s'} · ${nc} concept${nc===1?'':'s'}`,es:`${nb} texto${nb===1?'':'s'} · ${nc} concepto${nc===1?'':'s'}`})
+  :bi({en:'Nothing matches this search.',es:'Nada coincide con la búsqueda.'}));
 }
-['fq','fy0','fy1','fby'].forEach(id=>$(id).addEventListener('input',render));
-$('freset').addEventListener('click',()=>{['fq','fy0','fy1'].forEach(id=>$(id).value='');render()});
+$('fq').addEventListener('input',render);
 render();
-function setLang(l){document.documentElement.dataset.lang=l;document.querySelectorAll('#fby option').forEach(o=>o.textContent=o.dataset[l]);document.querySelectorAll('.lang button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.l===l)));try{localStorage.setItem('lang',l)}catch(e){}}
+function setLang(l){document.documentElement.dataset.lang=l;const q=document.getElementById('fq');q.placeholder=q.dataset[l];q.setAttribute('aria-label',q.dataset[l]);render();document.querySelectorAll('.lang button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.l===l)));try{localStorage.setItem('lang',l)}catch(e){}}
 let l0='en';try{l0=localStorage.getItem('lang')||'en'}catch(e){}setLang(l0);
 document.addEventListener('click',e=>{const x=e.target.closest('.lang button');if(x)setLang(x.dataset.l)});
 }

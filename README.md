@@ -1,6 +1,6 @@
 # Ricercata
 
-*An online music theory encyclopedia* · *Una enciclopedia de teoría musical en línea*. El nombre es un homenaje a la *Musica ricercata* de Ligeti: música buscada.
+*Music theory from its sources* · *La teoría musical desde sus fuentes*. El nombre es un homenaje a la *Musica ricercata* de Ligeti: música buscada.
 
 Web: https://miguelbzs.github.io/ricercata/ (GitHub Pages desde `main`, raíz).
 
@@ -48,3 +48,10 @@ index.html          portada del sitio
 - Tipografía: Noto Serif (texto) y Noto Sans condensada (títulos); fondo `#F2F0EF`, acento carmín `#9e1b24`.
 - Anotaciones: el resaltado carmín claro nombra un concepto central; el subrayado carmín marca lo que lo define, explica o relaciona. Cada marca lleva su clase (definición, axioma, proposición, relación, ejemplo). Solo se marcan las apariciones sustantivas.
 - La explicación del panel de anotaciones es la sección del autor en `conceptos/<id>.json`: la misma que mostrará la página del concepto. Se apoya en estudios especializados, citados al final de cada explicación (claves de `bibliografia.json`), nunca en fuentes sin autor.
+
+- Buscador de la portada: busca en textos (autor, obra, edición, fechas) y en conceptos (nombre, término del autor, término latino y explicación). Tras cambiar conceptos o anotaciones, regenerar el índice con `python3 tools/build_indice.py` (escribe `indice.json`).
+- Paleta de las anotaciones: rojo para definiciones y axiomas, azul para proposiciones y relaciones, gris para ejemplos.
+
+## Licencia
+
+Textos originales: dominio público. Contenido propio (edición, anotaciones, explicaciones, figuras, logo): [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Código: MIT. Detalles en `LICENSE.md`.

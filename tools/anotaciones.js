@@ -29,12 +29,13 @@ function wrap(root,a,b,cls,mi){
 const marks=A.marks;
 marks.forEach((m,i)=>{
  const p=document.getElementById(m.para);if(!p)return;
- if(m.block){p.classList.add('bmk');p.dataset.m=i;p.tabIndex=0;p.setAttribute('role','button');m.el=[p];return}
+ if(m.block){p.classList.add('bmk','k-'+m.kind);p.dataset.m=i;p.tabIndex=0;p.setAttribute('role','button');m.el=[p];return}
  const a=find(p,m.quote,m.occ||1);if(a<0){console.warn('cita no encontrada',m);return}
  const b=a+m.quote.length;
- m.el=m.style==='term'?wrap(p,a,b,'mt',i):wrap(p,a,b,'mk',i);
- if(m.term&&m.style!=='term'){const t=a+m.quote.indexOf(m.term);m.el=m.el.concat(wrap(p,t,t+m.term.length,'mt',i))}
- (m.figs||[]).forEach(f=>{const e=document.getElementById('fig-'+f);if(e){e.classList.add('fmk');e.dataset.m=i;m.el.push(e)}});
+ const kc=' k-'+m.kind;
+ m.el=m.style==='term'?wrap(p,a,b,'mt'+kc,i):wrap(p,a,b,'mk'+kc,i);
+ if(m.term&&m.style!=='term'){const t=a+m.quote.indexOf(m.term);m.el=m.el.concat(wrap(p,t,t+m.term.length,'mt'+kc,i))}
+ (m.figs||[]).forEach(f=>{const e=document.getElementById('fig-'+f);if(e){e.classList.add('fmk','k-'+m.kind);e.dataset.m=i;m.el.push(e)}});
  if(m.el.length){const f=m.el.find(e=>!e.dataset.fig)||m.el[0];if(!f.dataset.fig){f.tabIndex=0;f.setAttribute('role','button')}}
 });
 // orden de lectura y paradas de cada concepto
@@ -62,7 +63,7 @@ function render(i,keep){
  const m=marks[i],c=A.concepts[m.concept],st=stops[m.concept],k=st.indexOf(i);
  const prev=k>0?st[k-1]:null,next=k<st.length-1?st[k+1]:null;
  const sc=pin.scrollTop;
- pin.innerHTML=`<div class="ph"><span class="k">${bi(...KIND[m.kind])}</span><a class="pid" href="#${m.para}" data-go="${i}">${m.para}</a><span class="sp"></span><button type="button" class="x" aria-label="Close">×</button></div>
+ pin.innerHTML=`<div class="ph"><span class="k k-${m.kind}">${bi(...KIND[m.kind])}</span><a class="pid" href="#${m.para}" data-go="${i}">${m.para}</a><span class="sp"></span><button type="button" class="x" aria-label="Close">×</button></div>
 <h2>${biO(c.label)}</h2>
 <p class="pterm">${bi('Descartes (1653 translation)','Descartes (traducción de 1653)')}: “${esc(c.term)}” · ${bi('Latin','latín')} <i>${esc(c.latin)}</i></p>
 <p class="pnote">${biO(m.note)}</p>
@@ -118,7 +119,7 @@ if(hover){
   const s=e.target.closest('[data-m]');if(!s){hideTip();return}
   const i=+s.dataset.m,m=marks[i],c=A.concepts[m.concept];
   document.querySelectorAll('.hov').forEach(x=>x.classList.remove('hov'));m.el.forEach(x=>x.classList.add('hov'));
-  tip.innerHTML=`<span class="k">${bi(...KIND[m.kind])}</span><b>${biO(c.label)}</b>${biO(m.note)}<span class="h">${bi('Click to open the explanation','Haz clic para abrir la explicación')}</span>`;
+  tip.innerHTML=`<span class="k k-${m.kind}">${bi(...KIND[m.kind])}</span><b>${biO(c.label)}</b>${biO(m.note)}<span class="h">${bi('Click to open the explanation','Haz clic para abrir la explicación')}</span>`;
   tip.hidden=false;
   const r=s.getBoundingClientRect(),tw=tip.offsetWidth,th=tip.offsetHeight;
   let x=Math.min(Math.max(8,r.left),document.documentElement.clientWidth-tw-8),y=r.bottom+8;
