@@ -1,8 +1,8 @@
 {
  "id": "pitch-circle",
  "label": {
-  "en": "The octave as a circle",
-  "es": "La octava como círculo"
+  "en": "Pitch circle",
+  "es": "Círculo de alturas"
  },
  "authors": {
   "descartes-compendium-1653": {

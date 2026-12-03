@@ -1,8 +1,8 @@
 {
  "id": "meter",
  "label": {
-  "en": "Meter (duple and triple measure)",
-  "es": "Compás (binario y ternario)"
+  "en": "Meter",
+  "es": "Compás"
  },
  "authors": {
   "descartes-compendium-1653": {

@@ -1,8 +1,8 @@
 {
  "id": "staff-notation",
  "label": {
-  "en": "Staff, clefs and string numbers",
-  "es": "Pentagrama, claves y números de cuerda"
+  "en": "Staff notation",
+  "es": "Notación en pentagrama"
  },
  "authors": {
   "descartes-compendium-1653": {

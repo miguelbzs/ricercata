@@ -1,8 +1,8 @@
 {
  "id": "whole-tone",
  "label": {
-  "en": "Whole tone (major and minor)",
-  "es": "Tono (mayor y menor)"
+  "en": "Whole tone",
+  "es": "Tono"
  },
  "authors": {
   "descartes-compendium-1653": {

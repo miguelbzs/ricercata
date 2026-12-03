@@ -1,8 +1,8 @@
 {
  "id": "semitone",
  "label": {
-  "en": "Semitone (major and minor)",
-  "es": "Semitono (mayor y menor)"
+  "en": "Semitone",
+  "es": "Semitono"
  },
  "authors": {
   "descartes-compendium-1653": {

@@ -1,8 +1,8 @@
 {
  "id": "five-limit",
  "label": {
-  "en": "The numbers 2, 3 and 5",
-  "es": "Los números 2, 3 y 5"
+  "en": "Five-limit",
+  "es": "Límite 5"
  },
  "authors": {
   "descartes-compendium-1653": {

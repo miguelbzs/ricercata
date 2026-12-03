@@ -46,6 +46,17 @@ h2{font-size:15px;font-weight:600;color:var(--mute);margin:40px 0 12px}
 .find input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .find{margin:40px 0 8px}
 h2 .n{font-weight:400;color:var(--mute);margin-left:4px}
+/* carrusel infinito del abecedario */
+.abc{display:flex;align-items:center;gap:6px;margin:6px 0 14px}
+.abn{flex:none;width:36px;height:36px;border-radius:var(--r-pill);border:1px solid var(--rule);background:none;color:var(--mute);cursor:pointer;display:grid;place-items:center}
+.abn:hover{color:var(--acc);border-color:var(--acc)}
+.abv{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);outline:none;position:relative}
+.abv::-webkit-scrollbar{display:none}
+.abv button{flex:none;width:48px;height:56px;scroll-snap-align:center;border:0;background:none;cursor:pointer;font:700 22px/1 var(--sans);font-stretch:75%;color:var(--ink);opacity:.75;transition:color .2s,opacity .2s,transform .2s}
+.abv button.empty{opacity:.22}
+.abv button.sel{color:var(--acc);opacity:1;transform:scale(1.45)}
+.abv:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:var(--r-md)}
+.abh{font:700 15px/1 var(--sans);font-stretch:75%;color:var(--mute);margin:0 0 8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:4px 0 8px;padding:0}
 .chips a{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--r-pill);color:var(--ink);text-decoration:none;font:15px/1.2 "Noto Serif",Georgia,serif}
 .chips a:hover{border-color:var(--acc);color:var(--acc)}
@@ -109,9 +120,11 @@ body{position:relative}
 <input id="fq" type="search" autocomplete="off" spellcheck="false" aria-label="Search texts and concepts" data-en="Search texts and concepts" data-es="Buscar textos y conceptos" placeholder="Search texts and concepts">
 </form>
 <section aria-labelledby="hT"><h2 id="hT"><span class="en">Texts</span><span class="es" lang="es">Textos</span> <span class="n" id="nT"></span></h2><div id="books"></div></section>
-<section aria-labelledby="hC"><h2 id="hC"><span class="en">Concepts</span><span class="es" lang="es">Conceptos</span> <span class="n" id="nC"></span></h2><div id="concepts"></div></section>
+<section aria-labelledby="hC"><h2 id="hC"><span class="en">Concepts</span><span class="es" lang="es">Conceptos</span> <span class="n" id="nC"></span></h2>
+<div class="abc" id="abc"><button type="button" class="abn" data-d="-1" aria-label="Previous letter"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3 5 8l5 5"/></svg></button><div class="abv" id="abv" tabindex="0" role="listbox" aria-label="Initial letter"></div><button type="button" class="abn" data-d="1" aria-label="Next letter"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l5 5-5 5"/></svg></button></div>
+<div id="concepts"></div></section>
 
-<footer><p><span class="en">Original texts: public domain. Edition, annotations, explanations and figures: <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Code: MIT.</span><span class="es" lang="es">Textos originales: dominio público. Edición, anotaciones, explicaciones y figuras: <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>. Código: MIT.</span></p>
+<footer><p><span class="en">Original texts: public domain. Edition, annotations, explanations and figures: <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</span><span class="es" lang="es">Textos originales: dominio público. Edición, anotaciones, explicaciones y figuras: <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>.</span></p>
 <p><span class="en">Sources and code on</span><span class="es" lang="es">Fuentes y código en</span> <a href="https://github.com/miguelbzs/ricercata">github.com/miguelbzs/ricercata</a>.</p></footer>
 </main>
 <script>
@@ -161,9 +174,9 @@ function render(){
    .sort((x,y)=>y.score-x.score||x.c.label[L].localeCompare(y.c.label[L]));
  }
  const none=bi({en:'Nothing matches this search.',es:'Nada coincide con la búsqueda.'});
+ $('abc').hidden=!!words.length;
  if(!words.length){
-  const cs=[...CONCEPTS].sort((x,y)=>x.label[L].localeCompare(y.label[L],L));
-  $('concepts').innerHTML=cs.length?`<ul class="chips">${cs.map(c=>`<li><a href="${esc(c.url)}" title="${esc(c.author)} · ${esc(c.work)}">${esc(c.label[L])}</a></li>`).join('')}</ul>`:'';
+  drawLetters();
  }else{
   $('concepts').innerHTML=hits.length?`<ul class="hits">${hits.map(({c})=>{
    const lab=c.label[L],tx=c.text[L],head=fold(lab+' '+c.term+' '+c.latin);
@@ -175,6 +188,45 @@ function render(){
  $('nC').textContent=words.length?`${hits.length} / ${CONCEPTS.length}`:(CONCEPTS.length||'');
 }
 $('fq').addEventListener('input',render);
+// carrusel infinito: tres copias del abecedario; al pararse, la letra del centro queda elegida
+const ABC='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+const abv=$('abv');let cur=null,built='',tmr=null;
+const initial=c=>fold(c.label[lang()]).charAt(0).toUpperCase();
+function drawLetters(){
+ const L=lang(),has=new Set(CONCEPTS.map(initial));
+ const key=L+CONCEPTS.length;
+ if(built!==key){
+  abv.innerHTML=[0,1,2].map(k=>ABC.map(x=>`<button type="button" role="option" data-l="${x}" tabindex="-1"${has.has(x)?'':' class="empty"'}>${x}</button>`).join('')).join('');
+  built=key;
+  if(!cur||!has.has(cur))cur=ABC.find(x=>has.has(x))||'A';
+  requestAnimationFrame(()=>{center(1,false);mark()});
+ }
+ showLetter();
+}
+function btn(copy,l){return abv.children[copy*ABC.length+ABC.indexOf(l)]}
+function center(copy,smooth){const b=btn(copy,cur);if(!b)return;abv.scrollTo({left:b.offsetLeft-abv.clientWidth/2+b.offsetWidth/2,behavior:smooth?'smooth':'auto'})}
+function mark(){[...abv.children].forEach(b=>{const on=b.dataset.l===cur;b.classList.toggle('sel',on);b.setAttribute('aria-selected',on)})}
+function showLetter(){
+ const L=lang(),cs=CONCEPTS.filter(c=>initial(c)===cur).sort((x,y)=>x.label[L].localeCompare(y.label[L],L));
+ $('concepts').innerHTML=cs.length?`<ul class="chips">${cs.map(c=>`<li><a href="${esc(c.url)}" title="${esc(c.author)} · ${esc(c.work)}">${esc(c.label[L])}</a></li>`).join('')}</ul>`
+  :`<p class="none">${bi({en:`No concepts with ${cur} yet.`,es:`Aún no hay conceptos con la ${cur}.`})}</p>`;
+}
+function settle(){
+ // letra más cercana al centro; si está en la primera o la última copia, salta a la del medio sin animación
+ const mid=abv.scrollLeft+abv.clientWidth/2;let best=null,dist=1e9;
+ for(const b of abv.children){const d=Math.abs(b.offsetLeft+b.offsetWidth/2-mid);if(d<dist){dist=d;best=b}}
+ if(!best)return;const i=[...abv.children].indexOf(best),copy=Math.floor(i/ABC.length);
+ if(best.dataset.l!==cur){cur=best.dataset.l;mark();showLetter()}
+ if(copy!==1)center(1,false);
+}
+abv.addEventListener('scroll',()=>{clearTimeout(tmr);tmr=setTimeout(settle,140)},{passive:true});
+abv.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=[...abv.children].indexOf(b);
+ cur=b.dataset.l;mark();showLetter();center(Math.floor(i/ABC.length),true)});
+function step(d){const i=(ABC.indexOf(cur)+d+ABC.length)%ABC.length,copyNow=Math.floor([...abv.children].indexOf(btn(1,cur))/ABC.length);
+ const wrap=(d>0&&i===0)?2:(d<0&&i===ABC.length-1)?0:1;cur=ABC[i];mark();showLetter();center(wrap,true)}
+document.querySelectorAll('.abn').forEach(b=>b.addEventListener('click',()=>step(+b.dataset.d)));
+abv.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+addEventListener('resize',()=>{if(!$('abc').hidden)center(1,false)});
 const aura=document.querySelector('.aura');
 function auraH(){const r=$('fq').getBoundingClientRect();aura.style.setProperty('--aura-h',Math.round(r.bottom+scrollY+70)+'px')}
 auraH();addEventListener('resize',auraH);document.fonts&&document.fonts.ready.then(auraH);

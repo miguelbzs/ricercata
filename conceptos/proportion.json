@@ -1,8 +1,8 @@
 {
  "id": "proportion",
  "label": {
-  "en": "Proportion (arithmetical, not geometrical)",
-  "es": "Proporción (aritmética, no geométrica)"
+  "en": "Proportion",
+  "es": "Proporción"
  },
  "authors": {
   "descartes-compendium-1653": {
