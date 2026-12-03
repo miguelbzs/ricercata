@@ -57,7 +57,7 @@ figs = {}
 for f in sorted(figs_needed):
     s = open(f"{ROOT}/conceptos/figuras/fig-{f}.svg").read()
     figs[f] = s.replace("#9e1b24", "var(--acc)")
-data = {"marks": ann["marks"], "concepts": concepts, "bib": bib, "figs": figs}
+data = {"book": bid, "scope": ann["scope"], "marks": ann["marks"], "concepts": concepts, "bib": bib, "figs": figs}
 js_data = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
 # ---------------------------------------------------------------- página
@@ -93,6 +93,7 @@ out = re.sub(r'<section class="ed" id="edition">.*?</section>', lambda m: ED, ou
 
 CSS = open(os.path.join(ROOT, "tools", "anotaciones.css")).read()
 JS = open(os.path.join(ROOT, "tools", "anotaciones.js")).read()
+JS = JS.replace("%%EDITOR%%", open(os.path.join(ROOT, "tools", "editor.js")).read())
 out = out.replace("</style>", CSS + "\n</style>", 1)
 PANEL = ('<aside id="pnl" aria-label="Concept" hidden><div class="pg" aria-hidden="true"></div><div id="pnlIn"></div></aside>'
          '<div id="tip" role="tooltip" hidden></div>')

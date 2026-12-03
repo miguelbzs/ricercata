@@ -55,3 +55,12 @@ index.html          portada del sitio
 ## Licencia
 
 Textos originales: dominio público. Contenido propio (edición, anotaciones, explicaciones, figuras, logo): [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Código: MIT. Detalles en `LICENSE.md`.
+
+## Modo edición
+
+Abre la página de anotaciones de un texto con `?editar` (p. ej. `…/descartes-compendium-1653/anotaciones/?editar`):
+
+- Selecciona un pasaje y pulsa **+ Marcar pasaje**; haz clic en una marca para cambiar su tipo, estilo (subrayado o resaltado), concepto, palabra resaltada y notas, o para borrarla.
+- En el panel, la explicación del concepto se edita directamente (párrafos con borde discontinuo); también el nombre, el término del autor y el latín. Se pueden crear conceptos nuevos desde el desplegable.
+- El trabajo se guarda como borrador en el navegador. **Descargar cambios** baja `anotaciones.json` y las fichas `conceptos/<id>.json` modificadas: súbelas a GitHub (*Add file → Upload files*) en esas carpetas.
+- Al subirlas, la acción `Reconstruir anotaciones` (`.github/workflows/reconstruir.yml`) regenera las páginas de anotaciones y el índice de búsqueda.

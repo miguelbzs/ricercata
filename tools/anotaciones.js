@@ -26,32 +26,42 @@ function wrap(root,a,b,cls,mi){
  }
  return spans;
 }
+const EDIT=new URLSearchParams(location.search).has('editar');
+const DKEY='ricercata-borrador-'+A.book;
+// modo edición: recuperar un borrador guardado antes de aplicar las marcas
+if(EDIT){try{if(sessionStorage.getItem('restaurar')===A.book){const d=JSON.parse(localStorage.getItem(DKEY));if(d){A.marks=d.marks;Object.assign(A.concepts,d.concepts);A.restored=Object.keys(d.concepts)}sessionStorage.removeItem('restaurar')}}catch(e){}}
 const marks=A.marks;
-marks.forEach((m,i)=>{
+function applyMark(i){
+ const m=marks[i];if(m.deleted)return;
  const p=document.getElementById(m.para);if(!p)return;
  if(m.block){p.classList.add('bmk','k-'+m.kind);p.dataset.m=i;p.tabIndex=0;p.setAttribute('role','button');m.el=[p];return}
- const a=find(p,m.quote,m.occ||1);if(a<0){console.warn('cita no encontrada',m);return}
+ const a=find(p,m.quote,m.occ||1);if(a<0){console.warn('cita no encontrada',m);m.el=[];return}
  const b=a+m.quote.length;
  const kc=' k-'+m.kind;
  m.el=m.style==='term'?wrap(p,a,b,'mt'+kc,i):wrap(p,a,b,'mk'+kc,i);
  if(m.term&&m.style!=='term'){const t=a+m.quote.indexOf(m.term);m.el=m.el.concat(wrap(p,t,t+m.term.length,'mt'+kc,i))}
  (m.figs||[]).forEach(f=>{const e=document.getElementById('fig-'+f);if(e){e.classList.add('fmk','k-'+m.kind);e.dataset.m=i;m.el.push(e)}});
  if(m.el.length){const f=m.el.find(e=>!e.dataset.fig)||m.el[0];if(!f.dataset.fig){f.tabIndex=0;f.setAttribute('role','button')}}
-});
+}
+marks.forEach((m,i)=>applyMark(i));
 // orden de lectura y paradas de cada concepto
-const all=[...document.querySelectorAll('[data-m]')];
-const first={};all.forEach((e,k)=>{const i=+e.dataset.m;if(!(i in first))first[i]=k});
-const order=Object.keys(first).map(Number).sort((x,y)=>first[x]-first[y]);
-const stops={};order.forEach(i=>{const c=marks[i].concept;(stops[c]=stops[c]||[]).push(i)});
+let stops={};
+function recompute(){
+ const all=[...document.querySelectorAll('[data-m]')];
+ const first={};all.forEach((e,k)=>{const i=+e.dataset.m;if(!(i in first)&&!marks[i].deleted)first[i]=k});
+ const order=Object.keys(first).map(Number).sort((x,y)=>first[x]-first[y]);
+ stops={};order.forEach(i=>{const c=marks[i].concept;(stops[c]=stops[c]||[]).push(i)});
+}
+recompute();
 const pnl=document.getElementById('pnl'),pin=document.getElementById('pnlIn'),tip=document.getElementById('tip');
 let cur=null;
 const chap=pid=>{const m=/^ch-(\d+)/.exec(pid);return m?['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII'][+m[1]]:''};
 function figHTML(id){return A.figs[id]||''}
 function body(c){
- return c.body.map(b=>{
+ return c.body.map((b,k)=>{
   if(b.fig)return `<figure>${figHTML(b.fig)}<figcaption>${biO(b.cap)}</figcaption></figure>`;
   if(b.table)return `<table>${b.table.map(r=>`<tr>${r.map(x=>`<td>${biO(x)}</td>`).join('')}</tr>`).join('')}</table>`;
-  return `<p class="en">${b.en}</p><p class="es" lang="es">${b.es}</p>`;
+  return `<p class="en" data-b="${k}" data-l="en">${b.en}</p><p class="es" lang="es" data-b="${k}" data-l="es">${b.es}</p>`;
  }).join('');
 }
 function refs(c){
@@ -66,12 +76,13 @@ function render(i,keep){
  pin.innerHTML=`<div class="ph"><span class="k k-${m.kind}">${bi(...KIND[m.kind])}</span><a class="pid" href="#${m.para}" data-go="${i}">${m.para}</a><span class="sp"></span><button type="button" class="x" aria-label="Close">×</button></div>
 <h2>${biO(c.label)}</h2>
 <p class="pterm">${bi('Descartes (1653 translation)','Descartes (traducción de 1653)')}: “${esc(c.term)}” · ${bi('Latin','latín')} <i>${esc(c.latin)}</i></p>
-<p class="pnote">${biO(m.note)}</p>
+${EDIT?editBox(i):''}<p class="pnote">${biO(m.note)}</p>
 <div class="pn"><button type="button" data-go="${prev??''}" ${prev===null?'disabled':''} aria-label="Previous passage">←</button><span class="c"><b>${k+1} / ${st.length}</b>${next!==null?bi('next: '+stopLabel(next),'siguiente: '+stopLabel(next)):bi('last passage','último pasaje')}</span><button type="button" data-go="${next??''}" ${next===null?'disabled':''} aria-label="Next passage">→</button></div>
 ${m.figs?`<div class="pfig">${m.figs.map(f=>`<button type="button" data-fig-open="${f}">${bi('Open fig. '+f,'Abrir fig. '+f)}</button>`).join('')}</div>`:''}
 <div class="pb">${body(c)}</div>
 <div class="prel"><span>${bi('Related','Relacionados')}</span>${(c.related||[]).filter(r=>stops[r]).map(r=>`<button type="button" data-go="${stops[r][0]}">${biO(A.concepts[r].label)}</button>`).join('')}</div>
 ${refs(c)}`;
+ if(EDIT)editable(c);
  if(keep)pin.scrollTop=sc;else pin.scrollTop=0;
 }
 function setOn(i){
@@ -87,14 +98,15 @@ function open(i,{scroll=true}={}){
  const same=cur!==null&&marks[cur].concept===marks[i].concept;
  cur=i;render(i,same);pnl.hidden=false;document.body.classList.add('pin');setOn(i);
  if(scroll)reveal(i);
- try{history.replaceState(null,'',`?c=${marks[i].concept}&s=${stops[marks[i].concept].indexOf(i)+1}`+location.hash)}catch(e){}
+ try{history.replaceState(null,'',`?${EDIT?'editar&':''}c=${marks[i].concept}&s=${stops[marks[i].concept].indexOf(i)+1}`+location.hash)}catch(e){}
 }
 function close(){pnl.hidden=true;document.body.classList.remove('pin');setOn(null);const r=cur!==null&&marks[cur].el[0];cur=null;
- try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){};if(r&&r.focus)r.focus({preventScroll:true})}
+ try{history.replaceState(null,'',location.pathname+(EDIT?'?editar':'')+location.hash)}catch(e){};if(r&&r.focus)r.focus({preventScroll:true})}
 let bypass=false;
 document.addEventListener('click',e=>{
  if(bypass){bypass=false;return}
  const inP=e.target.closest('#pnl');
+ if(EDIT&&e.target.closest('[contenteditable],.edbox,.edbar,.edadd'))return;
  if(inP){
   const g=e.target.closest('[data-go]');if(g&&g.dataset.go!==''){e.preventDefault();open(+g.dataset.go);return}
   if(e.target.closest('.x')){close();return}
@@ -103,6 +115,7 @@ document.addEventListener('click',e=>{
   return;
  }
  if(e.target.closest('dialog'))return;
+ if(EDIT&&!getSelection().isCollapsed)return;
  const s=e.target.closest('[data-m]');
  if(s){e.preventDefault();e.stopPropagation();hideTip();open(+s.dataset.m,{scroll:false});return}
 },true);
@@ -134,4 +147,7 @@ if(hover){
  pnl.addEventListener('touchend',e=>{if(y0!==null&&e.changedTouches[0].clientY-y0>90&&innerWidth<1000)close();y0=null},{passive:true});}
 // enlace profundo ?c=concepto&s=n
 {const q=new URLSearchParams(location.search),c=q.get('c');if(c&&stops[c]){const n=Math.max(1,Math.min(stops[c].length,+q.get('s')||1));setTimeout(()=>open(stops[c][n-1]),60)}}
+if(EDIT){
+%%EDITOR%%
+}
 }

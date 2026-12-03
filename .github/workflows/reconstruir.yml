@@ -1,0 +1,40 @@
+# Reconstruye las páginas de anotaciones y el índice de búsqueda cuando se suben
+# anotaciones.json o fichas de conceptos (por ejemplo, desde el modo edición).
+name: Reconstruir anotaciones
+on:
+  push:
+    branches: [main]
+    paths:
+      - "conceptos/**"
+      - "*/anotaciones/anotaciones.json"
+      - "bibliografia.json"
+      - "tools/anotaciones.*"
+      - "tools/editor.js"
+      - "tools/build_anotaciones.py"
+      - "tools/build_indice.py"
+      - "tools/figs_conceptos.py"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Figuras de conceptos, anotaciones e índice
+        run: |
+          python3 tools/figs_conceptos.py
+          for f in */anotaciones/anotaciones.json; do
+            python3 tools/build_anotaciones.py "$(dirname "$(dirname "$f")")"
+          done
+          python3 tools/build_indice.py
+      - name: Guardar los cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A conceptos/figuras */anotaciones/index.html indice.json
+          git diff --cached --quiet || git commit -m "Reconstrucción automática de anotaciones e índice"
+          git push
