@@ -69,6 +69,7 @@ p[id].flashp,.p[id].flashp{animation:flash 1.4s ease-out;border-radius:var(--r-s
 .prefs h3{font:700 14px/1 var(--sans);font-stretch:75%;margin:0 0 8px}
 .prefs ol{font-size:13.5px;line-height:1.5;color:var(--mute);padding-left:1.3em;margin:0}
 .prefs li{margin:0 0 6px}.prefs a{color:var(--acc);text-decoration:none}
+.prefs a.src{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;vertical-align:-6px;border-radius:var(--r-pill)}.prefs a.src:hover{background:var(--hl)}
 @media(max-width:600px){.pb figure{overflow-x:auto}.pb figure svg{min-width:460px}}
 
 /* ---------- modo edición (?editar) ---------- */

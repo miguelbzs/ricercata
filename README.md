@@ -7,7 +7,7 @@ Web: https://miguelbzs.github.io/ricercata/ (GitHub Pages desde `main`, raíz).
 ## Método
 
 1. **Texto base**: de dominio público, íntegro y original.
-2. **Anotación**: extracción de conceptos, axiomas, relaciones y ejemplos.
+2. **Anotación**: extracción de conceptos, relaciones y ejemplos.
 3. **Síntesis**: la información esencial del texto, ordenada.
 4. **Exploración**: comparación de una misma idea tratada en diferentes textos.
 

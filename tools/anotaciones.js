@@ -65,8 +65,10 @@ function body(c){
  }).join('');
 }
 function refs(c){
- return `<div class="prefs"><h3>${bi('Sources','Fuentes')}</h3><ol>${c.refs.map(r=>{const s=A.bib[r.src];if(!s)return '';
-  return `<li>${s.full}${r.loc?` — ${esc(r.loc)}`:''}${s.url?` <a href="${esc(s.url)}" target="_blank" rel="noopener">↗</a>`:''}</li>`}).join('')}</ol></div>`;
+ // solo fuentes con enlace; el enlace es un icono, no un carácter
+ const rs=c.refs.filter(r=>A.bib[r.src]&&A.bib[r.src].url);if(!rs.length)return '';
+ return `<div class="prefs"><h3>${bi('Sources','Fuentes')}</h3><ol>${rs.map(r=>{const s=A.bib[r.src];
+  return `<li>${s.full}${r.loc?` — ${esc(r.loc)}`:''} <a class="src" href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="Open source" title="${esc(s.url)}"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2.5h4v4M13.5 2.5 7.5 8.5M11.5 9.5v3a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3"/></svg></a></li>`}).join('')}</ol></div>`;
 }
 function stopLabel(i){const m=marks[i];return `ch. ${chap(m.para)} · ${m.para}`}
 function render(i,keep){
