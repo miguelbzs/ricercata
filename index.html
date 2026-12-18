@@ -21,6 +21,7 @@ h1,h2,h3,.flow b,.lang button,.st{font-family:var(--sans);font-stretch:75%}
 :root{--r-sm:4px;--r-md:14px;--r-lg:18px;--r-pill:999px}
 :root:not([data-lang=es]) .es,:root[data-lang=es] .en{display:none}
 .top{display:flex;justify-content:flex-end;align-items:center;gap:8px;margin-bottom:18px}
+@media(max-width:640px){.top{margin-bottom:84px}}
 .snd{width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--rule);border-radius:var(--r-pill);color:var(--ink);cursor:pointer;padding:0}.snd .mute{display:none}.snd.off{color:var(--mute)}.snd.off .on{display:none}.snd.off .mute{display:inline}
 .lang{display:flex;gap:4px}.lang button{font-weight:600;font-size:13px;min-width:44px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--mute);border-radius:var(--r-pill);cursor:pointer}.lang button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
 .brandh{display:flex;align-items:flex-end;gap:.12em}.brandh .logo{height:1.32em;width:auto;color:var(--acc);flex:none;margin-bottom:-.06em}
@@ -234,7 +235,7 @@ document.addEventListener('click',e=>{const x=e.target.closest('.lang button');i
    cruza y las comba; al pasar de cierta curvatura, al levantar el dedo o al salir el puntero, se sueltan.
    Las cuerdas no se cruzan: a la izquierda se parten para dejar sitio al logo y al subtítulo, se juntan
    con una curva suave y a la derecha siguen equidistantes, como sobre un diapasón (solo vibra ese tramo).
-   En pantallas estrechas van todas muy juntas en una banda entre el subtítulo y las tarjetas.
+   En pantallas estrechas van todas muy juntas y horizontales entre los botones de idioma y el logo.
    Sonido: afinación temperada de doce semitonos, tres octavas desde La 110 Hz, la más grave abajo.
    Cada nota se sintetiza con Karplus-Strong (un modelo físico de cuerda pulsada: una línea de retardo
    del largo de un periodo que se va promediando), excitada con la forma de triángulo del punto pulsado,
@@ -354,15 +355,15 @@ function layout(){
   const bx=C?C.x1+28:-30, conv=Math.max(110,Math.min(260,W*0.18)), nut=bx+conv;
   const neck=nut<W-120;                         // en pantallas estrechas no cabe: las cuerdas siguen partidas
   const R0=H*0.10,R1=H*0.70,yR=yL.map((y,i)=>neck?R0+i*(R1-R0)/Math.max(1,N-1):y);
-  // pantallas estrechas: no cabe el diapasón; todas las cuerdas van muy juntas en una banda estrecha,
-  // casi horizontal, en el hueco libre entre el subtítulo y las tarjetas del método
+  // pantallas estrechas: no cabe el diapasón; las cuerdas van muy juntas, horizontales, en el hueco
+  // entre los botones de idioma y el logo
   let band=null;
   if(!neck){
-    const fl=document.querySelector('.flow'),cr=cv.getBoundingClientRect();
-    const lo=(C?C.y1:top)+2,hi=fl?fl.getBoundingClientRect().top-cr.top-4:lo+80;
-    const n=26,gap=Math.max(1.6,Math.min(3,(hi-lo-8)/(n-1)));
-    band={n,gap,l0:lo+8,r0:lo};
-    yL.length=0;for(let i=0;i<n;i++)yL.push(band.l0+i*gap);
+    const cr=cv.getBoundingClientRect(),tb=document.querySelector('.top'),lg=document.querySelector('.brandh');
+    const lo=(tb?tb.getBoundingClientRect().bottom-cr.top:top)+6,hi=(lg?lg.getBoundingClientRect().top-cr.top:lo+60)-6;
+    const gap=2.4,n=Math.max(6,Math.min(30,Math.floor((hi-lo)/gap)+1));
+    band={n,gap,l0:lo,r0:lo};
+    yL.length=0;for(let i=0;i<n;i++)yL.push(lo+i*gap);
   }
   const old=strs;strs=[];
   yL.forEach((y,i)=>{
