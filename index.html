@@ -22,6 +22,7 @@ h1,h2,h3,.flow b,.lang button,.st{font-family:var(--sans);font-stretch:75%}
 :root:not([data-lang=es]) .es,:root[data-lang=es] .en{display:none}
 .top{display:flex;justify-content:flex-end;align-items:center;gap:8px;margin-bottom:18px}
 @media(max-width:640px){.top{margin-bottom:84px}}
+@media(min-width:641px){.top{margin-top:calc(18px - clamp(28px,5vw,64px));margin-bottom:calc(18px + clamp(28px,5vw,64px) - 18px)}}
 .snd{width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--rule);border-radius:var(--r-pill);color:var(--ink);cursor:pointer;padding:0}.snd .mute{display:none}.snd.off{color:var(--mute)}.snd.off .on{display:none}.snd.off .mute{display:inline}
 .lang{display:flex;gap:4px}.lang button{font-weight:600;font-size:13px;min-width:44px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--mute);border-radius:var(--r-pill);cursor:pointer}.lang button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
 .brandh{display:flex;align-items:flex-end;gap:.12em}.brandh .logo{height:1.32em;width:auto;color:var(--acc);flex:none;margin-bottom:-.06em}
