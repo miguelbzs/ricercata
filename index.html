@@ -74,35 +74,22 @@ footer a{color:var(--acc)}
 .hs{font-size:14.5px;color:var(--mute);margin-top:4px;line-height:1.5}
 .hs mark,.hn mark{background:color-mix(in srgb,var(--acc) 18%,transparent);color:inherit;border-radius:var(--r-sm);padding:0 1px}
 .sh{font:600 13px/1 var(--sans);font-stretch:75%;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin:22px 0 4px}
-/* portada: degradado carmesí claro, sin grano; ocho manchas repartidas por todo el ancho que bailan y se mezclan.
-   El alto del degradado llega hasta el buscador (--aura-h, calculado en el script). */
+/* portada: cuerdas finísimas que vibran como cuerdas reales (modos armónicos, pulsación en un punto,
+   amortiguamiento mayor en los armónicos agudos) y resuenan por simpatía con sus consonancias.
+   El alto llega hasta el buscador (--aura-h, calculado en el script). */
 body{position:relative}
 .aura{position:absolute;inset:0 0 auto 0;height:var(--aura-h,640px);overflow:hidden;z-index:-1;pointer-events:none;
- -webkit-mask-image:linear-gradient(#000 calc(100% - 90px),transparent);mask-image:linear-gradient(#000 calc(100% - 90px),transparent)}
-.aura i{position:absolute;border-radius:50%;filter:blur(54px);will-change:transform;mix-blend-mode:multiply;animation:ease-in-out infinite alternate}
-.aura i:nth-child(1){left:-8vw;top:-10vw;width:40vw;height:30vw;background:light-dark(#e9a7ac,#6e1219);opacity:0.55;animation-name:windA;animation-duration:12s;animation-delay:0s}
-.aura i:nth-child(2){left:14vw;top:2vw;width:34vw;height:26vw;background:light-dark(#f2c9cc,#7d1a22);opacity:0.6;animation-name:windC;animation-duration:10s;animation-delay:-3s}
-.aura i:nth-child(3){left:34vw;top:-8vw;width:38vw;height:28vw;background:light-dark(#dd8a90,#5f1017);opacity:0.45;animation-name:windB;animation-duration:13s;animation-delay:-6s}
-.aura i:nth-child(4){left:56vw;top:0vw;width:36vw;height:28vw;background:light-dark(#f0bfc3,#7a1720);opacity:0.6;animation-name:windD;animation-duration:11s;animation-delay:-2s}
-.aura i:nth-child(5){left:74vw;top:-10vw;width:40vw;height:30vw;background:light-dark(#e39aa0,#6a141b);opacity:0.5;animation-name:windA;animation-duration:14s;animation-delay:-8s}
-.aura i:nth-child(6){left:86vw;top:6vw;width:30vw;height:24vw;background:light-dark(#f4d3d5,#8a2a31);opacity:0.6;animation-name:windB;animation-duration:9s;animation-delay:-4s}
-.aura i:nth-child(7){left:4vw;top:12vw;width:28vw;height:22vw;background:light-dark(#d9757c,#9e1b24);opacity:0.3;animation-name:windD;animation-duration:12s;animation-delay:-5s}
-.aura i:nth-child(8){left:64vw;top:14vw;width:28vw;height:22vw;background:light-dark(#cf5d65,#9e1b24);opacity:0.28;animation-name:windC;animation-duration:13s;animation-delay:-9s}
-@keyframes windA{0%{transform:translate3d(0,0,0) scale(1) rotate(0)}33%{transform:translate3d(12vw,6vw,0) scale(1.18) rotate(12deg)}66%{transform:translate3d(-6vw,10vw,0) scale(.9) rotate(-8deg)}100%{transform:translate3d(8vw,-4vw,0) scale(1.1) rotate(5deg)}}
-@keyframes windB{0%{transform:translate3d(0,0,0) scale(1) rotate(0)}33%{transform:translate3d(-12vw,8vw,0) scale(1.15) rotate(-12deg)}66%{transform:translate3d(6vw,-4vw,0) scale(.92) rotate(6deg)}100%{transform:translate3d(-8vw,12vw,0) scale(1.08) rotate(-4deg)}}
-@keyframes windC{0%{transform:translate3d(0,0,0) scale(1)}33%{transform:translate3d(10vw,-6vw,0) scale(1.22)}66%{transform:translate3d(-10vw,8vw,0) scale(.88)}100%{transform:translate3d(6vw,14vw,0) scale(1.12)}}
-@keyframes windD{0%{transform:translate3d(0,0,0) scale(1) rotate(0)}33%{transform:translate3d(-10vw,-6vw,0) scale(1.1) rotate(10deg)}66%{transform:translate3d(12vw,6vw,0) scale(1.2) rotate(-6deg)}100%{transform:translate3d(-4vw,16vw,0) scale(.95) rotate(4deg)}}
+ -webkit-mask-image:linear-gradient(#000 calc(100% - 110px),transparent);mask-image:linear-gradient(#000 calc(100% - 110px),transparent)}
+.aura canvas{display:block;width:100%;height:100%}
 /* superficies translúcidas sobre el degradado: método, idioma y buscador */
 .flow li,.find input,.lang button{background:color-mix(in srgb,var(--bg) 48%,transparent);-webkit-backdrop-filter:blur(14px) saturate(1.15);backdrop-filter:blur(14px) saturate(1.15)}
 .flow li{border:1px solid color-mix(in srgb,var(--bg) 70%,transparent)}
 .find input{border-color:color-mix(in srgb,var(--ink) 14%,transparent)}
-@media(prefers-color-scheme:dark){.aura i{mix-blend-mode:screen}.aura{opacity:.5}}
-@media(prefers-reduced-motion:reduce){.aura i{animation:none}}
 .find input::-webkit-search-cancel-button{filter:grayscale(1);opacity:.6;cursor:pointer}
 </style>
 </head>
 <body>
-<div class="aura" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="aura" aria-hidden="true"><canvas></canvas></div>
 <main>
 <div class="top"><div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div></div>
 <h1 class="brandh"><svg class="logo" aria-hidden="true" viewBox="18.6 10 61.4 80.5" fill="currentColor"><path d="M38 79.94V10H54C63.94 10 72 18.06 72 28C72 34.82 65.67 40.76 56.35 43.81C65.56 47.2 72 54.96 72 64C72 74 75 80 80 82C62 82 60 73 60 64C60 59 59.5 53.7 55.9 50.1C53.27 47.47 49.71 46 46 46H42V79.94ZM42 14V42H46C53.73 42 60 35.73 60 28C60 20.27 53.73 14 46 14ZM41.72 78.21C43.12 82.4 39.16 87.49 32.87 89.59C26.58 91.69 20.35 89.99 18.95 85.79C17.56 81.6 21.52 76.51 27.81 74.41C34.1 72.31 40.33 74.01 41.72 78.21Z"/></svg><span>Ricercata</span></h1>
@@ -235,6 +222,131 @@ function setLang(l){document.documentElement.dataset.lang=l;const q=document.get
 let l0='en';try{l0=localStorage.getItem('lang')||'en'}catch(e){}setLang(l0);
 document.addEventListener('click',e=>{const x=e.target.closest('.lang button');if(x)setLang(x.dataset.l)});
 }
+</script>
+<script>
+/* Cuerdas de la portada.
+   Cada cuerda es una cuerda vibrante con los extremos fijos: su forma es la suma de sus modos,
+   y(s,t) = Σ Re(z_n(t)) · sin(nπs),  z_n(t) = z_n(0) · e^{(−γ_n + iω_n)t},  ω_n = n·ω_1.
+   Una pulsación de altura A en el punto p (cuerda en triángulo, soltada en reposo) da
+   z_n(0) = 2A·sin(nπp) / (n²π²·p(1−p)); los armónicos agudos se apagan antes (γ_n = γ_0 + γ_2·n²).
+   Las alturas siguen la escala de Descartes (F = 540 … F = 270, cap. X) en tres octavas, así que hay
+   muchas octavas y quintas justas: al pulsar una cuerda, las que comparten un parcial con ella
+   (razón 1/2, 2, 2/3, 3/2) resuenan por simpatía en esos modos, como en el laúd del cap. V.
+   Las frecuencias se ralentizan para que el movimiento se vea (y nunca superan unos 11 Hz). */
+(()=>{
+const cv=document.querySelector('.aura canvas');if(!cv||!cv.getContext)return;
+const ctx=cv.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+const darkQ=matchMedia('(prefers-color-scheme: dark)');
+const SCALE=[540,480,432,405,360,324,288];           // F G A b C D E (números de cuerda de Descartes)
+const MAXM=10,S=56,FMAX=11;
+let W=0,H=0,dpr=1,strs=[],sinT=[],run=false,last=0,nextPluck=0,visible=true;
+
+for(let n=1;n<=MAXM;n++){const r=new Float32Array(S+1);for(let k=0;k<=S;k++)r[k]=Math.sin(n*Math.PI*k/S);sinT[n]=r}
+
+function layout(){
+  const r=cv.getBoundingClientRect();W=r.width;H=r.height;if(!W||!H)return;
+  dpr=Math.min(2,devicePixelRatio||1);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+  const N=Math.round(Math.max(40,Math.min(96,W/14)));
+  const old=strs;strs=[];
+  for(let i=0;i<N;i++){
+    const u=i/(N-1);
+    // dos curvas de anclaje: a la izquierda los extremos suben, a la derecha bajan y se curvan,
+    // de modo que las cuerdas se cruzan y su envolvente dibuja una superficie reglada
+    const x0=-0.04*W, y0=H*(0.04+0.92*u);
+    const x1=W*(1.04-0.22*Math.sin(Math.PI*u)), y1=H*(0.96-0.92*Math.pow(u,0.85))-0.10*H*Math.sin(Math.PI*u);
+    const dx=x1-x0,dy=y1-y0,L=Math.hypot(dx,dy);
+    const deg=Math.floor(u*20.999),oct=Math.floor(deg/7);   // 3 octavas: 21 grados
+    const rel=(540/SCALE[deg%7])*Math.pow(2,oct);           // 1 … ~7.5
+    const f1=0.42*rel;                                      // Hz visibles
+    const M=Math.max(1,Math.min(MAXM,Math.floor(FMAX/f1)));
+    const o=old[i];
+    strs.push({x0,y0,dx,dy,L,nx:-dy/L,ny:dx/L,rel,w1:2*Math.PI*f1,M,
+      re:o?o.re:new Float32Array(MAXM+1),im:o?o.im:new Float32Array(MAXM+1),glow:o?o.glow:0});
+  }
+  draw();
+}
+
+function pluck(s,p,A){
+  const d=Math.PI*Math.PI*p*(1-p);
+  for(let n=1;n<=s.M;n++)s.re[n]+=2*A*Math.sin(n*Math.PI*p)/(n*n*d);
+  s.glow=Math.min(1,s.glow+A/8);
+  // resonancia por simpatía: los modos de otra cuerda que coinciden con un parcial de esta
+  for(const t of strs){
+    if(t===s)continue;const q=t.rel/s.rel;
+    for(const [r,k] of [[2,.5],[.5,.5],[1.5,.35],[2/3,.35],[1,.7]]){
+      if(Math.abs(q-r)>r*0.004)continue;
+      // modo m de t coincide con el parcial n = m·q de s
+      for(let m=1;m<=t.M;m++){const n=Math.round(m*q);if(n<1||n>s.M||Math.abs(n-m*q)>1e-3)continue;
+        const a=k*0.5*Math.hypot(s.re[n],s.im[n]);const ph=Math.random()*6.283;
+        t.re[m]+=a*Math.cos(ph);t.im[m]+=a*Math.sin(ph)}
+      t.glow=Math.min(1,t.glow+k*A/24);
+    }
+  }
+}
+
+function randomPluck(){
+  if(!strs.length)return;
+  const s=strs[Math.floor(Math.random()*strs.length)];
+  const A=(6+Math.random()*16)*Math.min(1.2,Math.max(.6,W/1100));
+  pluck(s,0.12+Math.random()*0.76,A);
+  if(Math.random()<0.22){                       // a veces, una consonancia: la quinta o la octava
+    const want=s.rel*(Math.random()<.5?1.5:2);
+    const t=strs.find(x=>Math.abs(x.rel-want)<want*0.004);
+    if(t)setTimeout(()=>pluck(t,0.12+Math.random()*0.76,A*0.8),90+Math.random()*160);
+  }
+}
+
+function stepPhysics(dt){
+  for(const s of strs){
+    for(let n=1;n<=s.M;n++){
+      const g=0.32+0.035*n*n, dec=Math.exp(-g*dt), th=n*s.w1*dt, c=Math.cos(th)*dec, sn=Math.sin(th)*dec;
+      const r=s.re[n],i=s.im[n];s.re[n]=r*c-i*sn;s.im[n]=r*sn+i*c;
+    }
+    s.glow*=Math.exp(-0.6*dt);
+  }
+}
+
+const Y=new Float32Array(S+1);
+function draw(){
+  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+  const dark=darkQ.matches,base=dark?'232,112,120':'158,27,36',a0=dark?.20:.24;
+  ctx.lineWidth=dark?.6:.55;ctx.lineCap='round';
+  for(const s of strs){
+    let e=0;for(let n=1;n<=s.M;n++)e+=Math.abs(s.re[n]);
+    ctx.strokeStyle=`rgba(${base},${(a0+0.5*Math.min(1,s.glow)).toFixed(3)})`;
+    ctx.beginPath();
+    if(e<0.05){ctx.moveTo(s.x0,s.y0);ctx.lineTo(s.x0+s.dx,s.y0+s.dy)}
+    else{
+      Y.fill(0);
+      for(let n=1;n<=s.M;n++){const c=s.re[n];if(Math.abs(c)<1e-3)continue;const t=sinT[n];for(let k=1;k<S;k++)Y[k]+=c*t[k]}
+      for(let k=0;k<=S;k++){const f=k/S;const x=s.x0+s.dx*f+s.nx*Y[k],y=s.y0+s.dy*f+s.ny*Y[k];k?ctx.lineTo(x,y):ctx.moveTo(x,y)}
+    }
+    ctx.stroke();
+  }
+}
+
+function frame(t){
+  if(!run)return;
+  const dt=Math.min(0.05,(t-last)/1000||0);last=t;
+  if(t>nextPluck){randomPluck();nextPluck=t+180+Math.random()*900}
+  stepPhysics(dt);draw();
+  requestAnimationFrame(frame);
+}
+function update(){
+  const want=visible&&!still.matches&&!document.hidden;
+  if(want&&!run){run=true;last=performance.now();requestAnimationFrame(frame)}
+  else if(!want){run=false;draw()}
+}
+new ResizeObserver(layout).observe(cv);
+if('IntersectionObserver'in window)new IntersectionObserver(es=>{visible=es[0].isIntersecting;update()}).observe(cv);
+document.addEventListener('visibilitychange',update);
+still.addEventListener?.('change',update);darkQ.addEventListener?.('change',draw);
+layout();
+// al cargar, un acorde de bienvenida: la cuerda más grave, su quinta y su octava
+if(!still.matches)setTimeout(()=>{const f=strs[0];if(!f)return;for(const r of [1,1.5,2]){const t=strs.find(x=>Math.abs(x.rel-r)<r*.004);t&&pluck(t,.3+Math.random()*.4,16)}},350);
+update();
+})();
 </script>
 </body>
 </html>
