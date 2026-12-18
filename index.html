@@ -270,7 +270,7 @@ function audio(){
     for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3.2)}
     verb.buffer=ir;const wet=ac.createGain();wet.gain.value=.32;verb.connect(wet);wet.connect(master);
   }
-  if(ac.state==='suspended')ac.resume();
+  if(ac.state==='suspended'){const r=ac.resume();r&&r.catch&&r.catch(()=>{})}
   return ac.state==='running'?ac:null;
 }
 function ksBuffer(k,pb){
@@ -298,9 +298,18 @@ function playString(s,p,amp,panX){
   voices++;src.onended=()=>voices--;src.start();
 }
 if(sndBtn)sndBtn.addEventListener('click',()=>{soundOn=!soundOn;try{localStorage.setItem('sound',soundOn?'on':'off')}catch(e){}
-  paintBtn();if(soundOn)audio();else if(ac)ac.suspend()});
-// el audio solo puede arrancar tras un gesto del usuario
-for(const ev of ['pointerdown','keydown','touchstart'])addEventListener(ev,()=>{audio()},{passive:true});
+  paintBtn();if(soundOn)unlock();else if(ac)ac.suspend()});
+// el audio solo puede arrancar tras un gesto del usuario. Safari (iPhone, iPad) solo lo acepta en un toque
+// que termina (touchend, click), no en uno que empieza, y además hay que hacer sonar algo en ese mismo
+// momento: un búfer mudo de una muestra. Con audioSession 'playback' suena aunque el iPad esté en silencio.
+function unlock(){
+  if(!soundOn)return;
+  try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+  audio();if(!ac)return;
+  if(ac.state!=='running')ac.resume().catch(()=>{});
+  try{const b=ac.createBuffer(1,1,22050),s=ac.createBufferSource();s.buffer=b;s.connect(ac.destination);s.start(0)}catch(e){}
+}
+for(const ev of ['pointerdown','pointerup','touchstart','touchend','click','keydown'])addEventListener(ev,unlock,{passive:true,capture:true});
 
 // ---------------------------------------------------------------- serie dodecafónica
 let row=[],form=[],fi=0;
@@ -462,7 +471,7 @@ function update(){
 }
 new ResizeObserver(layout).observe(cv);
 if('IntersectionObserver'in window)new IntersectionObserver(es=>{visible=es[0].isIntersecting;update()}).observe(cv);
-document.addEventListener('visibilitychange',()=>{update();if(document.hidden&&ac)ac.suspend();else if(soundOn&&ac)ac.resume()});
+document.addEventListener('visibilitychange',()=>{update();if(document.hidden&&ac)ac.suspend();else if(soundOn&&ac&&ac.state!=='running'){const r=ac.resume();r&&r.catch&&r.catch(()=>{})}});
 document.addEventListener('click',e=>{if(e.target.closest('.lang button'))setTimeout(layout,0)});
 document.fonts&&document.fonts.ready.then(layout);
 still.addEventListener?.('change',update);darkQ.addEventListener?.('change',draw);
