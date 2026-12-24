@@ -69,7 +69,7 @@ def flush():
     block = "{figb" in text
     text = re.sub(r"\{figb?:(\d+)\}", lambda m: fig(pdf=int(m.group(1))), text)
     pid = nid("p")
-    marks = re.findall(r"\[([*a-z])\]", text)
+    marks = re.findall(r"\[([*a-zA-Z])\]", text)
     notes = []
     for i, m in enumerate(marks):
         if not pnotes:
