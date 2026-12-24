@@ -1,0 +1,11 @@
+@pb 130
+
+@fig EXEMPLE.
+
+Il ne faut pas moins se regler sur la Modulation, que sur le lieu fixe que doit occuper un Interval déterminé par la regle, dans un Accord fondamental; car si je monte de la Tierce mineure à l’Octave dans le Ton de <i>La</i>, ou de <i>Re</i>, ainsi:
+
+@fig
+
+Cela ne vaudra rien; parce que l’Accord parfait sur qui la regle est établie, s’entendra en effet dans chaque Notte de la Basse, au lieu que je puis le faire dans le Ton de <i>Fa</i>, ou de <i>Si</i> ♭; parce que l’Accord de Sixte qui est renversé du parfait, sera employé sur chaque Notte de cette Basse, l’Accord parfait y étant sous-entendu, ou pour lors ce ne sera plus la Tierce mineure, mais la Quinte qui montera. Ceux qui auront de la peine à se rendre sur cet article, n’ont qu’à examiner le premier exemple de la Sixte mineure, qui monte sur l’Octave dans le Ton de <i>Fa</i>, ou d’<i>Ut</i>, que tous les habiles gens pratiquent sans scrupule, en remarquant que cela ne vaudroit rien dans le Ton de Sol: &amp; le tout, pour les raisons que nous venons d’alleguer.
+
+Deplus, si la Tierce mineure, ou la Sixte mineure se trouvent doublées dans un Accord, l’on peut donner à l’une des Tierces, ou à l’une des Sixtes une progression contraire à celle qui leur est naturelle, pourvû que celle de l’autre Tierce &amp; de l’autre Sixte soit conforme à la regle:

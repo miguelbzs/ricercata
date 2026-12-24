@@ -67,6 +67,10 @@
   "mode": "block",
   "alt": "L’accord parfait mineur La Ut Mi (10. 12. 15.) et ses dérivez"
  },
+ "18": {
+  "mode": "block",
+  "alt": "L’accord de la septiéme La Ut♯ Mi Sol (20. 25. 30. 36.) et ses dérivez en quatre quarrez"
+ },
  "19": {
   "mode": "block",
   "alt": "L’accord de septiéme La Ut Mi Sol (10. 12. 15. 18.), ses renversements, et Fa (8.) qui le suppose pour la neuviéme"
@@ -82,10 +86,6 @@
  "22": {
   "mode": "block",
   "alt": "L’accord de la Seconde-superfluë Si♭ Ut♯ Mi Sol (108. 125. 150. 180.), la Septiéme-diminuée et leurs dérivez"
- },
- "18": {
-  "mode": "block",
-  "alt": "L’accord de la septiéme La Ut♯ Mi Sol (20. 25. 30. 36.) et ses dérivez en quatre quarrez"
  },
  "23": {
   "mode": "block",
@@ -118,11 +118,6 @@
   "engraver": "verovio"
  },
  "29": {
-  "mode": "block",
-  "modern": true,
-  "engraver": "verovio"
- },
- "30": {
   "mode": "block",
   "modern": true,
   "engraver": "verovio"
@@ -187,10 +182,14 @@
   "modern": true,
   "engraver": "verovio"
  },
- "44": {
+ "43": {
   "mode": "block",
   "modern": true,
   "engraver": "verovio"
+ },
+ "44": {
+  "mode": "inline",
+  "alt": "Deux guidons: l’un monte, l’autre descend"
  },
  "45": {
   "mode": "block",
@@ -287,10 +286,14 @@
   "modern": true,
   "engraver": "verovio"
  },
- "65": {
+ "64": {
   "mode": "block",
   "modern": true,
   "engraver": "verovio"
+ },
+ "65": {
+  "mode": "inline",
+  "alt": "Le guidon"
  },
  "66": {
   "mode": "block",
@@ -457,12 +460,14 @@
   "modern": true,
   "engraver": "verovio"
  },
- "43": {
-  "mode": "inline",
-  "alt": "Deux guidons: l’un monte, l’autre descend"
+ "99": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
  },
- "64": {
-  "mode": "inline",
-  "alt": "Le guidon"
+ "30": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
  }
 }

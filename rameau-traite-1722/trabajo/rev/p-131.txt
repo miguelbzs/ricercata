@@ -1,0 +1,11 @@
+@pb 131
+
+@fig EXEMPLE.
+
+A. La Tierce mineure descend ici comme elle le doit, aussi-bien que la Sixte mineure à B. après que celle-ci a resté sur le même degré pour former la Septiéme qui suit: mais leurs repliques doivent absolument monter, sans quoi l’on auroit de la peine à y éviter deux Octaves consécutives; d’ailleurs la satisfaction que nous recevons du côté où l’Interval suit sa progression naturelle, est tellement parfaite, que sa replique ne nous paroît plus que comme un Son surnumeraire, qui se dérobe à nôtre attention. Cependant comme la Dissonance ne peut jamais être doublée, les Tierces doivent subir la même loi aux endroits où elles répresentent la Dissonance, sur tout la Tierce majeure; &amp; si la mineure peut en être exceptée, cela ne se souffre que dans des Pieces à plus de 3. parties, ou bien lorsque le sujet le demande absolument, soit par rapport au beau chant, à la <i>Fugue</i>, ou à de certaines imitations, qui font une partie de la beauté de la Musique.
+
+@sec b2-ch-15 chapter
+@h CHAPITRE QUINZIE’ME. <i>Des occasions où la Septiéme doit être retranchée de l’Accord de la Neuviéme.</i>
+QUoique, selon nos remarques du Chap. X. il semble que la Septiéme doive toûjours faire partie de l’Accord de la Neuviéme, cependant elle n’y convient point, lorsque cet Accord de Neuviéme se fait sur une Notte tonique; &amp; en voicy la raison.
+
+La Neuviéme ne peut se faire sur une Notte tonique, sans que celle-cy n’ait été precedée de sa Notte sensible, soit dans la Basse, soit dans les Accords: Si cette Notte sensible se trouve dans la Basse, l’on sçait qu’elle ne peut souffrir sa replique, puisque sa progression est limitée; sinon, cette replique monteroit également, &amp; formeroit deux Octaves consécutives, quand même elle ne mon-

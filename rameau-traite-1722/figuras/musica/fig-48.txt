@@ -1,6 +1,4 @@
-# p. 91: Basse fondamentale d’une Cadence irreguliere A. B. & d’une parfaite B. C.
+# p. 91: la Sixte mineure qui monte sur l’Octave
 staff 1 F4
-staff 2 F4
-1: f3/1^{8} g3/1^{5} a3/1^ ||
-1.2: a2/1v g2/1v f2/1v ||
-2: f2/1"A" c2/1"B" f2/1"C" ||
+1: f3/1^ g3/1^ a3/1^ ||
+1.2: a2/1v{6b} g2/1v{8} f2/1v ||

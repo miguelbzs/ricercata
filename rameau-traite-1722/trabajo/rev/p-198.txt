@@ -1,0 +1,8 @@
+@pb 198
+@fig |Mouvement du Passepied, du Canaris.
+
+@fig |Mouvement de la Gigue Françoise, de la Gigue Italienne, ou, ou.
+
+@fig |Mouvement de la Loure, de la Gavotte.
+
+@fig |Mouvement du Rigaudon, de la Bourée.

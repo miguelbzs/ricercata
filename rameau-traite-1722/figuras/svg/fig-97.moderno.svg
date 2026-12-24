@@ -1,70 +1,728 @@
-<svg class="fig vrv modern" role="img" aria-label="Fig. 97, modern transcription" fill="currentColor" stroke="currentColor" viewBox="0 0 132 120" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="tldkzv3">
+<svg class="fig vrv modern" role="img" aria-label="Fig. 97, modern transcription" fill="currentColor" stroke="currentColor" viewBox="0 0 741 410" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="ypn77ct">
    <desc>Engraved by Verovio 6.4.1-fbe8f46</desc>
    <defs>
-      <g id="E062-tldkzv3">
+      <g id="E062-ypn77ct">
          <path transform="scale(1,-1)" d="M582 -120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM582 120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM158 96c51 0 73 -14 88 -49l16 -39c0 -17 -2 -30 -7 -40c-3 -11 -10 -21 -19 -31c-17 -18 -49 -43 -84 -43 c-55 0 -77 13 -112 44c-24 21 -35 55 -35 100c0 46 14 81 32 112c30 52 71 79 137 93l36 6l26 2c154 0 235 -68 274 -182c11 -32 18 -68 18 -107c0 -103 -26 -182 -68 -250c-89 -145 -234 -230 -412 -288l-30 -5c-9 0 -14 3 -14 8c3 10 5 11 10 16c35 15 70 30 96 44l78 43 c96 57 162 136 197 258c9 33 17 60 22 100c3 22 5 35 6 39c-7 69 -16 115 -23 140s-4 22 -16 40c-8 12 -19 23 -31 34c-24 21 -62 44 -118 44c-48 0 -84 -8 -113 -28c-28 -19 -42 -44 -42 -73v-16c2 -5 3 -9 4 -11c24 22 52 39 84 39z" />
       </g>
-      <g id="E0A2-tldkzv3">
+      <g id="E0A2-ypn77ct">
          <path transform="scale(1,-1)" d="M198 133c102 0 207 -45 207 -133c0 -92 -118 -133 -227 -133c-101 0 -178 46 -178 133c0 88 93 133 198 133zM293 -21c0 14 -3 29 -8 44c-7 20 -18 38 -33 54c-20 21 -43 31 -68 31l-20 -2c-15 -5 -27 -14 -36 -28c-4 -9 -6 -17 -8 -24s-3 -16 -3 -27c0 -15 3 -34 9 -57 s18 -41 34 -55c15 -15 36 -23 62 -23c4 0 10 1 18 2c19 5 32 15 40 30s13 34 13 55z" />
       </g>
-      <g id="E260-tldkzv3">
+      <g id="E260-ypn77ct">
          <path transform="scale(1,-1)" d="M20 110c32 16 54 27 93 27c26 0 35 -3 54 -13c13 -7 24 -20 27 -38l4 -25c0 -28 -16 -57 -45 -89c-23 -25 -39 -44 -65 -68l-88 -79v644h20v-359zM90 106c-32 0 -48 -10 -70 -29v-194c31 31 54 59 71 84c21 32 32 59 32 84c0 9 1 16 1 20c0 14 -3 21 -11 30l-8 3z" />
       </g>
-      <g id="E262-tldkzv3">
+      <g id="E262-ypn77ct">
          <path transform="scale(1,-1)" d="M136 186v169h17v-164l44 14v-91l-44 -14v-165l44 12v-91l-44 -13v-155h-17v150l-76 -22v-155h-17v149l-43 -13v90l43 14v167l-43 -14v92l43 13v169h17v-163zM60 73v-167l76 22v168z" />
       </g>
    </defs>
-   <style type="text/css">#tldkzv3 g.ending, #tldkzv3 g.fing, #tldkzv3 g.reh, #tldkzv3 g.tempo {font-weight:bold;}#tldkzv3 g.dir, #tldkzv3 g.dynam, #tldkzv3 g.mNum {font-style:italic;}#tldkzv3 g.label {font-weight:normal;}#tldkzv3 ellipse, #tldkzv3 path, #tldkzv3 polygon, #tldkzv3 polyline, #tldkzv3 rect {stroke:currentColor}#tldkzv3 g.cursor {fill:dodgerblue; color:dodgerblue;}#tldkzv3 g.cursor.chord {fill:limegreen; color:limegreen;}#tldkzv3 g.placeholder {visibility:hidden}</style>
-   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 3290 3000">
+   <style type="text/css">#ypn77ct g.ending, #ypn77ct g.fing, #ypn77ct g.reh, #ypn77ct g.tempo {font-weight:bold;}#ypn77ct g.dir, #ypn77ct g.dynam, #ypn77ct g.mNum {font-style:italic;}#ypn77ct g.label {font-weight:normal;}#ypn77ct ellipse, #ypn77ct path, #ypn77ct polygon, #ypn77ct polyline, #ypn77ct rect {stroke:currentColor}#ypn77ct g.cursor {fill:dodgerblue; color:dodgerblue;}#ypn77ct g.cursor.chord {fill:limegreen; color:limegreen;}#ypn77ct g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 18510 10230">
       <g class="page-margin" transform="translate(300, 600)">
-         <g id="u11vmomv" class="mdiv pageMilestone" />
-         <g id="v8wfqcx" class="score pageMilestone" />
-         <g id="j1y2hlcf" class="system">
+         <g id="z1vcegja" class="mdiv pageMilestone" />
+         <g id="a1h0wykt" class="score pageMilestone" />
+         <g id="f3rtq2m" class="system">
             <path d="M13 540 L13 1260" stroke-width="27" />
-            <g id="lf61jlv" class="grpSym" />
-            <g id="k1y17iwy" class="section placeholder systemMilestone">
+            <g id="g1ok11eh" class="grpSym" />
+            <g id="pv6on47" class="section placeholder systemMilestone">
                <ellipse cx="0" cy="0" rx="90" ry="90" />
             </g>
-            <g id="l126bgg1" class="measure">
-               <g id="uu3wkg2" class="staff">
-                  <path d="M0 540 L2694 540" stroke-width="13" />
-                  <path d="M0 720 L2694 720" stroke-width="13" />
-                  <path d="M0 900 L2694 900" stroke-width="13" />
-                  <path d="M0 1080 L2694 1080" stroke-width="13" />
-                  <path d="M0 1260 L2694 1260" stroke-width="13" />
-                  <g id="irecsj1" class="clef">
-                     <use href="#E062-tldkzv3" transform="translate(115, 720) scale(0.72, 0.72)" />
+            <g id="q3kuj82" class="measure">
+               <g id="z1h5tado" class="staff">
+                  <path d="M0 540 L4079 540" stroke-width="13" />
+                  <path d="M0 720 L4079 720" stroke-width="13" />
+                  <path d="M0 900 L4079 900" stroke-width="13" />
+                  <path d="M0 1080 L4079 1080" stroke-width="13" />
+                  <path d="M0 1260 L4079 1260" stroke-width="13" />
+                  <g id="d15arqfr" class="clef">
+                     <use href="#E062-ypn77ct" transform="translate(115, 720) scale(0.72, 0.72)" />
                   </g>
-                  <g id="jkn2615" class="keySig" />
-                  <g id="v1ebp1q2" class="layer">
-                     <g id="f97m1" class="chord">
-                        <g id="f97m1n0" class="note">
+                  <g id="e1wwn0z7" class="keySig" />
+                  <g id="a1kt6b5w" class="layer">
+                     <g id="f97m1" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-ypn77ct" transform="translate(886, 540) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="f97m2" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-ypn77ct" transform="translate(2476, 540) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="d1s8mezz" class="dir">
+                  <text x="2621" y="1572" font-size="0px">
+                     <tspan id="en4oyr4" class="rend" font-style="italic">
+                        <tspan id="f1arxxm" class="text">
+                           <tspan font-size="405px">Unisson.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="yf1m5ly" class="barLine">
+                  <path d="M4066 540 L4066 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="g1ujryq3" class="measure">
+               <g id="p1fv0ea1" class="staff">
+                  <path d="M4079 540 L5862 540" stroke-width="13" />
+                  <path d="M4079 720 L5862 720" stroke-width="13" />
+                  <path d="M4079 900 L5862 900" stroke-width="13" />
+                  <path d="M4079 1080 L5862 1080" stroke-width="13" />
+                  <path d="M4079 1260 L5862 1260" stroke-width="13" />
+                  <g id="qs4rosm" class="layer">
+                     <g id="f97m3" class="chord">
+                        <g id="f97m3n0" class="note">
                            <g class="notehead">
-                              <use href="#E0A2-tldkzv3" transform="translate(1091, 1080) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="y1gyptqj" class="accid">
-                              <use href="#E260-tldkzv3" transform="translate(886, 1080) scale(0.72, 0.72)" />
+                              <use href="#E0A2-ypn77ct" transform="translate(4259, 1170) scale(0.72, 0.72)" />
                            </g>
                         </g>
-                        <g id="f97m1n1" class="note">
+                        <g id="f97m3n1" class="note">
                            <g class="notehead">
-                              <use href="#E0A2-tldkzv3" transform="translate(1091, 540) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="ayqmdb7" class="accid">
-                              <use href="#E262-tldkzv3" transform="translate(905, 540) scale(0.72, 0.72)" />
+                              <use href="#E0A2-ypn77ct" transform="translate(4259, 540) scale(0.72, 0.72)" />
                            </g>
                         </g>
                      </g>
                   </g>
                </g>
-               <g id="tha0iwr" class="barLine">
-                  <path d="M2681 540 L2681 1260" stroke-width="27" />
+               <g id="ussci1t" class="dir">
+                  <text x="4404" y="1576" font-size="0px">
+                     <tspan id="v10dd8d0" class="rend" font-style="italic">
+                        <tspan id="w1h2esuf" class="text">
+                           <tspan font-size="405px">Octave</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="o1gwo9ct" class="barLine">
+                  <path d="M5849 540 L5849 1260" stroke-width="27" />
                </g>
             </g>
-            <g id="i17uy63e" class="systemMilestoneEnd k1y17iwy" />
+            <g id="x13qzrfb" class="measure">
+               <g id="g1ucysse" class="staff">
+                  <path d="M5862 540 L9235 540" stroke-width="13" />
+                  <path d="M5862 720 L9235 720" stroke-width="13" />
+                  <path d="M5862 900 L9235 900" stroke-width="13" />
+                  <path d="M5862 1080 L9235 1080" stroke-width="13" />
+                  <path d="M5862 1260 L9235 1260" stroke-width="13" />
+                  <g id="h1b85z6c" class="layer">
+                     <g id="f97m4" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-ypn77ct" transform="translate(6042, 540) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="f97m5" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-ypn77ct" transform="translate(7632, 540) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="k1stolb6" class="accid">
+                           <use href="#E260-ypn77ct" transform="translate(7445, 540) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="l1gzlnyy" class="dir">
+                  <text x="7777" y="1619" font-size="0px">
+                     <tspan id="m62omv" class="rend" font-style="italic">
+                        <tspan id="n6kt33i" class="text">
+                           <tspan font-size="405px">Unisson diminué.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="fdtknvi" class="barLine">
+                  <path d="M9222 540 L9222 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="owvac41" class="measure">
+               <g id="x12j4i8l" class="staff">
+                  <path d="M9235 540 L11205 540" stroke-width="13" />
+                  <path d="M9235 720 L11205 720" stroke-width="13" />
+                  <path d="M9235 900 L11205 900" stroke-width="13" />
+                  <path d="M9235 1080 L11205 1080" stroke-width="13" />
+                  <path d="M9235 1260 L11205 1260" stroke-width="13" />
+                  <g id="y1yt6ico" class="layer">
+                     <g id="f97m6" class="chord">
+                        <g id="f97m6n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(9602, 1170) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="b36most" class="accid">
+                              <use href="#E260-ypn77ct" transform="translate(9415, 1170) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m6n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(9602, 540) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="d17k7gw6" class="dir">
+                  <text x="9747" y="2024" font-size="0px">
+                     <tspan id="e1npyirg" class="rend" font-style="italic">
+                        <tspan id="f14qs6o8" class="text">
+                           <tspan font-size="405px">Octave superflû</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="w153soeb" class="barLine">
+                  <path d="M11192 540 L11192 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="gl3ptcp" class="measure">
+               <g id="psfy3r6" class="staff">
+                  <path d="M11205 540 L14578 540" stroke-width="13" />
+                  <path d="M11205 720 L14578 720" stroke-width="13" />
+                  <path d="M11205 900 L14578 900" stroke-width="13" />
+                  <path d="M11205 1080 L14578 1080" stroke-width="13" />
+                  <path d="M11205 1260 L14578 1260" stroke-width="13" />
+                  <g id="qz34g8b" class="layer">
+                     <g id="f97m7" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-ypn77ct" transform="translate(11385, 540) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="f97m8" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-ypn77ct" transform="translate(12975, 540) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="tt5izfh" class="accid">
+                           <use href="#E262-ypn77ct" transform="translate(12789, 540) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="uvyieit" class="dir">
+                  <text x="13120" y="1736" font-size="0px">
+                     <tspan id="v13j9ahy" class="rend" font-style="italic">
+                        <tspan id="w1m80dff" class="text">
+                           <tspan font-size="405px">Unisson superflû.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="o1csoxkk" class="barLine">
+                  <path d="M14565 540 L14565 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="x1qjh9kz" class="measure">
+               <g id="gihxzuq" class="staff">
+                  <path d="M14578 540 L17911 540" stroke-width="13" />
+                  <path d="M14578 720 L17911 720" stroke-width="13" />
+                  <path d="M14578 900 L17911 900" stroke-width="13" />
+                  <path d="M14578 1080 L17911 1080" stroke-width="13" />
+                  <path d="M14578 1260 L17911 1260" stroke-width="13" />
+                  <g id="h16qa4d4" class="layer">
+                     <g id="f97m9" class="chord">
+                        <g id="f97m9n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(14944, 1170) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="k1t5yddl" class="accid">
+                              <use href="#E262-ypn77ct" transform="translate(14758, 1170) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m9n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(14944, 540) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="mleq7ub" class="dir">
+                  <text x="15089" y="2143" font-size="0px">
+                     <tspan id="n19aar4d" class="rend" font-style="italic">
+                        <tspan id="o1mq4cs2" class="text">
+                           <tspan font-size="405px">Octave diminué.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="fajqprm" class="barLine">
+                  <path d="M17799 540 L17799 1260" stroke-width="27" />
+                  <path d="M17898 540 L17898 1260" stroke-width="27" />
+               </g>
+            </g>
          </g>
-         <g id="j15d5d91" class="pageMilestoneEnd v8wfqcx" />
-         <g id="k1v6llr9" class="pageMilestoneEnd u11vmomv" />
+         <g id="ia89gi3" class="system">
+            <path d="M13 4026 L13 4746" stroke-width="27" />
+            <g id="i1tyus6a" class="grpSym" />
+            <g id="p10ou96q" class="sb placeholder">
+               <ellipse cx="0" cy="3486" rx="90" ry="90" />
+            </g>
+            <g id="q12r411e" class="measure">
+               
+               <g id="z1qcfp7l" class="staff">
+                  <path d="M0 4026 L2488 4026" stroke-width="13" />
+                  <path d="M0 4206 L2488 4206" stroke-width="13" />
+                  <path d="M0 4386 L2488 4386" stroke-width="13" />
+                  <path d="M0 4566 L2488 4566" stroke-width="13" />
+                  <path d="M0 4746 L2488 4746" stroke-width="13" />
+                  <g id="f1j3e6bw" class="clef">
+                     <use href="#E062-ypn77ct" transform="translate(115, 4206) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="g1rigiek" class="keySig" />
+                  <g id="a1gr54j8" class="layer">
+                     <g id="f97m10" class="chord">
+                        <g id="f97m10n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(886, 4656) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m10n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(886, 4296) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="e1ub7b0j" class="dir">
+                  <text x="1030" y="5061" font-size="0px">
+                     <tspan id="f1ylekni" class="rend" font-style="italic">
+                        <tspan id="g1vc7cbq" class="text">
+                           <tspan font-size="405px">Quinte.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="yk8sdg2" class="barLine">
+                  <path d="M2475 4026 L2475 4746" stroke-width="27" />
+               </g>
+            </g>
+            <g id="h1p5q6xz" class="measure">
+               <g id="q19bylgv" class="staff">
+                  <path d="M2488 4026 L4271 4026" stroke-width="13" />
+                  <path d="M2488 4206 L4271 4206" stroke-width="13" />
+                  <path d="M2488 4386 L4271 4386" stroke-width="13" />
+                  <path d="M2488 4566 L4271 4566" stroke-width="13" />
+                  <path d="M2488 4746 L4271 4746" stroke-width="13" />
+                  <g id="rbaqgds" class="layer">
+                     <g id="f97m11" class="chord">
+                        <g id="f97m11n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(2668, 4296) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m11n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(2668, 4026) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="vhvmrr6" class="dir">
+                  <text x="2813" y="5061" font-size="0px">
+                     <tspan id="w1bqhnqm" class="rend" font-style="italic">
+                        <tspan id="xw32ajd" class="text">
+                           <tspan font-size="405px">Quarte.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="pllo1aj" class="barLine">
+                  <path d="M4258 4026 L4258 4746" stroke-width="27" />
+               </g>
+            </g>
+            <g id="y10myvb" class="measure">
+               <g id="h12akysx" class="staff">
+                  <path d="M4271 4026 L6239 4026" stroke-width="13" />
+                  <path d="M4271 4206 L6239 4206" stroke-width="13" />
+                  <path d="M4271 4386 L6239 4386" stroke-width="13" />
+                  <path d="M4271 4566 L6239 4566" stroke-width="13" />
+                  <path d="M4271 4746 L6239 4746" stroke-width="13" />
+                  <g id="i1icx9jg" class="layer">
+                     <g id="f97m12" class="chord">
+                        <g id="f97m12n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(4637, 4746) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="l116be24" class="accid">
+                              <use href="#E262-ypn77ct" transform="translate(4451, 4746) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m12n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(4637, 4386) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="n4i9lce" class="dir">
+                  <text x="4781" y="5156" font-size="0px">
+                     <tspan id="o1jomxgn" class="rend" font-style="italic">
+                        <tspan id="pewz8lp" class="text">
+                           <tspan font-size="405px">Fausse-Quinte.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="gjuluc2" class="barLine">
+                  <path d="M6226 4026 L6226 4746" stroke-width="27" />
+               </g>
+            </g>
+            <g id="q1m960n0" class="measure">
+               <g id="z100pqeq" class="staff">
+                  <path d="M6239 4026 L8208 4026" stroke-width="13" />
+                  <path d="M6239 4206 L8208 4206" stroke-width="13" />
+                  <path d="M6239 4386 L8208 4386" stroke-width="13" />
+                  <path d="M6239 4566 L8208 4566" stroke-width="13" />
+                  <path d="M6239 4746 L8208 4746" stroke-width="13" />
+                  <g id="a7kfa09" class="layer">
+                     <g id="f97m13" class="chord">
+                        <g id="f97m13n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(6605, 4386) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m13n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(6605, 4116) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="e1fx5cc1" class="accid">
+                              <use href="#E262-ypn77ct" transform="translate(6419, 4116) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="f76dwa7" class="dir">
+                  <text x="6750" y="5551" font-size="0px">
+                     <tspan id="grckk1z" class="rend" font-style="italic">
+                        <tspan id="h15fdk01" class="text">
+                           <tspan font-size="405px">Triton.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="y19kh7hk" class="barLine">
+                  <path d="M8195 4026 L8195 4746" stroke-width="27" />
+               </g>
+            </g>
+            <g id="ibzyxsd" class="measure">
+               <g id="r1qnmiq2" class="staff">
+                  <path d="M8208 4026 L10176 4026" stroke-width="13" />
+                  <path d="M8208 4206 L10176 4206" stroke-width="13" />
+                  <path d="M8208 4386 L10176 4386" stroke-width="13" />
+                  <path d="M8208 4566 L10176 4566" stroke-width="13" />
+                  <path d="M8208 4746 L10176 4746" stroke-width="13" />
+                  <g id="s1wmblww" class="layer">
+                     <g id="f97m14" class="chord">
+                        <g id="f97m14n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(8574, 4656) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m14n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(8574, 4296) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="w1qmer9a" class="accid">
+                              <use href="#E262-ypn77ct" transform="translate(8388, 4296) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="xx3i8do" class="dir">
+                  <text x="8718" y="5068" font-size="0px">
+                     <tspan id="yx2v3h1" class="rend" font-style="italic">
+                        <tspan id="zp8zt38" class="text">
+                           <tspan font-size="405px">Quinte superfluë.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="q16jdyih" class="barLine">
+                  <path d="M10163 4026 L10163 4746" stroke-width="27" />
+               </g>
+            </g>
+            <g id="a7fkroi" class="measure">
+               <g id="j119nuj7" class="staff">
+                  <path d="M10176 4026 L13561 4026" stroke-width="13" />
+                  <path d="M10176 4206 L13561 4206" stroke-width="13" />
+                  <path d="M10176 4386 L13561 4386" stroke-width="13" />
+                  <path d="M10176 4566 L13561 4566" stroke-width="13" />
+                  <path d="M10176 4746 L13561 4746" stroke-width="13" />
+                  <g id="k1rbjkk3" class="layer">
+                     <g id="f97m15" class="chord">
+                        <g id="f97m15n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(10542, 4296) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="nwcusl2" class="accid">
+                              <use href="#E262-ypn77ct" transform="translate(10356, 4296) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m15n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(10542, 4026) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="p5adkoh" class="dir">
+                  <text x="10687" y="5475" font-size="0px">
+                     <tspan id="q4xgzy4" class="rend" font-style="italic">
+                        <tspan id="r1jvn5nf" class="text">
+                           <tspan font-size="405px">Quarte diminuée</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="i1vjt195" class="barLine">
+                  <path d="M13449 4026 L13449 4746" stroke-width="27" />
+                  <path d="M13548 4026 L13548 4746" stroke-width="27" />
+               </g>
+            </g>
+         </g>
+         <g id="lv8wmbo" class="system">
+            <path d="M13 7434 L13 8154" stroke-width="27" />
+            <g id="ky3vndu" class="grpSym" />
+            <g id="srf8d6d" class="sb placeholder">
+               <ellipse cx="0" cy="6894" rx="90" ry="90" />
+            </g>
+            <g id="to9l38f" class="measure">
+               
+               <g id="c1b6dzpz" class="staff">
+                  <path d="M0 7434 L2489 7434" stroke-width="13" />
+                  <path d="M0 7614 L2489 7614" stroke-width="13" />
+                  <path d="M0 7794 L2489 7794" stroke-width="13" />
+                  <path d="M0 7974 L2489 7974" stroke-width="13" />
+                  <path d="M0 8154 L2489 8154" stroke-width="13" />
+                  <g id="hn64vuj" class="clef">
+                     <use href="#E062-ypn77ct" transform="translate(115, 7614) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="iuqtvtq" class="keySig" />
+                  <g id="dm0sknz" class="layer">
+                     <g id="f97m16" class="chord">
+                        <g id="f97m16n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(886, 7974) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m16n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(886, 7434) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="h1ql9svd" class="dir">
+                  <text x="1031" y="8469" font-size="0px">
+                     <tspan id="i3ln8w0" class="rend" font-style="italic">
+                        <tspan id="j1anq9kl" class="text">
+                           <tspan font-size="405px">Septiéme.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="bo2xbl8" class="barLine">
+                  <path d="M2476 7434 L2476 8154" stroke-width="27" />
+               </g>
+            </g>
+            <g id="kghgciq" class="measure">
+               <g id="tf8s0s7" class="staff">
+                  <path d="M2489 7434 L4544 7434" stroke-width="13" />
+                  <path d="M2489 7614 L4544 7614" stroke-width="13" />
+                  <path d="M2489 7794 L4544 7794" stroke-width="13" />
+                  <path d="M2489 7974 L4544 7974" stroke-width="13" />
+                  <path d="M2489 8154 L4544 8154" stroke-width="13" />
+                  <g id="u19l8ees" class="layer">
+                     <g id="f97m17" class="chord">
+                        <g id="f97m17n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(2669, 7434) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m17n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(2941, 7344) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="y14x4hfi" class="dir">
+                  <text x="3086" y="8477" font-size="0px">
+                     <tspan id="z1d9sg5x" class="rend" font-style="italic">
+                        <tspan id="a6l4f18" class="text">
+                           <tspan font-size="405px">Seconde.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="s10j4tmf" class="barLine">
+                  <path d="M4531 7434 L4531 8154" stroke-width="27" />
+               </g>
+            </g>
+            <g id="bo76f1f" class="measure">
+               <g id="kjycqsf" class="staff">
+                  <path d="M4544 7434 L6514 7434" stroke-width="13" />
+                  <path d="M4544 7614 L6514 7614" stroke-width="13" />
+                  <path d="M4544 7794 L6514 7794" stroke-width="13" />
+                  <path d="M4544 7974 L6514 7974" stroke-width="13" />
+                  <path d="M4544 8154 L6514 8154" stroke-width="13" />
+                  <g id="l1ofvfix" class="layer">
+                     <g id="f97m18" class="chord">
+                        <g id="f97m18n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(4911, 7974) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="o2w5wab" class="accid">
+                              <use href="#E260-ypn77ct" transform="translate(4724, 7974) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m18n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(4911, 7434) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="q1r0shr1" class="dir">
+                  <text x="5056" y="8476" font-size="0px">
+                     <tspan id="r15e8vub" class="rend" font-style="italic">
+                        <tspan id="s1dw0rv2" class="text">
+                           <tspan font-size="405px">7me superfluë.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="j1nhiv89" class="barLine">
+                  <path d="M6501 7434 L6501 8154" stroke-width="27" />
+               </g>
+            </g>
+            <g id="t1m7m3zl" class="measure">
+               <g id="c1n6xu8k" class="staff">
+                  <path d="M6514 7434 L8926 7434" stroke-width="13" />
+                  <path d="M6514 7614 L8926 7614" stroke-width="13" />
+                  <path d="M6514 7794 L8926 7794" stroke-width="13" />
+                  <path d="M6514 7974 L8926 7974" stroke-width="13" />
+                  <path d="M6514 8154 L8926 8154" stroke-width="13" />
+                  <g id="dnto2w1" class="layer">
+                     <g id="f97m19" class="chord">
+                        <g id="f97m19n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(7051, 7434) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="gy101pj" class="accid">
+                              <use href="#E262-ypn77ct" transform="translate(6694, 7434) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m19n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(7323, 7344) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="i2nrz0z" class="accid">
+                              <use href="#E260-ypn77ct" transform="translate(6864, 7344) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="jwh8ncy" class="dir">
+                  <text x="7468" y="8541" font-size="0px">
+                     <tspan id="ka9gjh" class="rend" font-style="italic">
+                        <tspan id="l167xban" class="text">
+                           <tspan font-size="405px">2de diminuée.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="blttj3h" class="barLine">
+                  <path d="M8913 7434 L8913 8154" stroke-width="27" />
+               </g>
+            </g>
+            <g id="m1morxja" class="measure">
+               <g id="v11bxmj2" class="staff">
+                  <path d="M8926 7434 L10895 7434" stroke-width="13" />
+                  <path d="M8926 7614 L10895 7614" stroke-width="13" />
+                  <path d="M8926 7794 L10895 7794" stroke-width="13" />
+                  <path d="M8926 7974 L10895 7974" stroke-width="13" />
+                  <path d="M8926 8154 L10895 8154" stroke-width="13" />
+                  <g id="w1tk73d7" class="layer">
+                     <g id="f97m20" class="chord">
+                        <g id="f97m20n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(9292, 7974) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="z1ew7bez" class="accid">
+                              <use href="#E262-ypn77ct" transform="translate(9106, 7974) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m20n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(9292, 7434) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="b1sp28bc" class="dir">
+                  <text x="9437" y="8947" font-size="0px">
+                     <tspan id="c5nfmnm" class="rend" font-style="italic">
+                        <tspan id="duq8y49" class="text">
+                           <tspan font-size="405px">7me diminuée.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="uaaveo1" class="barLine">
+                  <path d="M10882 7434 L10882 8154" stroke-width="27" />
+               </g>
+            </g>
+            <g id="euxvleq" class="measure">
+               <g id="n1ungzy1" class="staff">
+                  <path d="M10895 7434 L14139 7434" stroke-width="13" />
+                  <path d="M10895 7614 L14139 7614" stroke-width="13" />
+                  <path d="M10895 7794 L14139 7794" stroke-width="13" />
+                  <path d="M10895 7974 L14139 7974" stroke-width="13" />
+                  <path d="M10895 8154 L14139 8154" stroke-width="13" />
+                  <g id="o1dltx0p" class="layer">
+                     <g id="f97m21" class="chord">
+                        <g id="f97m21n0" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(11261, 7434) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="f97m21n1" class="note">
+                           <g class="notehead">
+                              <use href="#E0A2-ypn77ct" transform="translate(11533, 7344) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="s73qhcs" class="accid">
+                              <use href="#E262-ypn77ct" transform="translate(11075, 7344) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="tvqw4rf" class="dir">
+                  <text x="11678" y="8477" font-size="0px">
+                     <tspan id="u19sk9ml" class="rend" font-style="italic">
+                        <tspan id="v1fe4kn6" class="text">
+                           <tspan font-size="405px">2de superfluë.</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="mn8ostn" class="barLine">
+                  <path d="M14027 7434 L14027 8154" stroke-width="27" />
+                  <path d="M14126 7434 L14126 8154" stroke-width="27" />
+               </g>
+            </g>
+            <g id="dw1hdxq" class="systemMilestoneEnd pv6on47" />
+         </g>
+         <g id="e1kqzw8k" class="pageMilestoneEnd a1h0wykt" />
+         <g id="ffzskny" class="pageMilestoneEnd z1vcegja" />
       </g>
    </svg>
 </svg>

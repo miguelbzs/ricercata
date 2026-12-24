@@ -1,0 +1,12 @@
+@sec b2 book
+@pb 87
+@h2 LIVRE SECOND. De la nature &amp; de la proprieté des Accords, &amp; de tout ce qui peut servir à rendre une Musique parfaite.
+
+@sec b2-ch-1 chapter
+@h CHAPITRE PREMIER. <i>Du Son fondamental de l’Harmonie, &amp; de sa progression.</i>
+COMME nous avons assez fait sentir au premier Livre, Chap. III. Art. I. page 5. ce que c’est que le Son fondamental, &amp; le lieu qu’il doit occuper dans l’Harmonie; nous nous attacherons principalement ici à en déterminer la progression.
+
+On appelle <i>Basse</i>, la partie où regne ce Son fondamental, parce qu’il est toûjours le plus grâve, &amp; le plus bas; &amp; voicy comment [*]Zarlin s’explique sur ce sujet; <i>de même que la terre sert de fondement aux autres élemens, de même aussi la Basse a la proprieté de soûtenir, d’établir &amp; de fortifier les autres parties; de sorte qu’elle est prise pour la base &amp; pour le fondement de l’Harmonie, d’où elle est appellée Basse, comme qui diroit la base &amp; le soûtient.</i> Et aprés avoir supposé que si la terre venoit à manquer, tout ce bel ordre de la nature tomberoit en ruïne, il dit, <i>pareillement si la Basse venoit à manquer, toute la piece de Musique seroit remplie de dissonances &amp; de confusion; quand donc l’on voudra composer une Basse, il faudra la faire proceder par des mouvemens un peu lents &amp; un peu separez, c’est à dire plus éloignez que ceux des autres parties, afin qu’elles puissent proceder par des mouvemens conjoints, &amp; sur tout la partie qui fait le Dessus, parce que c’est sa proprieté, &amp;c.</i> que l’on confronte ensuite une définition si claire &amp; si juste de cette partie fondamentale de l’Harmonie avec les regles &amp; les exemples de cet Auteur, l’on y trouvera par tout des contradictions qui nous tiennent toûjours en doute &amp; en suspend.
+@note * ZARLINO, Istitutioni Harmoniche, terza parte, cap. 58. f. 281. &amp; 282.
+
+Cependant l’on ne peut trop bien établir un principe, sur lequel tout est fondé, &amp; c’est le détruire, que de le perdre un moment de vûë; c’est pourquoy sans nous écarter du principe qui vient d’être

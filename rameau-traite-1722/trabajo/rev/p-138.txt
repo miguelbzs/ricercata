@@ -1,0 +1,11 @@
+@pb 138
+nance: Et si la Basse syncope sous la Quarte à (B), cela ne provient que du renversement de cette Quinte syncopée: Si la Quinte syncope encore à (C), c’est toûjours pour les raisons que nous venons d’alleguer; mais si la Septiéme syncope en même temps, c’est parce qu’on y est forcé par la regle qui l’ordonne: Si la Septiéme syncope encore à (D,) c’est toûjours par rapport à la regle, où l’on voit que la Tierce qui est une Consonance, ne syncope point; &amp; lorsque la Basse syncope à (F), c’est qu’elle represente le Son aigu de cette Septiéme que regarde la Regle; mais la Quarte qui s’y trouve, ne syncope point, parce qu’elle est consonante, &amp; que selon l’Harmonie fondamentale elle represente la Tierce de l’Accord (D): Ainsi, de même que la Septiéme syncope à (D.) par rapport à son principe qui est dans la Basse, de même aussi la Basse de la Seconde syncope à (F.) par rapport à son principe, qui par renversement est dans le Dessus, où il forme le Son aigu de cette Seconde; &amp; non pas par rapport à la Quarte qui n’y sert que d’accompagnement; de même que la Septiéme n’a point syncopé à (C.) par rapport à la Quinte, ni à (D.) par rapport à la Tierce.
+
+Pour juger sainement de cecy, il n’y a qu’à remarquer que toute Dissonance mineure ne peut être formée que d’un Intervale de Septiéme, ou de Seconde par renversement; ce qui est infaillible dans les Accords complets; car ce qui ne se rencontrera pas entre une partie &amp; la Basse, se trouvera pour lors entre deux parties superieures; en se souvenant que la Regle ne regarde uniquement que le Son aigu de la Septiéme, lequel, par renversement, devient le grave de la Seconde.
+
+@art 2 ARTICLE SECOND. <i>Quel est l’Accord original de tous les Accords dissonans; La quantité des Dissonances, &amp; des Sons qu’il contient; Et quelles en sont les bornes.</i>
+Si la Septiéme est l’origine de toutes les dissonances, pareillement l’Accord de la Septiéme est l’origine de tous les Accords dissonans.
+
+Cet Accord ne contient que quatre Sons differens dans sa construction, il ne s’y trouve qu’une dissonance mineure, qui est la Septiéme, &amp; le tout est renfermé dans les bornes de l’Octave.
+
+Comme l’Accord de la Septiéme n’est formé que d’une Septiéme ajoûtée à l’Accord parfait; par consequent cet Accord parfait doit toûjours subsister dans celuy de la Septiéme: Or si le Son grave

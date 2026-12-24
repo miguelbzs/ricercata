@@ -1,5 +1,6 @@
-# p. 108: exemple de Zarlin, Terza parte, cap. 30, fol. 210
-staff 1 C1
-staff 2 C4
-1: g4/1 f4/1 ||
-2: b3/1{6}~ b3/1{5%} ||
+# p. 107: exemple de Masson, p. 77 (la Basse syncope)
+staff 1 G2
+staff 2 F4
+1: e5/2^ f5/2^ | d5/1 ||
+2: g2/1{6} | g2/1 ||
+2.2: s/2 s/2{7} | s/1 ||

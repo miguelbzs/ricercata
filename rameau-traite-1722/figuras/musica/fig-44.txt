@@ -1,5 +1,0 @@
-# p. 89: cadences parfaites et évitées, et leurs renversements
-staff 1 G2
-staff 2 F4
-1: <d4 f4 b4 g5>/1_"5" <c4 e4 c5 g5>/1_"8" || <d4 g4 f5>/1_"3♭" <c4 g4 e5>/1_"8" || <d4 a4 b4 f5>/1{5%} <d4 g#4 b4 e5>/1"8" || <d4 a4 b4 f5>/1"3♭" <d4 g#4 b4 e5>/1"8" ||
-2: g3/1_{7} c3/1 || b2/1_{5%} c3/1 || b2/1{7/5%} e3/1{7/x} || d3/1_{6/5} e3/1{7/x} ||

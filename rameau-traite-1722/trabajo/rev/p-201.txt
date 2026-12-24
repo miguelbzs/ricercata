@@ -1,0 +1,16 @@
+@pb 201
+esclavage; si bien que tout le dessein de la Piece roule sur ce Chant, sur cette Harmonie &amp; sur ce Mouvement, en se proposant d’abord un Ton, un Mode, un Mouvement &amp; un Chant convenable aux expressions, &amp; en conformant ensuite son Harmonie au Chant qui aura été composé pour ce sujet: Ainsi le Mouvement ne devant point changer, excepté que le sens de la parole ne le demande; &amp; le Ton ou le Mode ne changeant que pour introduire de la diversité dans le Chant &amp; dans l’Harmonie; c’est principalement sur la suite, &amp; sur le progrès du Chant que roule tout le dessein.
+
+Après s’être proposé un certain Chant, l’on doit remarquer si dans la suite des paroles, il se trouve des sentimens qui demandent à peu près les mêmes expressions, ou si les mêmes paroles ne sont pas repetées quelquefois, ou bien s’il ne seroit pas à propos de les faire répeter; parce que c’est dans ces occasions où l’<i>Imitation</i> &amp; la <i>Fugue</i>, qui font partie du <i>Dessein</i> conviennent fort.
+
+S’il se trouve une conformité de sentimens dans plusieurs endroits des paroles, c’est pour lors qu’il est à propos de faire rencontrer la même conformité dans le Chant dont on se sert pour les exprimer, ce que nous appellons <i>Imitation</i>; &amp; cette Imitation n’a d’autres bornes, que celles de ne point ennuyer l’Auditeur par sa longueur, ou par une trop grande répetition, étant libre d’imiter une partie du Chant ou le tout, selon le juste discernement du Compositeur; &amp; les Cordes sur lesquelles doit rouler cette imitation, dépendent absolument de nôtre goût, pourvû que l’on puisse y remarquer l’uniformité de Chant que l’on aura voulu y faire entendre.
+
+Si les mêmes paroles repetent quelquefois, ou si elles peuvent se repeter, il est bon de les faire toûjours entendre avec le même Chant; ce qui introduit une nouvelle espece d’Imitation, qui est plus bornée, que la précedente, &amp; qu’on appelle <i>Fugue</i>: Nous en prescrivons les Regles au troisiéme Livre.
+
+L’on distingue la Fugue, de l’Imitation, en ce que celle-cy peut n’avoir lieu que dans une seule Partie, qui est ordinairement celle qu’on appelle <i>le Sujet</i>, au lieu que la Fugue doit être entenduë alternativement dans chaque Partie, où il semble que celle qui a commencé suit celle qui la suit, &amp; ainsi par enchaînement de l’une à l’autre.
+
+@sec b2-ch-29 chapter
+@h CHAPITRE VINGT-NEUVIE’ME. <i>Des Intervales qui doivent être distinguez en majeurs &amp; en mineurs; en justes ou parfaits; en superflus &amp; en diminuez.</i>
+L’Octave qui est la source de tous les Intervales, ne peut souffrir aucune alteration dans l’Harmonie.
+
+La Quinte &amp; la Quarte qui proviennent de la division de

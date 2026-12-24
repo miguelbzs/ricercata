@@ -1,0 +1,13 @@
+@pb 102
+
+@sec b2-ch-7 chapter
+@h CHAPITRE SEPTIE’ME. <i>De la Cadence irreguliere.</i>
+AU lieu que la <i>Cadence parfaite</i> se termine de la dominante à la Notte tonique; celle-cy au contraire se termine de la Notte tonique à sa dominante, d’où nous luy donnons le nom <i>d’irreguliere</i>.
+
+L’Accord parfait est seul affecté aux Nottes de la basse fondamentale, dont se forment toutes les Cadences; mais la même raison qui nous a fait alterer le premier Accord parfait des deux précedentes Cadences par l’addition d’un nouveau Son, d’où provient la dissonance; ne pourroit-elle pas nous servir aussi à l’égard de celle-cy. Si nous avons prévû que la dissonance convenoit à la premiere Notte d’une Cadence; nous ne croyons pas qu’il faille icy la fuïr plûtôt que de la chercher, lorsque nous n’avons que cette occasion pour l’employer.
+
+Cette dissonance que nous ajoûterons icy, ne sera point-elle contre le Son fondamental? ce sera une Sixte qui est consonante, mais qui formera dissonance avec la Quinte de ce Son fondamental; &amp; s’il semble que nous nous contredisions en cette occasion, vû que nous avons avancé que la septiéme étoit la source de toutes les dissonances; l’on verra néanmoins que l’Accord dissonant formé de cette Sixte ajoûtée à l’Accord parfait, n’est autre que celuy de la grande Sixte renversée de celuy de la Septiéme. <i>Voyez Livre premier</i>, Chap. VIII. Art. IV. page 39.
+
+Il est vray que la dissonance ajoûtée icy ne suivra pas la progression naturelle à la septiéme, en quoy le terme <i>d’irregulier</i> peut luy convenir aussi-bien qu’à la Cadence où elle a lieu; mais si l’on se souvient de ce que nous avons dit au sujet de la Dissonance mineure également formée de la Septiéme &amp; de cette Sixte ajoûtée, laquelle semble n’être engendrée que pour adoucir l’imperfection de la Tierce, sur laquelle cette Dissonance va mourir; l’on trouvera encore icy la verité de cette remarque; cette Sixte ajoûtée se sauvant en montant sur la Tierce, au lieu que la Septiéme s’y sauve en descendant. Nous expliquons la raison de cette difference au Chap. XVIII.
+
+Comme c’est le propre de la quatriéme Notte de porter un accord de grande Sixte, &amp; que celuy de la Notte tonique est de porter le parfait; on peut prendre le change en cette occasion, en formant encore cette <i>Cadence irreguliere</i> de ces deux dernieres Nottes.

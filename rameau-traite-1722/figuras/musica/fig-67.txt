@@ -1,4 +1,4 @@
-# p. 120: la Quarte (lectura de las cabezas sobre clave de fa)
+# p. 120: pequeño ejemplo de dos voces cruzadas (corcheas de paso); lectura aproximada
 staff 1 F4
-1: g3/1^"4" c3/1^ || c3/1^ g3/1^"4" ||
-1.2: d2/1v c2/1v || c2/1v d2/1v ||
+1: b3/2^ a3/2^ || a3/2^ b3/2^ ||
+1.2: g3/4v f3/8v d3/8v a2/2v || a2/2v c3/8v d3/8v e3/4v ||

@@ -1,0 +1,13 @@
+@pb 92
+
+@sec b2-ch-3 chapter
+@h CHAPITRE TROISIE’ME. <i>De la nature &amp; de la proprieté de l’Octave.</i>
+L’Octave qui renferme tous les Sons qui peuvent composer entr’eux des accords fondamentaux, peut y être ajoûtée pour en augmenter la perfection: Sans elle, l’Accord parfait &amp; ses dérivez subsistent toûjours; mais avec elle, ils deviennent plus brillans, en ce que les accords naturels &amp; renversez s’y font entendre en même temps: Dans les Pieces à quatre parties l’on ne peut se dispenser de s’en servir, &amp; dans celles à cinq parties, elle s’accorde parfaitement avec les Sons de l’Accord fondamental de la Septiéme; en un mot, elle peut-être toûjours jointe aux accords, où il ne se trouve qu’une dissonance mineure; sa progression qui doit être diatonique dans les parties superieures, s’assujettit facilement aux regles; d’ailleurs elle détermine la modulation, comme nous le verrons dans la suite.
+
+@sec b2-ch-4 chapter
+@h CHAPITRE QUATRIE’ME. <i>De la nature &amp; de la proprieté de la Quinte &amp; de la Quarte.</i>
+LA Quinte est le premier objet de tous les accords; c’est à dire, qu’un accord ne peut subsister sans elle ou sans la Quarte qui la represente; nous avons déja remarqué les proprietez de ces deux intervales dans la progression de la Basse; &amp; à l’égard des autres parties, leur progression y est à peu-prés la même que celle de l’Octave.
+
+@sec b2-ch-5 chapter
+@h CHAPITRE CINQUIE’ME. <i>De la Cadence parfaite, où la nature &amp; la proprieté de tous les intervales se rencontrent.</i>
+L’On appelle <i>Cadence parfaite</i>, une certaine conclusion de chant, qui satisfait de façon, que l’on n’a plus rien à desirer aprés une telle Cadence. Nous devons avoir déja une idée de cette cadence, par le contenu des deux premiers Chapitres, tant à l’égard de la progression de la Basse en descendant de Quinte, ou en montant

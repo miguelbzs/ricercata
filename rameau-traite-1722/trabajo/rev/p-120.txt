@@ -1,0 +1,15 @@
+@pb 120
+Regle de preparer les dissonances ne doit point être generale, si la Septiéme peut être entendue dans ces dernieres progressions, sans offenser l’oreille.
+
+Pour ce qui est de la Dissonance majeure, bien qu’elle ait toûjours lieu avec la mineure, on ne doit pas neanmoins les confondre ensemble; Pour <i>sauver</i> l’une, il faut la faire monter; &amp; pour <i>sauver</i> l’autre, il faut la faire descendre, celle-cy aimant à être preparée, pendant que la premiere n’exige jamais cette précaution. Zarlin ne connoît d’autre dissonance majeure que le <i>Triton</i>, encore n’en parle-t-il qu’en passant; les Auteurs qui sont venus après luy, en citent bien quelqu’autres; mais aucun ne nous en a fait remarquer l’origine dans la Tierce majeure du Son fondamental d’un accord de Septiéme; de même que cette Septiéme est aussi l’origine de toutes les dissonances mineures; ce défaut d’attention ayant empesché ces derniers Auteurs d’innover sur les regles de Zarlin, puisqu’ils conviennent toûjours que toute dissonance doit être <i>preparée</i> sans distinction, pendant que par l’experience ils sont convaincus du contraire; comme nous le prouvent ces passages de Messieurs de Brossard &amp; Masson, que l’on peut même autoriser par des Exemples de Zarlin. <i>Si la Basse syncope (ce qui cependant étoit défendu autrefois, &amp; qu’on pratique aujourd’huy sans scrupule)</i> [A]<i>pour lors on sauve naturellement la Septiéme, de l’Octave, quelquefois de la Cinquiéme ou de la Sixiéme, &amp;c.</i>
+@note A De Brossard, Dictionaire de Musique p. 110.
+
+Remarquez que ce qui étoit défendu autrefois ne l’étoit pas du moins du temps de Zarlin,[*] &amp; que cet Auteur ajoûte que les plus Anciens ont pratiqué la fausse-Quinte, conformément à l’exemple suivant qu’il en donne; de sorte que faire syncoper la Basse pour la fausse-Quinte ou pour la Septiéme, c’est la même chose.
+@note * Terza Parte Cap. 30. fol. 209, &amp; 210.
+
+@fig EXEMPLE.
+
+<i>La Quinte peut être suivie d’une autre Quinte, pourvû qu’elle soit, ou diminuée ou superfluë.</i>
+
+<i>La Septiéme se pratique encore, pourvû qu’elle soit préparée par la Basse.</i>[B]
+@note B Masson, Traité de Comp. p. 77.

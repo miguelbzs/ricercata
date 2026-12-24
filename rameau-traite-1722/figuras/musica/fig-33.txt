@@ -1,14 +1,15 @@
-# p. 76: el acorde de onceava, por suposición
-meter 3
-staff 1 G2
-staff 2 G2
-staff 3 G2
-staff 4 C4 label="Taille"
-staff 5 F4 label="Basse/par sup-/position" abbr="B. supp."
-staff 6 F4 label="Basse/fonda-/mentale." abbr="B. F."
-1: g5/2^ | g5/2^ f5/2^ f5/2^ | e5/2^ ||
-2: e5/2^ | e5/2^ d5/2^ d5/2^ | c5/2^ ||
-3: c5/2^ | c5/2^ c5/2^ b4/2^ | c5/2^ ||
-4: c4/2^ | a3/2^"A"_{7} a3/2^ g3/2^ | g3/2^ ||
-5: c3/2^ | d3/2^"A"_{4/2} d3/2^_{7} d3/2^_{6x} | e3/2^{6} ||
-6: c3/2^ | a3/2^_{7}_"A" d3/2^_{7} g2/2^{7} | c3/2^ ||
+# p. 75: acordes por suposición; la taille representa la Basse fondamentale
+staff 1 C1
+staff 2 C1
+staff 3 C1
+staff 4 C1
+staff 5 C4 label="Taille qui represente/la B. F. dans les Accords/par supposition." abbr="Taille"
+staff 6 F4 label="Basse des Accords/par supposition." abbr="B. supp."
+staff 7 F4 label="Basse fonda-/mentale." abbr="B. F."
+1: a4/1 a4/1 | a4/1 g4/1 | a4/1 a4/1 | a4/1 a4/1 | a4/1 a4/1 | a4/1 ||
+2: a4/1 a4/1 | a4/1 g4/1 | g4/1 f4/1 | g4/1 f4/1 | e4/1 g4/1 | f#4/1 ||
+3: f4/1 f4/1 | f4/1 e4/1 | e4/1 d4/1 | e4/1 d4/1 | e4/1 e4/1 | d4/1 ||
+4: d4/1 d4/1 | d4/1 d4/1 | c#4/1 d4/1 | c#4/1 d4/1 | d4/1 c#4/1 | d4/1 ||
+5: a3/1 a3/1 | bb3/1_{7} bb3/1 | a3/1_{7} a3/1 | a3/1_{7} a3/1 | a3/1_"A" a3/1 | a3/1 ||
+6: d3/1 f3/1_{6} | g3/1_{9/b} e3/1_{7/5%} | f3/1_{5x} d3/1_{3} | d3/1_{7x} d3/1_{8} | a2/1{4} a2/1{7/x} | d3/1 ||
+7: d3/1 d3/1 | bb3/1 e3/1{7}_"B" | a3/1_{7/x}_"B" d3/1_"B" | a3/1_{7/x}_"D" d3/1_"B" | e3/1{7}_"C" a2/1{7/x}_"B" | d2/1_"B" ||

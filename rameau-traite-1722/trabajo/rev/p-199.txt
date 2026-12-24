@@ -1,0 +1,14 @@
+@pb 199
+Les Rigaudons &amp; Bourées sont ordinairement désignez par le même mouvement que celuy de la Gavotte; la Gigue Françoise est encore souvent désignée par le mouvement de la Loure, comme celle qui est dans le Prologue de l’Opera de Roland; c’est pourquoi l’on doit avoir moins d’égard à ces observations pour les Musiques écrites, que pour celles qui sont à écrire.
+
+Les Airs tres-graves peuvent se marquer par des Blanches pour chaque temps dans une mesure à quatre temps, &amp; par des Rondes dans une mesure à deux ou à trois temps.
+
+Chaque caractere &amp; chaque passion ont leur mouvement particulier; mais cela dépend plus du goût que des Regles.
+
+@sec b2-ch-27 chapter
+@h CHAPITRE VINGT-SEPTIE’ME. <i>Ce qu’il faut observer pour mettre des Paroles en chant.</i>
+LEs Commençans qui veulent mettre des Paroles en chant, doivent préferer les Vers à la Prose, ainsi qu’il est d’usage; parce que les Vers ont une certaine Cadence, qui oblige d’y conformer le Chant, de maniere que cette Cadence en annonce le mouvement convenable, &amp; les occasions où le repos doit s’y faire sentir.
+
+Les Vers propres aux Airs de mouvement, sont ceux qui contiennent entr’eux une égale quantité de syllabes ou de pieds, &amp; dont le sens est, en quelque façon, terminé à la fin de chaque Vers. Pour les mettre en chant, il faut que la derniere syllabe de chaque Vers soit entenduë dans le premier instant du premier Temps d’une Mesure, en remarquant deux choses; La premiere, que la penultiéme syllabe des Vers dont la rime est féminine peut participer de la Regle précedente; Et la seconde, qu’il faut éviter, autant que cela se peut, de faire entendre une Cadence finale sur les dernieres syllabes des Vers, qui ne terminent pas absolument le sens de la phrase.
+
+@fig EXEMPLE.

@@ -1,0 +1,3 @@
+@pb 122
+
+@fig EXEMPLE.

@@ -1,0 +1,6 @@
+@pb 153
+que cette <i>Licence</i> ne vous surprenne pas, que nous vous faisons sentir expressément, que la Septiéme se sauvoit sur une Consonance imparfaite, &amp; que cette Septiéme en est formée de toute façon, puisque la Seconde engendrée de la division de la Tierce majeure, n’est qu’une Septiéme renversée: d’ailleurs, l’oreille peut bien tolerer ce petit défaut (comme l’experience nous le prouve) en faveur du principe qui y subsiste d’un autre côté.
+
+Avant que de donner un Exemple de la <i>Licence</i> proposée, il est bon d’avertir, que, quoique les progressions de Tierce, &amp; de Quinte en montant, soient plus parfaites que celle de Septiéme, sur laquelle nous fondons cette <i>Licence</i>, on ne peut neanmoins tirer aucun avantage de ces deux premieres progressions, pour ce qui est d’y sauver la Dissonance, parce que cette Dissonance ne peut y suivre sa progression naturelle dans les Accords fondamentaux.
+
+@fig <i>Exemple de la Septiéme sauvée d’une autre Septiéme.</i>

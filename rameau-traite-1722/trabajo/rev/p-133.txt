@@ -1,0 +1,9 @@
+@pb 133
+
+@fig EXEMPLE.
+
+L’Exemple A. est bon, &amp; celuy de B. ne vaut rien à l’endroit où la Notte sensible est doublée à C. montant à D. de côté &amp; d’autre, &amp; formant une Quinte superflue entre C. &amp; F. où l’on trouveroit encore une Quarte diminuée, en mettant C. audessus d’F. &amp; si cela peut se souffrir dans un Ton majeure, en ajoûtant pour lors un ♯ à la Notte F. remarquez que le Ton changeroit, &amp; que la Notte tonique prétendue deviendroit pour lors Quatriéme Notte, comme cela se prouve par l’experience; ainsi sa Notte sensible ne seroit plus telle, &amp; deviendroit une Septiéme ordinaire, qui descendroit pour lors, au lieu qu’elle monte à D. comme Septiéme superfluë.
+
+@sec b2-ch-16 chapter
+@h CHAPITRE SEIZIE’ME. <i>Des Consonances Dissonantes, où il est parlé de la Quarte, &amp; de la fausse idée qu’on y a attachée par des Regles hors d’œuvres.</i>
+TOut Accord dissonant ne peut être composé que de l’union des Consonances; &amp; c’est de la comparaison que l’on fait de deux Consonances prises en particulier dans un Accord, que se forme la Dissonance: ainsi dans l’Accord de la Septiéme, composé de l’union de deux Quintes, &amp; de trois Tierces, l’on trouvera que les deux Sons extrêmes seront Dissonans entr’eux, puisqu’ils

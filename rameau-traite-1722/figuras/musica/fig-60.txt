@@ -1,7 +1,5 @@
-# p. 112: cadences rompuës; Basse fondamentale
-staff 1 G2
-staff 2 F4
-staff 3 F4 label="Basse/fondamentale." abbr="B. F."
-1: <c5 f5>/1 <b4 e5>/1 | <a4 d5>/1 <g4 c5>/1 | <f4 b4>/1 <e4 a4>/1 | <f4 b4>/1 <e4 c5>/1 ||
-2: a3/1_{6} g3/1_{6} | f3/1_{6} e3/1_{6} | d3/1_{6} c3/1_{6} | d3/1_{6} c3/1 ||
-3: d3/1{7} e3/1 | b2/1{7} c3/1 | g2/1{7} c3/1{6/5}_"A." | g2/1{7}_"B." c2/1 ||
+# p. 108: exemple de Zarlin, Terza parte, cap. 30, fol. 210
+staff 1 C1
+staff 2 C4
+1: g4/1 f4/1 ||
+2: b3/1{6}~ b3/1{5%} ||

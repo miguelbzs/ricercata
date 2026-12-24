@@ -1,0 +1,10 @@
+@pb 150
+tons pas de dire, que toutes les <i>Licences</i> proposées dans la suite de ce Chapitre ayent été pratiquées par tous les meilleurs Maîtres; que par consequent l’experience doit en autoriser la pratique: nous ajoûtons à cela une preuve tirée d’un principe incontestable, dont même la simplicité nous marque mieux l’évidence, comme on va s’en appercevoir, étant inutile de répeter icy ce qui a été dit aux Chap. VI. &amp; VII. <i>des Cadences rompuës &amp; irregulieres</i>, au Chap. XIII. <i>de la liberté que nous avons de ne point préparer la Dissonance</i>, &amp; aux Chap. X. &amp; XII. <i>des Accords par supposition &amp; par emprunt</i>.
+
+@art 2 ARTICLE SECOND. <i>Des Licences tirées de la Cadence rompuë.</i>
+Outre toutes les Licences que peut produire la Cadence rompuë dans son renversement, il y a encore une certaine suite de Sixte, que l’on n’attribuë qu’au bon goût, &amp; que Zarlin [*]défend précisement, disant, que les Quartes consecutives qui s’y entendent, font à peu près le même effet que plusieurs Quintes, si l’on renverse les Accords, selon l’Exemple qu’il en donne. Cependant nous voyons que, selon nos Regles, cette suite de Sixtes provient de la Cadence rompuë, &amp; de la liberté que nous avons (comme il a été dit au Chapitre XIII.) de ne point préparer la Dissonance dans les progressions fondamentales de la Basse, en montant de Tierce, de Quinte, &amp; de Septiéme.
+@note * Terza parte, cap. 61. f. 291. &amp; 292.
+
+@fig EXEMPLE.
+
+Chaque mesure nous représente une Cadence rompuë, à la reserve de la penultiéme, qui en représente une parfaite, évitée par la

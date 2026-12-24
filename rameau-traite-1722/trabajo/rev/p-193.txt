@@ -1,0 +1,8 @@
+@pb 193
+@fig EXEMPLES.|A trois Temps.
+
+@fig |A deux Temps.
+
+@fig |A quatre Temps.
+
+Il y a encore des mouvemens à deux temps, à quatre temps, &amp; même à six temps inégaux, qui ne different de ces derniers, qu’en ce que l’on partage chaque temps en deux; le premier de ces deux temps valant toûjours le double du second; ainsi pour faire distinguer ces sortes de mouvemens, l’on pourra marquer la valeur des deux premiers temps de chaque mesure par des Nottes équivalantes.

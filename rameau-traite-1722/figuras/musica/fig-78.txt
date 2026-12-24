@@ -1,3 +1,4 @@
-# p. 153: mesures à deux temps (Notte valant un temps avant la Clef); alturas aproximadas
+# p. 153: mesures à quatre temps, avec la Notte qui vaut un temps placée avant la Clef (proposition de Rameau)
+# alturas leídas del grabado, aproximadas en los pasajes de corcheas y semicorcheas
 staff 1 G2 hideclef=1
-1: o:d5/1 !G2 !k3# |i $o=2,m=2/1,k=3# d5/2_"Lentement." f#5/2 e5/4 d5/4 c#5/4 b4/4 || o:b4/2 !G2 !k3# |i $o=2,m=2/2,k=3# d5/4_"Gayement." c#5/4 b4/4 a#4/4 || o:c5/4 !G2 !k1b |i $o=2,m=2/4,k=1b [d5/8_"Vite." d5/8 f5/8 d5/8] | c5/4 g4/4 || sb o:c5/8 !G2 |i $o=2,m=2/8,k=0 c5/8_"Tres vite." g4/8 | [c5/16 d5/16 e5/16 d5/16] ||
+1: o:c5/1 !G2 |i $o=4,m=4/1 c5/4_"Tres lentement." d5/4 e5/4 f5/4 g5/1 f5/2 e5/2 d5/4 c5/4 b4/4 a4/4 || o:d5/2 !G2 |i $o=4,m=4/2 d5/2_"Lentement." c5/2 bb4/4 a4/4 [g4/8 bb4/8 a4/8 g4/8] || sb o:g4/4 !G2 |i $o=4,m=4/4 g4/4_"Un peu vif ou gay." [a4/8 b4/8] [a4/8 b4/8] c5/8 r/8 || o:e5/8 !G2 !k2# |i $o=4,m=4/8,k=2# e5/8_"Vite." d5/8 e5/8 f#5/8 | [b4/16 a4/16 b4/16 c#5/16] [b4/16 a4/16 g4/16 g4/16] [e4/16 f#4/16 g4/16 a4/16] [g4/16 f#4/16 b4/16 c#5/16] ||

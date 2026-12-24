@@ -1,0 +1,8 @@
+@pb 191
+@fig EXEMPLES.|A quatre Temps.
+
+@fig |A deux Temps.
+
+@fig |A trois Temps.
+
+Il sera inutile de mettre ces mots <i>lentement</i>, <i>vif</i> &amp;c. parce que cela est désigné par la lenteur ou par la vitesse naturelle aux Nottes placées à la tête de chaque Piece; mais le triste &amp; le lugubre étant naturels aux mouvemens lents; le tendre &amp; le gracieux aux mouvemens lents &amp; gais; le furieux aux mouvemens très-vifs &amp;c. l’on peut y ajoûter ces mots, quand l’expression le demande.

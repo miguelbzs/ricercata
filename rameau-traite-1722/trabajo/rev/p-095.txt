@@ -1,0 +1,6 @@
+@pb 95
+
+@fig EXEMPLES.
+
+Après avoir remarqué l’uniformité de ces deux Exemples, à l’exception de la Dissonance mineure qui d’un côté ne descend que d’un semi-Ton, &amp; de l’autre descend d’un Ton, pendant que la Dissonance majeure monte toûjours d’un semi-Ton de la Tierce majeure à l’Octave; si l’on retranche la Basse fondamentale, &amp; que l’on mette alternativement à sa place l’une des autres parties, l’on trouvera tous les Accords renversez de ceux-cy, dont l’Harmonie sera toûjours bonne, parce que si la Basse fondamentale en est retranchée, elle y est toûjours sous-entenduë; &amp; les differentes Dissonances qui s’y feront entendre, par rapport à la differente situation de ces parties, suivront indispensablement la progression qui leur est déterminée dans les premiers Accords; la majeure montera toûjours d’un semi-Ton sur la Notte tonique ou sur son Octave, &amp; la mineure descendra toûjours sur la Tierce majeure ou mineure de cette Notte tonique; rien n’est plus évident, [*]&amp; Zarlin même nous en fournit la preuve dans ses Exemples de la fausse-Quinte &amp; du Triton, dont il fait remarquer le renversement sans y songer.
+@note * Terza parte, cap. 61. f. 293.

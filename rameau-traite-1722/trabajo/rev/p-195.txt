@@ -1,0 +1,14 @@
+@pb 195
+que la disposition des mesures à quatre temps inégaux, soit la même que celle des mesures à deux temps, où l’on fait passer trois Nottes d’égale valeur pour chaque temps; ainsi des mesures à six temps inégaux avec celles à trois temps, où l’on fait passer encore trois Nottes d’égale valeur pour chaque temps, &amp; de celles à deux temps inégaux avec celles à trois temps ordinaires; mais il est facile de les distinguer par la difference des Nottes que nous mettons à la tête de chaque Air.
+
+La mesure à six temps inégaux n’est pas fort en usage, par la difficulté qu’il y a à la battre: Ceux qui voudront cependant s’en servir (car il est certain qu’elle convient à des expressions particulieres) pourront frapper le premier temps, baisser la main au deuxiéme par un mouvement du poignet, &amp; la baisser encore plus au troisiéme par un mouvement du bras, en le levant ensuite pour les autres temps, comme dans la mesure à quatre temps.
+
+@sec b2-ch-24 chapter
+@h CHAPITRE VINGT-QUATRIE’ME. <i>De la proprieté des Modes &amp; des Tons.</i>
+NOus avons déja dit qu’il n’y avoit que deux Modes, le <i>majeur</i> &amp; le <i>mineur</i>, &amp; chacun de ces Modes pouvant se prendre sur chaque Notte du systême chromatique, l’on peut dire qu’il y a vingt-quatre Tons, parce que l’on donne le nom de Ton à la Notte qui sert de Principale à un Mode.
+
+Le Mode majeur suit la nature de la Tierce majeure, &amp; le Mode mineur suit celle de la Tierce mineure; mais la differente situation des semi-Tons, qui sont répandus dans l’Octave de chaque Notte, que l’on peut prendre pour principale ou tonique, cause une certaine difference dans la Modulation de ces Octaves, dont il est à propos d’expliquer la proprieté.
+
+Le Mode majeur pris dans l’Octave des Nottes, <i>Ut</i>, <i>Ré</i> ou <i>La</i>, convient aux Chants d’allegresse &amp; de rejoüissance; dans l’Octave des Nottes <i>Fa</i> ou <i>Si</i> ♭, il convient aux tempestes, aux furies &amp; autres sujets de cette espece. Dans l’Octave des Nottes <i>Sol</i> ou <i>Mi</i>, il convient également aux Chants tendres &amp; gais; le grand &amp; le magnifique ont encore lieu dans l’Octave des Nottes <i>Ré</i>, <i>La</i> ou <i>Mi</i>.
+
+Le Mode mineur pris dans l’Octave des Nottes <i>Ré</i>, <i>Sol</i>, <i>Si</i> ou <i>Mi</i>, convient à la douceur &amp; à la tendresse; dans l’Octave des Nottes <i>Ut</i> ou <i>Fa</i>, il convient à la tendresse &amp; aux plaintes; dans l’Octave des Nottes <i>Fa</i> ou <i>Si</i> ♭, il convient aux Chants lugubres. Les autres Tons ne sont pas d’un grand usage, &amp; l’experience est le plus sûr moyen d’en connoître la proprieté.

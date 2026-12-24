@@ -1,3 +1,5 @@
-# p. 148: exemple de Zarlin (Quarta parte, cap. 13): mode principal et collateral sur Ut (lectura aproximada)
-staff 1 G2
-1: g5/1 c5/1_"d" e4/1"b" <c4 c5>/1_"a" |.
+# p. 137: Disson. min. / Disson. maj. (claves de do leídas por la posición de la caja; lectura dudosa)
+staff 1 C2 label="Disson./min."
+staff 2 C4 label="Disson./maj."
+1: d4/2 a3/2 | s/1 ||
+2: b3/2 e4/2 | s/1 ||

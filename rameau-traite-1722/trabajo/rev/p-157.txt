@@ -1,0 +1,16 @@
+@pb 157
+vée en ce cas, que de l’Octave. <i>Exemple.</i> {figb}
+
+Si l’on rapporte à present cette suite d’Accords à celle dont elle dérive, l’on verra que la Neuviéme n’est qu’une Septiéme, &amp; que la Septiéme, n’est qu’une Quinte, dont la progression sera conforme à celle qui vient de paroître: Car nous avons remarqué précisément que l’Accord de la Neuviéme ne provenoit que d’un Son ajoûté à la Basse, qui suppose le fondamental qui se trouve immediatement au dessus.
+
+@fig EXEMPLE.
+
+Le Guidon {fig} marque le Son surnumeraire de la Neuviéme au dessus duquel le Son fondamental est representé par une Notte.
+
+Si l’on avoit consideré l’Accord de la Neuviéme dans son tout, pour en fixer la progression; ou l’on auroit défendu de sauver la Neuviéme de la Tierce, ou l’on auroit permis de sauver la Septiéme de l’Octave, puisque l’un ne peut être sans l’autre: mais bien plus, si l’on avoit consideré cet Accord dans son origine, l’on n’auroit pû se dispenser d’admettre les deux précédentes progressions, puisqu’elles sont les plus naturelles: Donc ou la Septiéme peut être sauvée de l’Octave, ou l’Accord de la Neuviéme ne doit pas être reçû.
+
+La Septiéme peut se sauver encore de l’Octave dans une Harmonie renversée.
+
+@fig EXEMPLE.
+
+Pour revenir aux deux Octaves, ou aux deux Quintes <i>simulées</i>,

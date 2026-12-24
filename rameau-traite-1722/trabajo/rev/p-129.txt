@@ -1,0 +1,14 @@
+@pb 129
+subsistent toûjours dans les accords qui en dérivent; de sorte que l’intervale déterminé par la regle, n’est tel qu’à l’égard de l’accord sur lequel elle est fondée, &amp; non pas à l’égard de celuy qui en dérive; ainsi la Tierce, la Quinte ou l’Octave pouvant devenir Sixte, Quarte, &amp;c. dans un accord renversé, l’on ne doit plus regarder cette Sixte ny cette Quarte comme telles, mais comme representant les intervales premiers sur lesquels la regle a été établie. Aussi dès que la regle est une fois posée, nous ne devons plus nous guider que par la <i>Modulation</i>, où l’on apperçoit facilement qu’une telle suite d’accords provient d’une telle autre; &amp; que par consequent les intervales renversez doivent y suivre toûjours la progression déterminée à ceux qu’ils representent, &amp; que nous avons proposez pour principe, sinon l’on pourroit dire que cette suite d’accords ne vaut rien, parce que la Sixte mineure y monte sur l’Octave.
+
+@fig EXEMPLE.
+
+Mais selon l’Harmonie fondamentale, ce n’est plus la Sixte, &amp; c’est l’Octave qui monte sur la Quinte.
+
+@fig EXEMPLE.
+
+L’on ne voudroit pas encore souffrir que la Tierce mineure montât sur l’Octave de cette façon.
+
+@fig
+
+Cependant ce n’est pas la Tierce, &amp; c’est la Quinte qui monte sur la Tierce, selon l’Harmonie fondamentale.

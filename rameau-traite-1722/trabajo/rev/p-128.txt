@@ -1,0 +1,13 @@
+@pb 128
+
+@fig EXEMPLE.
+
+L’on pourroit bien donner simplement l’Accord parfait ou celuy de la Septiéme à la Notte, dont la Quinte suit la Tierce majeure; mais cela ne peut se faire que par licence; car nous avons remarqué dans l’Harmonie naturelle, que la progression de la Basse fondamentale devoit être consonante; ce qui ne se trouveroit point icy.
+
+D’ailleurs nous devons remarquer, qu’outre la progression naturelle aux Tierces, la majeure doit descendre sur la Quinte dans une <i>Cadence irreguliere</i> d’un Mode majeur, parce que ne formant pas pour lors, Dissonance avec la Sixte qui peut luy être jointe, sa progression n’est limitée que par la Consonance dont elle approche le plus, qui est la Quinte en ce cas.
+
+@fig EXEMPLE.
+
+Il faut bien prendre garde au vray sens de la Regle, qui ne défend pas de faire monter la Tierce mineure, ny de faire descendre la majeure, mais qui dit seulement, que le propre &amp; la nature de celle-cy est de monter sur l’Octave, &amp;c.
+
+Les regles qui tirent leur origine d’une Harmonie fondamentale

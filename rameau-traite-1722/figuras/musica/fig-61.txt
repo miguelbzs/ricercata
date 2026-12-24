@@ -1,15 +1,7 @@
-# p. 115: Exemple de la Septiéme sauvée d’une autre Septiéme (le guidon du grabado se omite)
-staff 1 G2 label="Partie/ajoûtée." abbr="P. aj."
-staff 2 G2
-staff 3 G2
-staff 4 G2
-staff 5 C1
-staff 6 F4 label="Basse-/côtinuë." abbr="B. c."
-staff 7 F4 label="Basse/fôdamen-/tale." abbr="B. F."
-1: g5/1_{6/4} | g5/1_{2} g5/1_{7} | g5/1_{2} ||
-2: e5/1_{6} | e5/1_{6} d5/1_{6}_"N." | c5/1{6/5} ||
-3: c5/1 | c5/1{6/5}_"L." g4/1{7}_"M." | g4/1_{2} ||
-4: g4/1{6/4} | g4/1{2}_"C." f4/1{4x}_"D." | e4/1{6} ||
-5: e4/1{6/4} | e4/1{7}_"H." f4/1{5%}_"J." | g4/1{6} ||
-6: e3/1{6} | f3/1_{9}_"F." g3/1_{7}_"G." | a3/1_{7} ||
-7: c3/1 | a2/1{7}_"A." g2/1{7}_"B." | a2/1{7} ||
+# p. 112: cadences rompuës; Basse fondamentale
+staff 1 G2
+staff 2 F4
+staff 3 F4 label="Basse/fondamentale." abbr="B. F."
+1: <c5 f5>/1 <b4 e5>/1 | <a4 d5>/1 <g4 c5>/1 | <f4 b4>/1 <e4 a4>/1 | <f4 b4>/1 <e4 c5>/1 ||
+2: a3/1_{6} g3/1_{6} | f3/1_{6} e3/1_{6} | d3/1_{6} c3/1_{6} | d3/1_{6} c3/1 ||
+3: d3/1{7} e3/1 | b2/1{7} c3/1 | g2/1{7} c3/1{6/5}_"A." | g2/1{7}_"B." c2/1 ||

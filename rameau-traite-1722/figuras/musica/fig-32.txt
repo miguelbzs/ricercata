@@ -1,15 +1,12 @@
-# p. 75: acordes por suposición; la taille representa la Basse fondamentale
-staff 1 C1
-staff 2 C1
+# p. 71: «Exemple du tout». Las cuatro partes superiores pueden servir de bajo: cada una lleva su cifrado.
+# Rombos sin plica = redondas (dos por compás); con plica = blancas.
+staff 1 G2
+staff 2 G2
 staff 3 C1
-staff 4 C1
-staff 5 C4 label="Taille qui represente/la B. F. dans les Accords/par supposition." abbr="Taille"
-staff 6 F4 label="Basse des Accords/par supposition." abbr="B. supp."
-staff 7 F4 label="Basse fonda-/mentale." abbr="B. F."
-1: a4/1 a4/1 | a4/1 g4/1 | a4/1 a4/1 | a4/1 a4/1 | a4/1 a4/1 | a4/1 ||
-2: a4/1 a4/1 | a4/1 g4/1 | g4/1 f4/1 | g4/1 f4/1 | e4/1 g4/1 | f#4/1 ||
-3: f4/1 f4/1 | f4/1 e4/1 | e4/1 d4/1 | e4/1 d4/1 | e4/1 e4/1 | d4/1 ||
-4: d4/1 d4/1 | d4/1 d4/1 | c#4/1 d4/1 | c#4/1 d4/1 | d4/1 c#4/1 | d4/1 ||
-5: a3/1 a3/1 | bb3/1_{7} bb3/1 | a3/1_{7} a3/1 | a3/1_{7} a3/1 | a3/1_"A" a3/1 | a3/1 ||
-6: d3/1 f3/1_{6} | g3/1_{9/b} e3/1_{7/5%} | f3/1_{5x} d3/1_{3} | d3/1_{7x} d3/1_{8} | a2/1{4} a2/1{7/x} | d3/1 ||
-7: d3/1 d3/1 | bb3/1 e3/1{7}_"B" | a3/1_{7/x}_"B" d3/1_"B" | a3/1_{7/x}_"D" d3/1_"B" | e3/1{7}_"C" a2/1{7/x}_"B" | d2/1_"B" ||
+staff 4 F4
+staff 5 F4
+1: g5/1{6/4} | g5/1{2} f5/1{6/5} | f5/1{4x} e5/1{5} | f5/2{b6/5} d5/2~{7} d5/1{6b/2} | c5/1{6/5} b4/1{7} | c#5/1{5%} cn5/1{x4} | b4/1{6} bb4/1{4x} | a4/1{6} a5/1{6/4}_"X" | a5/1{7/x} a5/1{2b} | g5/1{7/b} bn5/1{4x} | a5/1{6x} g5/1{7} | g5/1{6/4} |.
+2: e5/1{6} | e5/1{6x} d5/1{7} | d5/1{6x} c5/1{7b} | c5/2^{2} bb4/2^ bb4/1{6x} | a4/1{7} a4/1{2} | g4/1{4x} f#4/1{5%} | g4/1{6/b}_"X" g5/1 | f5/1{6} f5/1{4x/6} | g5/1{2} f5/1 | f5/1 e5/1{5%} | f5/1{6/5} f5/1{4x} | e5/1{6} |.
+3: c5/1 | c5/1{6/5} c5/1{2} | b4/1{5%} bn4/1{4x} | a4/1{6x} g4/1{6/5/n} | g4/1{2} f4/1{6x} | e4/1{6x}_"Y" d4/1{7/x} | d4/1{6/4} c4/1{7b} | c4/1{6/4} d4/1 | c#4/1{5%} d4/1{6b} | d4/1{6b} c4/1{7} | c4/1{2} b3/1{5%} | c4/1 |.
+4: c3/1 | a2/1{7} d3/1{7} | g2/1{7} c3/1{7b} | f3/1{6/5}_"B" e3/1{7/5%}_"C" | e3/1{6x}_"D" d3/1{6/5}_"E" | a3/1{7/x}_"Z" a3/1{6x} | g3/1 e3/1{7b} | f3/1 d3/1 | a2/1{7/x} bb2/1{7} | bb2/1{6/5}_"R" c3/1{7} | f2/1{6/5}_"S" g2/1{7}_"T" | c3/1 |.
+5: c3/1_"Basse fond." | a2/1{7}_"A" d3/1{7}_"A" | g2/1{7}_"A" c2/1{7n}_"B" | d2/1{7}_"C" e2/1_"D" | a2/1{7}_"E" d2/1{6/5}_"F" | a2/1{7/x}_"G" d3/1{7b/x}_"H" | g2/1 c3/1{7b} | f2/1_"I" d2/1_"L" | a2/1{7/x}_"M" bb2/1{7}_"N" | g2/1{b7}_"O" c2/1{7}_"P" | d2/1{7}_"Q" g2/1{7}_"S" | c2/1_"U" |.

@@ -1,0 +1,10 @@
+@pb 160
+
+@art 5 ARTICLE CINQUIE’ME. <i>Que la Septiéme peut être accompagnée de la Sixte.</i>
+L’on pratique quelquefois la Septiéme avec la Sixte, dont il se forme, à la verité un Accord très-dur, &amp; la seule raison qui puisse le rendre supportable, est qu’il ne se fait qu’en passant, &amp; que les Sons ingrats dont il est composé sont permanens, ayant lieu dans les Accords qui les précedent, &amp; qui les suivent; outre que le Son de la Basse n’y est admis pour lors que par supposition.
+
+@fig EXEMPLE.
+
+@fig AUTRE EXEMPLE.
+
+Il est bon de remarquer qu’un Son permanent se dérobe en quelque façon à nôtre attention, lorsqu’on en fait passer plusieurs autres au-dessus de luy, dont la diverse progression est conforme aux Regles les plus naturelles; ce qui se trouve icy de même que dans la <i>partie ajoûtée</i> à l’Exemple de l’Article précédent; &amp; ce qui se trouve encore dans tous ces <i>coliers de Musettes</i>, &amp; de <i>Vielles</i>, qui paroissent en France, &amp; ailleurs, dont nous donnons une idée dans nos Regles du <i>Chromatique</i>, Livre troisiéme, &amp; dans celles du <i>Point d’Orgue</i>, Livre quatriéme.

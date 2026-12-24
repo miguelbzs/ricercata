@@ -1,0 +1,7 @@
+@pb 103
+
+@fig EXEMPLES.
+
+Pour que la Notte qui termine cette Cadence puisse passer pour Dominante, il n’y a qu’à luy donner toûjours la Tierce majeure; la difference du Mode ne pouvant paroître pour lors que dans la Tierce de la Notte tonique, qui doit preceder en ce cas la Dominante.
+
+Le S<sup>r</sup> Masson qui ne parle point comme nous de cette Cadence, en donne cependant un Exemple, mais par renversement, &amp; dans des Accords dont il ignore l’origine; car il traite de <i>Triton</i> (A,) ce qui n’est au fond qu’une <i>Quarte</i>, qui se trouve alterée par rapport à la Modulation; mais bien plus, ce qui n’est qu’une Sixte à l’égard de la Basse fondamentale.

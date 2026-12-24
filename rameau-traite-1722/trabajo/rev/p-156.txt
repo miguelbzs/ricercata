@@ -1,0 +1,11 @@
+@pb 156
+Maîtres du Siecle, ils vous en rendront encore un nouveau temoignage.
+
+Il n’y a pas de doute que les Licences continuës dans le dernier Exemple ne soient un peu dures; aussi ne doit-on les employer que très-rarement, &amp; avec tout le discernement dont un habile homme est capable: une preuve même de leur perfection, c’est qu’il est très-difficile de les accompagner correctement, &amp; sans faute. Aussi ne sera-t-il pas inutile aux Compositeurs de voir la maniere dont nous disons qu’il faut s’y prendre en ce cas, parce que nous y prescrivons en même-temps les veritables Accords qui devroient être entendus selon l’Harmonie naturelle.
+
+@art 4 ARTICLE QUATRIE’ME. <i>Que la Septiéme peut être encore sauvée de l’Octave.</i>
+La Septiéme, qui est la premiere de toutes les Dissonances, s’en distingue en ce qu’elle peut être non seulement préparée par toutes les Consonances, mais en ce qu’elle peut encore en être sauvée, à l’exception de la Quarte renversée de la Quinte, qui ne peut servir qu’à sauver la Seconde dans une Harmonie renversée de celle où cette Septiéme peut être sauvée de la Quinte.
+
+La Tierce, la Quinte, &amp; l’Octave préparent la Septiéme; &amp; la seule Tierce doit la sauver dans une Harmonie fondamentale, &amp; naturelle: Cependant la Licence de la Cadence rompuë, qui introduit une varieté charmante, nous oblige de sauver encore cette Septiéme par la Quinte; où l’on peut remarquer que ces deux manieres de la sauver, se rencontrent dans les progressions de la Basse en descendant de Quinte, &amp; de Septiéme; si bien que la progression de cette Basse en descendant de Tierce, étant plus parfaite que celle qui descend de Septiéme, nous sommes obligez de chercher si cette Septiéme ne pourroit pas encore être sauvée par quelques nouvelles Consonances dans cette derniere progression; aussi nous voyons qu’elle peut fort bien y être sauvée de l’Octave, quoiqu’il s’y rencontre une espece de deux Octaves consécutives; mais avant que de refuter la fausse-idée que l’on se fait de ces deux Octaves, qui sont simulées en ce cas, nous allons tâcher de prouver cette derniere façon de sauver la Septiéme.
+
+Tous les Musiciens conviennent que la Neuviéme peut être sauvée de la Tierce, lorsque la Basse descend de Tierce; donc la Septiéme qui fait partie de l’Accord de la Neuviéme, ne peut être sau-

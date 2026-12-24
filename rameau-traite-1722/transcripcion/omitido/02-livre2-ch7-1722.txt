@@ -1,0 +1,30 @@
+@sec b2-ch-7 chapter
+@h CHAPITRE SEPTIE’ME. <i>De la Cadence irreguliere.</i>
+AU lieu que la <i>Cadence parfaite</i> se termine de la dominante à la Notte tonique; celle-cy au contraire se termine de la Notte tonique à sa dominante, d’où nous luy donnons le nom <i>d’irreguliere</i>.
+
+L’Accord parfait est seul affecté aux Nottes de la basse fondamentale, dont se forment toutes les Cadences; mais la même raison qui nous a fait alterer le premier Accord parfait des deux précedentes Cadences par l’addition d’un nouveau Son, d’où provient la dissonance; ne pourroit-elle pas nous servir aussi à l’égard de celle-cy. Si nous avons prévû que la dissonance convenoit à la premiere Notte d’une Cadence; nous ne croyons pas qu’il faille icy la fuïr plûtôt que de la chercher, lorsque nous n’avons que cette occasion pour l’employer.
+
+Cette dissonance que nous ajoûterons icy, ne sera point-elle contre le Son fondamental? ce sera une Sixte qui est consonante, mais qui formera dissonance avec la Quinte de ce Son fondamental; &amp; s’il semble que nous nous contredisions en cette occasion, vû que nous avons avancé que la septiéme étoit la source de toutes les dissonances; l’on verra néanmoins que l’Accord dissonant formé de cette Sixte ajoûtée à l’Accord parfait, n’est autre que celuy de la grande Sixte renversée de celuy de la Septiéme. <i>Voyez Livre premier</i>, Chap. VIII. Art. IV. page 39.
+
+Il est vray que la dissonance ajoûtée icy ne suivra pas la progression naturelle à la septiéme, en quoy le terme <i>d’irregulier</i> peut luy convenir aussi-bien qu’à la Cadence où elle a lieu; mais si l’on se souvient de ce que nous avons dit au sujet de la Dissonance mineure également formée de la Septiéme &amp; de cette Sixte ajoûtée, laquelle semble n’être engendrée que pour adoucir l’imperfection de la Tierce, sur laquelle cette Dissonance va mourir; l’on trouvera encore icy la verité de cette remarque; cette Sixte ajoûtée se sauvant en montant sur la Tierce, au lieu que la Septiéme s’y sauve en descendant. Nous expliquons la raison de cette difference au Chap. XVIII.
+
+Comme c’est le propre de la quatriéme Notte de porter un accord de grande Sixte, &amp; que celuy de la Notte tonique est de porter le parfait; on peut prendre le change en cette occasion, en formant encore cette <i>Cadence irreguliere</i> de ces deux dernieres Nottes.
+
+@pb 103
+
+@fig EXEMPLES.
+
+Pour que la Notte qui termine cette Cadence puisse passer pour Dominante, il n’y a qu’à luy donner toûjours la Tierce majeure; la difference du Mode ne pouvant paroître pour lors que dans la Tierce de la Notte tonique, qui doit preceder en ce cas la Dominante.
+
+Le S<sup>r</sup> Masson qui ne parle point comme nous de cette Cadence, en donne cependant un Exemple, mais par renversement, &amp; dans des Accords dont il ignore l’origine; car il traite de <i>Triton</i> (A,) ce qui n’est au fond qu’une <i>Quarte</i>, qui se trouve alterée par rapport à la Modulation; mais bien plus, ce qui n’est qu’une Sixte à l’égard de la Basse fondamentale.
+
+@pb 104
+
+@fig EXEMPLE|<i>Du S<sup>r</sup>. Masson, où l’on connoîtra par le moyen de la Basse fondamentale que nous y ajoûtons, que la</i> Cadence <i>irreguliere y est renversée.</i>
+
+Au reste, cette Sixte ajoûtée peut toûjours être retranchée de l’Accord parfait, puisque nous ne l’a devons qu’au bon goût; mais la diversité qu’elle cause, la facilité qu’elle apporte dans une composition à 4, à 5, &amp; à 6 parties, &amp; les chants agreables qui en naissent, doivent nous la faire souhaiter, plûtôt que de la rejetter, &amp; nous ne pouvons que loüer ceux qui l’ont pratiquée les premiers.
+
+Il étoit à propos de parler de ces trois Cadences avant toute chose, pour prouver que l’Harmonie ne consiste que dans l’Accord parfait &amp; dans celuy de la Septiéme, puisque toute la diversité qu’on peut y apporter ne provient que du renversement de ces Accords, pouvant encore faire entendre le Dissonant par supposition ou par emprunt; mais sa progression est toûjours conforme à celle que nous luy avons donnée dans ces dernieres Cadences, sur tout à l’égard des parties qui font dissonance entr’elles; &amp; si-tôt que l’on connoît l’origine d’un Accord dissonant, il n’est pas difficile de sçavoir celuy qui doit le suivre; de quelque maniere que la Basse soit disposée pour ce qui est de l’Accord consonant, sa route est moins limitée, &amp; quand on sçaura ce que c’est que moduler, sur quelles Nottes d’un Ton les Accords dérivez doivent se faire, com-
+
+@pb 105
+ment l’on prepare &amp; l’on sauve les Dissonances, &amp; à quelles sortes de progressions de la Basse le tout doit se conformer, l’on verra combien la connoissance de ces trois précédentes Cadences est necessaire, puisque les differentes progressions de toutes les Dissonances y sont renfermées.

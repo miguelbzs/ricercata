@@ -1,3 +1,3 @@
-# p. 156: mesures à deux temps inégaux (deux Nottes avant la Clef: le premier temps vaut le double du second); alturas aproximadas
+# p. 155: mesures à quatre temps où chaque temps vaut trois Nottes égales; alturas aproximadas
 staff 1 G2 hideclef=1
-1: o:c5/1 o:c5/2 !G2 |i $o=2,m=3/1 c5/1_"Lentement." d5/2 | e5/1 c5/2 || o:c5/2 o:c5/4 !G2 |i $o=2,m=3/4 d5/2_"gracieusement." a4/4 | [d5/8 c5/8 b4/8 a4/8] f5/4 || o:a4/4 o:a4/8 !G2 |i $o=2,m=3/8 b4/4_"Gay." b4/8 | g#4/4 a4/8 || sb o:g4/8 o:g4/16 !G2 !k2# |i $o=2,m=3/16,k=2# g4/8_"Vite." b4/16 | [f#4/16 g4/16 a4/16] ||
+1: o:f5/1. !G2 !k1b |i $o=4,m=12/2,k=1b f5/2_"Tres lent." c5/2 c5/2 a4/2 bb4/2 c5/2 g4/2 a4/2 bb4/2 c5/2 a4/2 f4/2 || o:a4/2. !G2 !k3# |i $o=4,m=12/4,k=3# a4/4_"Lent." f#5/4 f#5/4 e5/4 e5/4 d5/4 c#5/4 d5/4 e5/4 f#5/4 b4/4 b4/4 || sb o:g5/4. !G2 !k1# |i $o=4,m=12/8,k=1# [g4/8_"Gay." a4/8 b4/8] [g5/8 g5/8 f#5/8] [g5/8 e5/8 d5/8] [g5/8 g5/8 g5/8] || o:b4/8. !G2 !k4# |i $o=4,m=12/16,k=4# [e5/16_"Vite." e5/16 e5/16] [c#5/16 b4/16 g#4/16] [f#4/16 g#4/16 a4/16] [b4/16 c#5/16 e5/16] ||

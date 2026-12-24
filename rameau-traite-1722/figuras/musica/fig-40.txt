@@ -1,7 +1,17 @@
-# p. 86: A & B, dissonances mineures preparées; C, dissonance majeure qui ne peut être preparée
+# p. 84: basses de Masson; basse dont la finale est naturelle; Basse fondamentale
 staff 1 G2
 staff 2 G2
-staff 3 F4
-1: f5/2v~ | f5/2v f5/2v~_"A" | e5/1 ||
-2: c5/2v~ | c5/2v"B" b4/2v"C" | c5/1 ||
-3: f3/2v | d3/2v{7} g3/2v_{7} | c3/1 ||
+staff 3 G2
+staff 4 G2
+staff 5 F4 label="Basses/de Masson." abbr="Masson"
+staff 6 F4
+staff 7 F4 label="Basse dont/la finale est/naturelle." abbr="B. nat."
+staff 8 F4 label="Basse fondamentale." abbr="B. F."
+1: g5/2v_{6/4} f5/2v_{4x}_"D" e5/1_{6}_"F" ||
+2: e5/2v_{6} f5/2v_{4x}_"D" e5/1_"E" ||
+3: e5/2v_{6} d5/2v_{6x}_"G" c5/1_"H" ||
+4: c5/2v d5/2v_{6x}_"G" c5/1_"H" ||
+5: c3/2^_"B" b2/2^ c3/1 ||
+6: g2/2^{6}~ g2/2^{7} g2/1{6/4} ||
+7: g2/2^{6/4} g2/2^{7} c3/1 ||
+8: c2/2^"S" g2/2^"T" c2/1 ||

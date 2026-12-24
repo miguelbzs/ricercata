@@ -1,4 +1,4 @@
-# p. 167: l’Accord de la Septiéme selon M. de Brossard (Dictionnaire, art. Settima); chiffres 7 6 4 2 1 à la marge; lectura aproximada
+# p. 166: la prétendue Septiéme superfluë de M. de Brossard, entre Si ♭ et La ♯
 staff 1 F4
 
-1: <a2 g3>/2_"7 6 4 2 1" <a2 d3 f3>/2 b2/1 |
+1: <bb2 a#3>/1 |

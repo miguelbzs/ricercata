@@ -1,4 +1,5 @@
-# p. 120: pequeño ejemplo de dos voces cruzadas (corcheas de paso); lectura aproximada
-staff 1 F4
-1: b3/2^ a3/2^ || a3/2^ b3/2^ ||
-1.2: g3/4v f3/8v d3/8v a2/2v || a2/2v c3/8v d3/8v e3/4v ||
+# p. 119: Basse renversée et Basse fondamentale
+staff 1 F4 label="Basse renversée." abbr="B. renv."
+staff 2 F4 label="Basse fondamentale." abbr="B. F."
+1: <b2 a3>/1"7" <g2 g3>/1"8" ||
+2: <b2 a3>/1"7" <e2 g3>/1"3" ||

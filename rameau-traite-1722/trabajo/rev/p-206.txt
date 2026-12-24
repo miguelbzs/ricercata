@@ -1,0 +1,12 @@
+@pb 206
+tinguant ensuite en diminuée &amp; en superfluë, comme on voit que cela ne peut se faire autrement?
+
+Nous pouvons confirmer encore ceci par les mêmes inconveniens qui se rencontrent dans la Quinte &amp; dans la Quarte. Lorsque l’on donne un Accord de Septiéme à une seconde Notte d’un Ton mineur, la fausse-Quinte qui doit s’y rencontrer naturellement, est-elle en effet cette fausse-Quinte que nous pratiquons ordinairement; trouvons-nous que le Son grave de cet intervale doive monter d’un semi-Ton, comme c’est sa proprieté, lorsqu’il provient de la Tierce majeure? Nous sentons au contraire qu’il peut rester sur le même degré, ou plûtôt qu’il doit descendre de Quinte, pendant que le Son aigu de cette fausse-Quinte descend, parce qu’elle n’est point ici l’objet de l’Accord, &amp; que tout y suit la progression que la Septiéme y détermine; trouvons-nous encore que le Triton doive monter, aprés avoir été entendu dans un Accord de petite Sixte sur une sixiéme Notte d’un Ton mineur? nous trouvons au contraire qu’il reste sur le même degré; &amp; cela, parce que (comme nous l’avons déja dit au premier Livre;) ces intervales occupent ici la place de ceux qui devroient s’y rencontrer naturellement, n’y étant soufferts que par rapport à la Modulation; mais on n’a pas encore dit qu’on appellât, en ce cas, la fausse-Quinte, une Quinte mineure, ni le Triton, une Quarte majeure: Ce sont des épithetes absolument défenduës pour ces Intervales, qui sont en effet Justes &amp; Parfaits; ainsi l’on ne peut accorder ces épithetes à la Septiéme, qui ne devient majeure, que par rapport à la Modulation; sinon il faudra les accorder également à tous les intervales.
+
+Les Tierces sont les arbitres de la Modulation, la Quinte, la Quarte &amp; la Septiéme, qui peuvent s’y rencontrer majeures ou mineures, selon ce que nous venons de dire, ne font que suivre en cela ce qui leur est déterminé par cette Modulation, &amp; n’y déterminent rien; donc si l’on distingue le Mode en <i>majeur</i> &amp; en <i>mineur</i>, ces termes ne doivent être appropriez qu’aux Intervales qui en déterminent l’ordre &amp; la progression.
+
+Ce que nous avons dit de la Septiéme, doit s’entendre aussi de la Seconde &amp; de la Neuviéme, en ce que la Seconde est renversée de la Septiéme, &amp; que la Neuviéme n’est qu’une replique de la Seconde, ou que selon l’Harmonie fondamentale elle represente toûjours la Septiéme.
+
+Pour ce qui est de la Onziéme dite Quarte, son Intervale ne change jamais.
+
+@end FIN DU SECOND LIVRE.

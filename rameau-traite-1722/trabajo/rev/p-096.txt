@@ -1,0 +1,8 @@
+@pb 96
+
+@fig <i>Exemple de Zarlin, auquel nous ajoûtons la Basse fondamentale.</i>
+
+Si l’on prend à part les deux parties superieures, l’on y trouvera le Triton marqué par un (A), &amp; la fausse-Quinte par un (B); si on les compare ensuite à la partie qu’il appelle <i>Basso</i>, l’on trouvera que le Triton en fait la Sixte majeure, qui monte d’un semi-Ton sur l’Octave; &amp; si on les compare enfin à nôtre Basse fondamentale, l’on trouvera que le Triton en fait la Tierce majeure, &amp; que la fausse-Quinte en fait la Septiéme, dont la progression est conforme à nôtre regle précédente; de sorte que ces differents Accords nous representent toûjours la cadence parfaite, puisque leur progression ne change point, &amp; que le fondement y subsiste toûjours, quoique sous-entendu; autrement la Piece de Musique seroit remplie de confusion &amp; de dissonances, [a]Zarlin le pense quand il le dit, &amp; l’oublie dans l’execution; s’il dit encore que la progression naturelle [b]de la partie la plus grave dans les cadences parfaites, est de descendre de Quinte; il en donne une Exemple, où la partie superieure monte toûjours de la Tierce majeure à l’Octave (A); [c]dans un autre endroit pendant que cette Tierce majeure de la dominante monte, la Quinte de cette
+@note a Terza parte, cap. 58. f. 282.
+@note b Cap. 5. f. 251.
+@note c F. 251.

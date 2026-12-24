@@ -1,0 +1,12 @@
+@pb 106
+fondement, il sera toûjours le même; les Basses fondamentales que nous avons soin de mettre au dessous de tous nos Exemples, en sont une preuve certaine, ne s’agissant que de rendre les choses sensibles, comme nous esperons de le faire.
+
+@sec b2-ch-9 chapter
+@h CHAPITRE NEUVIE’ME. <i>De la maniere d’éviter les Cadences, en les imitant.</i>
+C’Est déja éviter les Cadences, que de ne les imiter qu’en partie; mais nous nous servons plus précisément du terme <i>d’éviter</i>, dans les accords où il est permis d’alterer ceux dont se forment les Cadences. Cette maniere est infinie, quoiqu’on puisse la reduire à un principe tres-simple, selon l’explication suivante.
+
+L’accord consonant peut être alteré par l’addition d’une Tierce, qui y introduit la dissonance de la Septiéme; &amp; le dissonant peut l’être en rendant mineure la Tierce qui se trouve naturellement majeure dans les Dominantes, pouvant ainsi conduire une assez longue suite de chant &amp; d’Harmonie, sans y introduire aucune conclusion.
+
+Il faut remarquer avant toute chose, que nous ne donnons le nom de <i>Tonique</i> qu’aux Nottes qui portent l’Accord parfait, &amp; celuy de <i>Dominante</i> qu’à celles qui portent l’accord de la Septiéme; que la Notte tonique ne peut paroître qu’aprés une Dominante dont la Tierce est majeure, &amp; dont cette Tierce fait la fausse-Quinte avec sa Septiéme, que si la Tierce de cette Dominante n’est point majeure, &amp; que les intervales de la fausse-Quinte ou du Triton n’y ayent point lieu entre sa Tierce &amp; sa Septiéme, elle ne peut être suvie que d’une autre Dominante; qu’ainsi il est à propos de distinguer ces Dominantes en appellant <i>Dominantes toniques</i>, celles qui contiendront dans leur accord de septiéme un intervale de fausse-Quinte ou de Triton, &amp; simplement <i>Dominantes</i>, celles où ces intervales ne paroîtront point; de sorte que par la differente construction de ces accords de Septiéme, l’on distinguera d’abord une Cadence de son imitation, &amp; l’on sçaura si la Notte qui suit est tonique, &amp; par consequent l’accord que chaque Notte doit porter, ne s’agissant icy que des Accords fondamentaux, dans la progression fondamentale de la Basse.
+
+Si nous commençons à present par la Cadence parfaite, nous en tirerons d’abord un principe certain, qui est que dans toute progression de Quinte en descendant, ou de Quarte en montant (ce

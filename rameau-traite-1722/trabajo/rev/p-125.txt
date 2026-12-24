@@ -1,0 +1,11 @@
+@pb 125
+
+@fig EXEMPLE.
+
+La Septiéme non preparée à J. lorsque la Basse fondamentale monte de Tierce, &amp; à L. lorsqu’elle monte de Septiéme, ou descend diatoniquement, pouvant tirer de ces progressions celles des autres Dissonances qui se rencontrent dans chaque Partie, en les faisant servir de Basse, chacune à leur tour.
+
+Les Guidons marquent les differentes progressions que l’on peut donner aux Parties, en y conformant pour lors celles des autres Parties, selon l’ordre Harmonique qu’elles tiennent dans l’Exemple.
+
+@sec b2-ch-14 chapter
+@h CHAPITRE QUATORZIE’ME. <i>Remarques sur la progression des Tierces &amp; des Sixtes.</i>
+LEs Tierces participent de la Consonance &amp; de la Dissonance, en ce qu’elles sont consonantes d’elles-mêmes, &amp; en ce que les Dissonances en proviennent, puisque le Ton majeur &amp; le mineur se forment de la division de la Tierce majeure, &amp; que la Septiéme se forme de l’addition d’une Tierce mineure à l’un des deux accords
