@@ -1,0 +1,10 @@
+# p. 58: ejemplo de Zarlino (Terza parte, cap. 61) con la Basse fondamentale de Rameau
+# claves deducidas del texto: tritono Canto–Tenore en A (si–fa), quinta disminuida en B (fa–si)
+staff 1 C2 label="Canto"
+staff 2 C4 label="Tenore"
+staff 3 F3 label="Basso"
+staff 4 F4 label="Basse/fondamentale."
+1: c4/1 | a3/2 b3/2"A" | c4/1 | e4/1 | g4/2 f4/2"B" | e4/1 ||
+2: e3/1 | f3/2~ f3/2"4♯"_"A" | e3/1 | c4/1 | a3/2 b3/2_"B" | c4/1 ||
+3: a2/1 | d3/1{7–6x} | c3/1 | a2/1 | d3/1_{7–6x} | c3/1 ||
+4: a2/1 | d3/2{7} g2/2{7}_"Cadence parfaite." | c3/1 | a2/1 | d2/2{7} g2/2{7}_"Cadence parfaite." | c2/1 ||

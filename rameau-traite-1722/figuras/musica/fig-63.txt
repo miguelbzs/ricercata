@@ -1,0 +1,4 @@
+# p. 119: Basse fondamentale de deux Cadences parfaites évitées
+staff 1 F4
+1: <f3 g3>/1^~ <f3 g3>/1^ <d3 f3>/1^ ||
+1.2: d2/1v{3/8} g2/1v{7/5} c2/1v{3/8} ||

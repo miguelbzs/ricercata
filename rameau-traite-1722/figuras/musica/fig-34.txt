@@ -1,0 +1,15 @@
+# p. 80: cadencia perfecta en modo menor, y la misma evitada por préstamo
+staff 1 G2 label="Disson. min."
+staff 2 G2 label="Disson. maj./introduite/par l’éprunt" abbr="Diss. maj."
+staff 3 G2 label="Notte sensible/ou dissonance maj." abbr="N. sens."
+staff 4 F4 label="Basse qu’il faut/comparer à celle/qui emprunte/son fondement." abbr="Basse"
+staff 5 F4 label="Dominante"
+staff 6 F4 label="Mediante"
+staff 7 F4 label="Notte tonique."
+1: d5/1 | c5/1="Tierce," || sb d5/1 | c5/1="Tierce," |.
+2: b4/1 | a4/1="Tierce. Octave." || b4/1 | c5/1="Tierce. Octave." |.
+3: g#4/1 | a4/1="Octave." || g#4/1 | a4/1="Octave." |.
+4: e3/1{7/x} | e3/1{6/4}="Dominante" || f3/1_{2x} | e3/1{6/4}="Dominante" |.
+5: e3/1{7/x} | a2/1="Notte tonique." || s/1 | s/1 |.
+6: c3/1{5x} | c3/1{6} || c3/1{5x/4} | c3/1{6} |.
+7: a2/1{7x}_"Basse par supposition." | a2/1{8} || a2/1{7x/6b} | a2/1{8/5} |.

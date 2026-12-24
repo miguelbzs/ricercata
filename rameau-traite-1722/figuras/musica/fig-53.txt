@@ -1,0 +1,5 @@
+# p. 95: A est bon; B ne vaut rien (la Notte sensible doublée à C. montant à D.)
+staff 1 G2
+staff 2 F4
+1: <a4 c5 e5 a5>/1 | <a4 c5 d5 a5>/1 <e4 b4 d5 b5>/1 | <e4 b4 c5 e5>/1 <e4 a4 c5 e5>/1 | <e4 g#4 b4 e5>/1 || <a4 c5 e5 a5>/1 | <a4 c5 d5 a5>/1 <e4 b4 d5 g#5>/1"C." | <e4 b4 c5 g#5>/1"C." <e4 a4 c5 a5>/1"D." | <e4 g#4 b4 b5>/1 ||
+2: e3/1{6/4} | f#3/1_{5%} g#3/1_{5%} | a3/1_{9} a2/1{8} | e3/1{x}_"A." || e3/1{6/4} | f#3/1_{5%} g#3/1_{5%} | a3/1_{9/7x} a2/1{8} | e3/1{x}_"B." ||

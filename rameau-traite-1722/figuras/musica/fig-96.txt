@@ -1,0 +1,3 @@
+# p. 166: les Intervales dans leurs differens genres (Unisson et Octave, Quinte et Quarte, Septiéme et Seconde); les variantes «ou» se omiten
+staff 1 F4
+1: a3/1 a3/1_"Unisson." | <a2 a3>/1_"Octave" | a3/1 ab3/1_"Unisson diminué." | <ab2 a3>/1_"Octave superflû" | a3/1 a#3/1_"Unisson superflû." | <a#2 a3>/1_"Octave diminué." || sb <a2 e3>/1_"Quinte." | <e3 a3>/1_"Quarte." | <g#2 d3>/1_"Fausse-Quinte." | <d3 g#3>/1_"Triton." | <a2 e#3>/1_"Quinte superfluë." | <e#3 a3>/1_"Quarte diminuée" || sb <b2 a3>/1_"Septiéme." | <a3 b3>/1_"Seconde." | <bb2 a3>/1_"7me superfluë." | <a#3 bb3>/1_"2de diminuée." | <b#2 a3>/1_"7me diminuée." | <a3 b#3>/1_"2de superfluë." ||

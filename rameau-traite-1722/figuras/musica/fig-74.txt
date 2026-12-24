@@ -1,0 +1,7 @@
+# p. 124: AUTRE EXEMPLE (B. C.: basse continue; B. F.: basse fondamentale)
+staff 1 C1
+staff 2 F4 label="B. C."
+staff 3 F4 label="B. F."
+1: c5/1"L."~ | c5/1"M."~ | c5/2v b4/2v ||
+2: c3/1"L." | d3/2"M."{7/x} f#3/2{5%} | g3/2{4} g3/2{3} ||
+3: a2/1"L." | d3/1"M."{7/x} | d3/2{7} g3/2 ||

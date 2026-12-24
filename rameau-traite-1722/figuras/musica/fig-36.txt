@@ -1,0 +1,5 @@
+# p. 83: les Nottes marquées d’un C sont contenuës dans un même accord
+staff 1 G2
+staff 2 F4
+1: g5/2v"C" f5/2v"C"_"A" d5/1"C" || e5/2v f5/2v"C"_"B" d5/1"C" || d5/2v"C" f5/2v"C" e5/1 ||
+2: g2/1"C" g2/1"C" || g2/2^ g2/2^"C" g2/1"C" || g2/1"C" g2/1"C" ||

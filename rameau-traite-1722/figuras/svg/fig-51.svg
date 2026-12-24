@@ -1,0 +1,87 @@
+<svg class="fig vrv" role="img" aria-label="Fig. 51" fill="currentColor" stroke="currentColor" viewBox="0 0 191 123" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="a19kqyuv">
+   <desc>Engraved by Verovio 6.4.1-fbe8f46</desc>
+   <defs>
+      <g id="E062-a19kqyuv">
+         <path transform="scale(1,-1)" d="M582 -120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM582 120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM158 96c51 0 73 -14 88 -49l16 -39c0 -17 -2 -30 -7 -40c-3 -11 -10 -21 -19 -31c-17 -18 -49 -43 -84 -43 c-55 0 -77 13 -112 44c-24 21 -35 55 -35 100c0 46 14 81 32 112c30 52 71 79 137 93l36 6l26 2c154 0 235 -68 274 -182c11 -32 18 -68 18 -107c0 -103 -26 -182 -68 -250c-89 -145 -234 -230 -412 -288l-30 -5c-9 0 -14 3 -14 8c3 10 5 11 10 16c35 15 70 30 96 44l78 43 c96 57 162 136 197 258c9 33 17 60 22 100c3 22 5 35 6 39c-7 69 -16 115 -23 140s-4 22 -16 40c-8 12 -19 23 -31 34c-24 21 -62 44 -118 44c-48 0 -84 -8 -113 -28c-28 -19 -42 -44 -42 -73v-16c2 -5 3 -9 4 -11c24 22 52 39 84 39z" />
+      </g>
+      <g id="E0D9-a19kqyuv">
+         <path transform="scale(1,-1)" d="M0 0c0 3 1 4 3 6c53 47 102 98 151 153c2 2 5 3 8 3s5 -1 7 -3c49 -55 89 -106 142 -153c2 -2 3 -3 3 -6s-1 -4 -3 -6c-53 -47 -93 -98 -142 -153c-2 -2 -4 -3 -7 -3s-6 1 -8 3c-49 55 -98 106 -151 153c-2 2 -3 3 -3 6zM83 36c-2 -2 -3 -4 -3 -6s1 -4 3 -6l96 -101 c2 -2 4 -3 7 -3s5 1 7 3l40 41c2 2 3 4 3 6s-1 4 -3 6l-96 101c-2 2 -4 3 -7 3s-5 -1 -7 -3z" />
+      </g>
+   </defs>
+   <style type="text/css">#a19kqyuv g.ending, #a19kqyuv g.fing, #a19kqyuv g.reh, #a19kqyuv g.tempo {font-weight:bold;}#a19kqyuv g.dir, #a19kqyuv g.dynam, #a19kqyuv g.mNum {font-style:italic;}#a19kqyuv g.label {font-weight:normal;}#a19kqyuv ellipse, #a19kqyuv path, #a19kqyuv polygon, #a19kqyuv polyline, #a19kqyuv rect {stroke:currentColor}#a19kqyuv g.cursor {fill:dodgerblue; color:dodgerblue;}#a19kqyuv g.cursor.chord {fill:limegreen; color:limegreen;}#a19kqyuv g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 4770 3070">
+      <g class="page-margin" transform="translate(300, 600)">
+         <g id="b1kzqthx" class="mdiv pageMilestone" />
+         <g id="cvfpzco" class="score pageMilestone" />
+         <g id="b14dr7jj" class="system">
+            <path d="M13 614 L13 1334" stroke-width="27" />
+            <g id="dli2vrl" class="grpSym" />
+            <g id="r12zf490" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="s1h1ass7" class="measure">
+               <g id="b1d0czhu" class="staff">
+                  <path d="M0 614 L4178 614" stroke-width="13" />
+                  <path d="M0 794 L4178 794" stroke-width="13" />
+                  <path d="M0 974 L4178 974" stroke-width="13" />
+                  <path d="M0 1154 L4178 1154" stroke-width="13" />
+                  <path d="M0 1334 L4178 1334" stroke-width="13" />
+                  <g id="azhqttc" class="clef">
+                     <use href="#E062-a19kqyuv" transform="translate(115, 974) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="byodju4" class="keySig" />
+                  <g id="c1l8mevw" class="layer">
+                     <g id="f51o1" class="note">
+                        <g class="notehead">
+                           <use href="#E0D9-a19kqyuv" transform="translate(886, 614) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="f51o2" class="note">
+                        <g class="notehead">
+                           <use href="#E0D9-a19kqyuv" transform="translate(2476, 524) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                  </g>
+                  <g id="f1rv0ggg" class="layer">
+                     <g id="f51o3" class="note">
+                        <g class="notehead">
+                           <use href="#E0D9-a19kqyuv" transform="translate(886, 794) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="f51o4" class="note">
+                        <g class="notehead">
+                           <use href="#E0D9-a19kqyuv" transform="translate(2476, 1154) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="i3sipg2" class="dir">
+                  <text x="999" y="364" font-size="0px">
+                     <tspan id="jmqssgx" class="rend" font-style="normal">
+                        <tspan id="k3kwjip" class="text">
+                           <tspan font-size="405px">3♭</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="lgy13ng" class="dir">
+                  <text x="2589" y="274" font-size="0px">
+                     <tspan id="mppxuy" class="rend" font-style="normal">
+                        <tspan id="n2c1ps0" class="text">
+                           <tspan font-size="405px">8</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="a1rgszyk" class="barLine">
+                  <path d="M4066 614 L4066 1334" stroke-width="27" />
+                  <path d="M4165 614 L4165 1334" stroke-width="27" />
+               </g>
+            </g>
+            <g id="v10kmmq8" class="systemMilestoneEnd r12zf490" />
+         </g>
+         <g id="w1ibw1t3" class="pageMilestoneEnd cvfpzco" />
+         <g id="xxzwwpz" class="pageMilestoneEnd b1kzqthx" />
+      </g>
+   </svg>
+</svg>

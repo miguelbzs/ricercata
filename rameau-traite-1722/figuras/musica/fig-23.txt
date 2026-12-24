@@ -1,0 +1,11 @@
+# p. 57: cadencia perfecta en modo mayor y en modo menor (dos ejemplos lado a lado en el impreso)
+staff 1 G2 label="Octave."
+staff 2 G2 label="Septiéme/ou Dissonance/mineure:" abbr="Diss./min."
+staff 3 G2 label="Notte sensible,/Tierce majeure,/ou Dissonance/majeure." abbr="Diss./maj."
+staff 4 C1 label="Quinte."
+staff 5 F4 label="Dominante"
+1: g5/1 | g5/1"A"="Quinte." || sb g5/1 | g5/1"A" |.
+2: f5/1 | e5/1="Tierce majeure." || f5/1 | eb5/1="Tierce mineure." |.
+3: b4/1 | c5/1="Octave." || b4/1 | c5/1="Octave." |.
+4: d4/1 | c4/1="Octave." || d4/1 | c4/1 |.
+5: g3/1_{7}_"Basse fondamentale." | c3/1="Notte tonique." || g3/1_"Basse fondamentale." | c3/1{b} |.

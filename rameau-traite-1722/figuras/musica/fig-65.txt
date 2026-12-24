@@ -1,0 +1,5 @@
+# p. 119: Basse renversée et Basse fondamentale
+staff 1 F4 label="Basse renversée." abbr="B. renv."
+staff 2 F4 label="Basse fondamentale." abbr="B. F."
+1: <b2 a3>/1"7" <g2 g3>/1"8" ||
+2: <b2 a3>/1"7" <e2 g3>/1"3" ||

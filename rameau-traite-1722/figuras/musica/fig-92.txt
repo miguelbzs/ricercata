@@ -1,0 +1,5 @@
+# p. 160: Mouvement de la Loure et de la Gavotte; lectura aproximada, adornos omitidos
+staff 1 G2 hideclef=1 label="De la Loure." abbr="Loure"
+staff 2 G2 hideclef=1 label="De la Gavotte." abbr="Gav."
+1: o:a4/2"♭" o:a4/4 !G2 |i $o=4,m=6/4 r/4 c5/4 b4/4 | a4/2 g#4/4 a4/4. b4/8 c5/4 | b4/2. s/2. ||
+2: o:d5/2"♯" !G2 !k2# |i $o=2,m=2/2,k=2# f#5/4 a5/4 | [g5/8 g5/8] [e5/8 d5/8] g5/4 f#5/4 | e5/4 a4/4 s/2 ||

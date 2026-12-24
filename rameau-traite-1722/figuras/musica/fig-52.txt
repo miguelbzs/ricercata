@@ -1,0 +1,4 @@
+# p. 93: A, la Tierce mineure descend ici comme elle le doit; B, aussi bien que la Sixte mineure
+staff 1 F4
+1: bb3/1^"3♭" a3/1^ || bb3/1^"6♭"~ bb3/1^"7" a3/1^ ||
+1.2: <g2 bb2>/1v"3♭" <f2 c3>/1v_"A" || <d2 bb2>/1v"6♭" <c2 c3>/1v_"B" <f2 c3>/1v ||

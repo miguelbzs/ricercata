@@ -1,0 +1,7 @@
+# p. 124: M. de Brossard, p. 131, à la Neuviéme mesure, avec la Basse fondamentale ajoûtée
+staff 1 C1
+staff 2 F4 label="Basse-continuë." abbr="B. c."
+staff 3 F4 label="Basse fond./ajoûtée." abbr="B. F."
+1: d4/2^ d5/2v~ | d5/2v c5/2v"A." | c5/2v"B." b4/2v ||
+2: d3/1 | e3/2{7} f#3/2{5%} | g3/2{4} g3/2{3} ||
+3: d3/1 | e3/2{7} d3/2{7}_"A." | d3/2{7}_"B." g3/2 ||

@@ -1,0 +1,3 @@
+# p. 161: Rime masculine (Chantez.) et Rime féminine (Je chante.)
+staff 1 G2
+1: f5/4_"Chan-" | e5/2_"tez."="+" || e5/4_"Je" | f5/4_"chan-" d5/4_"te." ||

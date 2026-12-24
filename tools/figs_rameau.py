@@ -770,5 +770,28 @@ def fig18():
 
 save(18, fig18(), "L’accord de la septiéme La Ut♯ Mi Sol (20. 25. 30. 36.) et ses dérivez en quatre quarrez")
 
-json.dump(META, open(os.path.join(OUT, "meta.json"), "w"), ensure_ascii=False, indent=1)
+# Guidons (custos) en línea: figs. 43 (p. 89) y 64 (p. 119)
+def guidon(x, y, up=True, h=7):
+    """zigzag del guidon con su cola, como en el grabado"""
+    d = f"M{x:.1f} {y:.1f} l2.6 -4 l2.6 4 l2.6 -4 l2.6 4 l2.6 -4"
+    tail = f" M{x + 13:.1f} {y - 4:.1f} l0 {-h if up else h + 4}"
+    return f'<path d="{d}{tail}" stroke-width="1.6" stroke-linejoin="round"/>'
+
+
+def inline_svg(w, h, body, label, em):
+    return svg(w, h, body, cls="inl", label=label).replace(
+        '<svg class="inl"', f'<svg class="inl" style="width:{em * w / h:.2f}em;height:{em}em"', 1)
+
+
+save(43, inline_svg(44, 24, guidon(3, 16, up=True) + guidon(25, 12, up=False), "Deux Guidons", 1.3),
+     "Deux guidons: l’un monte, l’autre descend")
+META["43"]["mode"] = "inline"
+save(64, inline_svg(22, 24, guidon(3, 16, up=True), "Guidon", 1.3), "Le guidon")
+META["64"]["mode"] = "inline"
+
+mp = os.path.join(OUT, "meta.json")
+old = json.load(open(mp)) if os.path.exists(mp) else {}
+for k, v in META.items():
+    old.setdefault(k, {}).update(v)
+json.dump(old, open(mp, "w"), ensure_ascii=False, indent=1)
 print(len(META), "figuras")

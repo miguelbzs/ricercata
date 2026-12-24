@@ -1,0 +1,5 @@
+# p. 160: Mouvement du Rigaudon et de la Bourée; lectura aproximada, adornos omitidos
+staff 1 G2 hideclef=1 label="Du Rigaudon." abbr="Rig."
+staff 2 G2 hideclef=1 label="De la Bourée." abbr="Bour."
+1: o:e5/4"♯" !G2 !k3# |i $o=2,m=2/4,k=3# e5/4 | [e5/8 d5/8] [g#5/8 f#5/8] | [e5/8 d5/8] [e5/8 f#5/8] | [g#5/8 a5/8] s/4 ||
+2: o:bb4/4"♭" !G2 !k2b |i $o=2,m=2/4,k=2b [bb4/8 c5/8] | [d5/8 d5/8] [c5/8 bb4/8] | c5/4 c5/8 g4/8 | [c5/8 d5/8] eb5/4 ||

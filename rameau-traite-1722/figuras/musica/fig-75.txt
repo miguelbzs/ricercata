@@ -1,0 +1,5 @@
+# p. 137: Disson. min. / Disson. maj. (claves de do leídas por la posición de la caja; lectura dudosa)
+staff 1 C2 label="Disson./min."
+staff 2 C4 label="Disson./maj."
+1: d4/2 a3/2 | s/1 ||
+2: b3/2 e4/2 | s/1 ||

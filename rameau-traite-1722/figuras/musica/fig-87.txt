@@ -1,0 +1,5 @@
+# p. 159: Mouvement de l’Allemande et de la Courante (Notte valant un temps avant la Clef; × = Ton majeur); lectura aproximada, adornos omitidos
+staff 1 G2 hideclef=1 label="De l’Allemande" abbr="All."
+staff 2 G2 hideclef=1 label="De la Courante" abbr="Cour."
+1: o:c5/4"♯" !G2 |i $o=4,m=4/4 c5/4 | c5/4 r/16 [c5/16 d5/16 e5/16] [d5/8 e5/8] [f5/8 d5/16 c5/16] | e5/4 b4/4 ||
+2: o:g4/2"♯" !G2 |i $o=3,m=3/2 g5/4 | g5/4. d5/8 e5/4 d5/4 c5/4. b4/8 | c5/2 d5/4 c5/4. b4/8 ||

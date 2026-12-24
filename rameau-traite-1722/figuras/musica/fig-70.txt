@@ -1,0 +1,3 @@
+# p. 121: à 3 Parties (le premier accord n’a pas de basse dans le grabado)
+staff 1 F4
+1: f3/1"6" <g2 d3>/1"5" ||

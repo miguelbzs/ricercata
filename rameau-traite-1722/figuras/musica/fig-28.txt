@@ -1,0 +1,9 @@
+# p. 65: cadencia irregular en modo mayor y en modo menor
+staff 1 G2
+staff 2 G2
+staff 3 G2
+staff 4 F4 label="4me. Notte."
+1: d5/1{6} | e5/1="Tierce maj." || sb ab5/1 | g5/1 |.
+2: c5/1{5} | c5/1 || c5/1{5} | c5/1 |.
+3: a4/1 | g4/1 || d4/1{6} | eb4/1="Tierce min." |.
+4: f3/1{6/5}_"Basse fondamentale." | c3/1="Notte tonique" || f2/1{6/5/n}_"Basse fondamentale." | c3/1{b} |.

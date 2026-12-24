@@ -1,0 +1,10 @@
+# p. 66: ejemplo de Masson (cadencia irregular invertida), con la Basse fondamentale de Rameau
+# alturas leídas del grabado; el bemol de los bajos es el accidente del mi
+staff 1 C1 key=1b
+staff 2 F4
+staff 3 F4 label="Basse fondamentale/ajoûtée."
+1: b4/2^ c5/2^ | d5/1 ||
+1.2: g4/1 | s/1 ||
+1.3: g3/2v a3/2v | b3/1 ||
+2: eb3/2v eb3/2v{6x} | d3/1{6/4} ||
+3: eb3/2v c3/2v{6/5} | g2/1 ||

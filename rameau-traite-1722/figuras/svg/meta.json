@@ -86,5 +86,383 @@
  "18": {
   "mode": "block",
   "alt": "L’accord de la septiéme La Ut♯ Mi Sol (20. 25. 30. 36.) et ses dérivez en quatre quarrez"
+ },
+ "23": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "24": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "25": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "26": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "27": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "28": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "29": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "30": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "31": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "32": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "33": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "34": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "35": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "36": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "37": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "38": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "39": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "40": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "41": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "42": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "44": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "45": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "46": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "47": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "48": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "49": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "50": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "51": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "52": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "53": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "54": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "55": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "56": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "57": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "58": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "59": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "60": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "61": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "62": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "63": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "65": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "66": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "67": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "68": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "69": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "70": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "71": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "72": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "73": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "74": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "75": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "76": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "77": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "78": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "79": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "80": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "81": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "82": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "83": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "84": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "85": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "86": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "87": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "88": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "89": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "90": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "91": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "92": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "93": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "94": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "95": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "96": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "97": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "98": {
+  "mode": "block",
+  "modern": true,
+  "engraver": "verovio"
+ },
+ "43": {
+  "mode": "inline",
+  "alt": "Deux guidons: l’un monte, l’autre descend"
+ },
+ "64": {
+  "mode": "inline",
+  "alt": "Le guidon"
  }
 }

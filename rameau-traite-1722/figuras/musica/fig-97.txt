@@ -1,0 +1,4 @@
+# p. 166: la prétendue Septiéme superfluë de M. de Brossard, entre Si ♭ et La ♯
+staff 1 F4
+
+1: <bb2 a#3>/1 |

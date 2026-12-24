@@ -1,0 +1,3 @@
+# p. 148: exemple de Zarlin (Quarta parte, cap. 13): mode principal et collateral sur Ut (lectura aproximada)
+staff 1 G2
+1: g5/1 c5/1_"d" e4/1"b" <c4 c5>/1_"a" |.

@@ -1,0 +1,172 @@
+<svg class="fig vrv modern" role="img" aria-label="Fig. 48, modern transcription" fill="currentColor" stroke="currentColor" viewBox="0 0 255 192" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="e1e7sivu">
+   <desc>Engraved by Verovio 6.4.1-fbe8f46</desc>
+   <defs>
+      <g id="E003-e1e7sivu">
+         <path transform="scale(1,-1)" d="M0 -0v111c0 0 62 1 63 1c70 0 233 16 321 170c1 1 15 -5 15 -6c-5 -7 -57 -176 -263 -271c-24 -4 -53 -5 -83 -5h-53z" />
+      </g>
+      <g id="E004-e1e7sivu">
+         <path transform="scale(1,-1)" d="M0 0h53c30 0 59 -1 83 -5c206 -95 258 -264 263 -271c0 -1 -14 -7 -15 -6c-88 154 -251 170 -321 170c-1 0 -63 1 -63 1v111z" />
+      </g>
+      <g id="E062-e1e7sivu">
+         <path transform="scale(1,-1)" d="M582 -120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM582 120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM158 96c51 0 73 -14 88 -49l16 -39c0 -17 -2 -30 -7 -40c-3 -11 -10 -21 -19 -31c-17 -18 -49 -43 -84 -43 c-55 0 -77 13 -112 44c-24 21 -35 55 -35 100c0 46 14 81 32 112c30 52 71 79 137 93l36 6l26 2c154 0 235 -68 274 -182c11 -32 18 -68 18 -107c0 -103 -26 -182 -68 -250c-89 -145 -234 -230 -412 -288l-30 -5c-9 0 -14 3 -14 8c3 10 5 11 10 16c35 15 70 30 96 44l78 43 c96 57 162 136 197 258c9 33 17 60 22 100c3 22 5 35 6 39c-7 69 -16 115 -23 140s-4 22 -16 40c-8 12 -19 23 -31 34c-24 21 -62 44 -118 44c-48 0 -84 -8 -113 -28c-28 -19 -42 -44 -42 -73v-16c2 -5 3 -9 4 -11c24 22 52 39 84 39z" />
+      </g>
+      <g id="E0A2-e1e7sivu">
+         <path transform="scale(1,-1)" d="M198 133c102 0 207 -45 207 -133c0 -92 -118 -133 -227 -133c-101 0 -178 46 -178 133c0 88 93 133 198 133zM293 -21c0 14 -3 29 -8 44c-7 20 -18 38 -33 54c-20 21 -43 31 -68 31l-20 -2c-15 -5 -27 -14 -36 -28c-4 -9 -6 -17 -8 -24s-3 -16 -3 -27c0 -15 3 -34 9 -57 s18 -41 34 -55c15 -15 36 -23 62 -23c4 0 10 1 18 2c19 5 32 15 40 30s13 34 13 55z" />
+      </g>
+   </defs>
+   <style type="text/css">#e1e7sivu g.ending, #e1e7sivu g.fing, #e1e7sivu g.reh, #e1e7sivu g.tempo {font-weight:bold;}#e1e7sivu g.dir, #e1e7sivu g.dynam, #e1e7sivu g.mNum {font-style:italic;}#e1e7sivu g.label {font-weight:normal;}#e1e7sivu ellipse, #e1e7sivu path, #e1e7sivu polygon, #e1e7sivu polyline, #e1e7sivu rect {stroke:currentColor}#e1e7sivu g.cursor {fill:dodgerblue; color:dodgerblue;}#e1e7sivu g.cursor.chord {fill:limegreen; color:limegreen;}#e1e7sivu g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 6360 4800">
+      <g class="page-margin" transform="translate(300, 600)">
+         <g id="f1nyhr0r" class="mdiv pageMilestone" />
+         <g id="g8fl35j" class="score pageMilestone" />
+         <g id="b77x4w3" class="system">
+            <path d="M13 540 L13 3060" stroke-width="27" />
+            <g id="a1h2te70" class="grpSym">
+               <use href="#E003-e1e7sivu" transform="translate(-180, 489) scale(0.72, 0.72)" />
+               <use href="#E004-e1e7sivu" transform="translate(-180, 3111) scale(0.72, 0.72)" />
+               <rect x="-180" y="483" height="2634" width="90" />
+            </g>
+            <g id="e13gpb3c" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="fitvs5o" class="measure">
+               <g id="o9hzopd" class="staff">
+                  <path d="M0 540 L5768 540" stroke-width="13" />
+                  <path d="M0 720 L5768 720" stroke-width="13" />
+                  <path d="M0 900 L5768 900" stroke-width="13" />
+                  <path d="M0 1080 L5768 1080" stroke-width="13" />
+                  <path d="M0 1260 L5768 1260" stroke-width="13" />
+                  <g id="p1fhrm06" class="clef">
+                     <use href="#E062-e1e7sivu" transform="translate(115, 720) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="qn7yuei" class="keySig" />
+                  <g id="p12vrwq" class="layer">
+                     <g id="f48m1" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-e1e7sivu" transform="translate(886, 720) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="f48m2" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-e1e7sivu" transform="translate(2476, 630) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="f48m3" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-e1e7sivu" transform="translate(4066, 540) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                  </g>
+                  <g id="t1cac7wa" class="layer">
+                     <g id="f48m4" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-e1e7sivu" transform="translate(886, 1170) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="f48m5" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-e1e7sivu" transform="translate(2476, 1260) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="f48m6" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-e1e7sivu" transform="translate(4066, 1350) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="x1au96gr" class="staff">
+                  <path d="M0 2340 L5768 2340" stroke-width="13" />
+                  <path d="M0 2520 L5768 2520" stroke-width="13" />
+                  <path d="M0 2700 L5768 2700" stroke-width="13" />
+                  <path d="M0 2880 L5768 2880" stroke-width="13" />
+                  <path d="M0 3060 L5768 3060" stroke-width="13" />
+                  <g id="r15v4fjn" class="clef">
+                     <use href="#E062-e1e7sivu" transform="translate(115, 2520) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="s70zro6" class="keySig" />
+                  <g class="ledgerLines below">
+                     <path d="M2428 3240 L2814 3240" stroke-width="22" />
+                     <path d="M2428 3420 L2814 3420" stroke-width="22" />
+                  </g>
+                  <g id="yssl1ia" class="layer">
+                     <g id="f48m7" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-e1e7sivu" transform="translate(886, 3150) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="f48m8" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-e1e7sivu" transform="translate(2476, 3420) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="f48m9" class="note">
+                        <g class="notehead">
+                           <use href="#E0A2-e1e7sivu" transform="translate(4066, 3150) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="c1uxcvpl" class="harm">
+                  <g id="dyoeo6s" class="fb">
+                     <text x="1031" y="1724" font-size="0px">
+                        <tspan id="e6gvxrv" class="f">
+                           <tspan id="fix336r" class="text">
+                              <tspan font-size="405px">8</tspan>
+                           </tspan>
+                        </tspan>
+                     </text>
+                  </g>
+               </g>
+               <g id="g17268ui" class="harm">
+                  <g id="h1lq0dio" class="fb">
+                     <text x="2621" y="1724" font-size="0px">
+                        <tspan id="ifa764r" class="f">
+                           <tspan id="jmnv2au" class="text">
+                              <tspan font-size="405px">5</tspan>
+                           </tspan>
+                        </tspan>
+                     </text>
+                  </g>
+               </g>
+               <g id="k19u6d7n" class="dir">
+                  <text x="1031" y="2207" font-size="0px">
+                     <tspan id="llcduhl" class="rend" font-style="normal">
+                        <tspan id="mn93bj3" class="text">
+                           <tspan font-size="405px">A</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="nu5i5w5" class="dir">
+                  <text x="2621" y="2207" font-size="0px">
+                     <tspan id="ojao0l9" class="rend" font-style="normal">
+                        <tspan id="pozrf5p" class="text">
+                           <tspan font-size="405px">B</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="q1me8ji7" class="dir">
+                  <text x="4211" y="2207" font-size="0px">
+                     <tspan id="r16p59pz" class="rend" font-style="normal">
+                        <tspan id="sswz6e9" class="text">
+                           <tspan font-size="405px">C</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="nr68klh" class="barLine">
+                  <path d="M5656 540 L5656 1260" stroke-width="27" />
+                  <path d="M5755 540 L5755 1260" stroke-width="27" />
+                  <path d="M5656 2340 L5656 3060" stroke-width="27" />
+                  <path d="M5755 2340 L5755 3060" stroke-width="27" />
+               </g>
+            </g>
+            <g id="ab1yzdq" class="systemMilestoneEnd e13gpb3c" />
+         </g>
+         <g id="bqt1lea" class="pageMilestoneEnd g8fl35j" />
+         <g id="cc35dw0" class="pageMilestoneEnd f1nyhr0r" />
+      </g>
+   </svg>
+</svg>

@@ -1,0 +1,6 @@
+# p. 122: AUTRE EXEMPLE — Son permanent (Point d’Orgue); variantes «ou» omitidas. LECTURA APROXIMADA
+staff 1 G2
+staff 2 F4 label="Son/permanent." abbr="Son perm."
+1: e5/2^ e5/2^ | e5/2v"Sixte," d5/2v | c5/2v c5/2v | d5/2v c5/2v | c5/1 ||
+1.2: g4/2v g4/2v | f4/1_"7me," | e4/2^ e4/2^ | d4/1 | e4/1 ||
+2: g3/1_{6} | g3/2_{6/7} g3/2_{5/7} | g3/2_{5/6} g3/2_{4/6} | g3/2_{4/5} g3/2_{7}="Point d’Orgue." | c3/1 ||

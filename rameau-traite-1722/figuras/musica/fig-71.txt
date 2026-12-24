@@ -1,0 +1,5 @@
+# p. 122: EXEMPLE (Sixte / 7me.; las variantes «ou» del grabado se omiten). LECTURA APROXIMADA
+staff 1 G2
+staff 2 F4
+1: <d4 a4 c5>/1 | <d4 a4 c5>/1"Sixte" <d4 g4 c5>/1_"7me." | <d4 a4 c5>/1 <d4 f4 a4 c5>/1 | <c4 f4 a4 c5>/1 || <e4 a4 c5>/1_"7me." <e4 b4 d5>/1"Sixte" | <e4 a4 c5>/1 <e4 g#4 b4>/1 | <c4 e4 a4 c5>/1 ||
+2: f3/1_{5/6} | e3/1_{6/7} f#3/1_{5/6} | g3/1{7}_{4} a2/1 | f3/1{6/5} || f2/1{7/6} f2/1{7/6} | f2/1{8} a2/1{4}_{7/x} | d2/1 ||

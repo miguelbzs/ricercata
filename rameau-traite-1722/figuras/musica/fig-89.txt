@@ -1,0 +1,5 @@
+# p. 159: Mouvement du Menuet, et selon la coûtume; lectura aproximada, adornos omitidos
+staff 1 G2 hideclef=1 label="Du Menuet." abbr="Men."
+staff 2 G2 hideclef=1 label="Du Menuet,/selon la coûtume." abbr="Men."
+1: o:d5/4."♯" !G2 !k3# |i $o=2,m=6/8,k=3# [a4/8 g#4/8 f#4/8] [e4/8 d4/8 c#4/8] | b4/4 a4/8 d5/4 e5/8 | c#5/4 b4/8 a4/4. ||
+2: o:a4/4"♯" !G2 !k3# |i $o=3,m=3/4,k=3# a4/4 c#5/4 d5/4 | e5/4 f#5/4 e5/4 | a5/4 d5/4 c#5/4 ||

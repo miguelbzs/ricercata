@@ -1,0 +1,3 @@
+# p. 156: mesures à deux temps inégaux (deux Nottes avant la Clef: le premier temps vaut le double du second); alturas aproximadas
+staff 1 G2 hideclef=1
+1: o:c5/1 o:c5/2 !G2 |i $o=2,m=3/1 c5/1_"Lentement." d5/2 | e5/1 c5/2 || o:c5/2 o:c5/4 !G2 |i $o=2,m=3/4 d5/2_"gracieusement." a4/4 | [d5/8 c5/8 b4/8 a4/8] f5/4 || o:a4/4 o:a4/8 !G2 |i $o=2,m=3/8 b4/4_"Gay." b4/8 | g#4/4 a4/8 || sb o:g4/8 o:g4/16 !G2 !k2# |i $o=2,m=3/16,k=2# g4/8_"Vite." b4/16 | [f#4/16 g4/16 a4/16] ||

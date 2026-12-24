@@ -1,0 +1,7 @@
+# p. 105: syncope de la Basse; Basse fondamentale
+staff 1 G2
+staff 2 F4 label="Basse qui syncope." abbr="Sync."
+staff 3 F4 label="Basse fondamentale." abbr="B. F."
+1: <g4 e5>/1 <a4 f5>/1~ | <g4 f5>/1 <g4 e5>/1 | <g4 d5>/1 || <g4 e5>/1 <a4 f5>/1~ | <g4 f5>/1 <g4 e5>/1 | <a4 f5>/1 ||
+2: c3/1 c3/1{6/4}~ | b2/1{5%} c3/1 | g2/1 || c3/1 c3/1{6/4}~ | bb2/1{6/5} c3/1 | f2/1 ||
+3: c3/1 f2/1 | g2/1{7} c3/1 | g2/1 || c3/1 f2/1 | g2/1{7b} c3/1 | f2/1 ||

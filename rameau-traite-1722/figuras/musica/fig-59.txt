@@ -1,0 +1,5 @@
+# p. 108: exemple de Zarlin, Terza parte, cap. 30, fol. 210
+staff 1 C1
+staff 2 C4
+1: g4/1 f4/1 ||
+2: b3/1{6}~ b3/1{5%} ||

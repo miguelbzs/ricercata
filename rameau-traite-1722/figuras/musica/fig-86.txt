@@ -1,0 +1,3 @@
+# p. 158: Ton majeur (Dieze avec la Notte avant la Clef) / Ton mineur (B-mol); la transcription moderne donne la tonalité
+staff 1 G2 hideclef=1
+1: o:c5/4"♯" !G2 |i c5/4_"Ton majeur." r/4 || o:c5/4"♭" !G2 !k3b |i $k=3b c5/4_"Ton mineur." r/4 ||

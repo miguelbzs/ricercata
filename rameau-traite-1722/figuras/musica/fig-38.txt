@@ -1,0 +1,7 @@
+# p. 83: réunion des Exemples de la Septiéme A, B et de la Quinte B
+staff 1 G2
+staff 2 F4
+staff 3 F4
+1: g5/2v f5/2v e5/1 || e5/2v f5/2v e5/1 ||
+2: a3/2v_{5} g3/2v_{5%} a3/1 || b3/2v_{3} g3/2v_{b} a3/1 ||
+3: g2/2^{8} g2/2^{7} d3/1 || g2/2^{6} g2/2^{7} c3/1 ||

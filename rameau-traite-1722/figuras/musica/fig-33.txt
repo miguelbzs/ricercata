@@ -1,0 +1,14 @@
+# p. 76: el acorde de onceava, por suposición
+meter 3
+staff 1 G2
+staff 2 G2
+staff 3 G2
+staff 4 C4 label="Taille"
+staff 5 F4 label="Basse/par sup-/position" abbr="B. supp."
+staff 6 F4 label="Basse/fonda-/mentale." abbr="B. F."
+1: g5/2^ | g5/2^ f5/2^ f5/2^ | e5/2^ ||
+2: e5/2^ | e5/2^ d5/2^ d5/2^ | c5/2^ ||
+3: c5/2^ | c5/2^ c5/2^ b4/2^ | c5/2^ ||
+4: c4/2^ | a3/2^"A"_{7} a3/2^ g3/2^ | g3/2^ ||
+5: c3/2^ | d3/2^"A"_{4/2} d3/2^_{7} d3/2^_{6x} | e3/2^{6} ||
+6: c3/2^ | a3/2^_{7}_"A" d3/2^_{7} g2/2^{7} | c3/2^ ||

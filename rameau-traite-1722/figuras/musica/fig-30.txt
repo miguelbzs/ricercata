@@ -1,0 +1,7 @@
+# p. 69: suite de septièmes A, B, C entre deux toniques
+staff 1 G2
+staff 2 G2
+staff 3 F4 label="Notte/tonique"
+1: <g4 e5>/2 <a4 e5>/2 | <a4 d5>/2 <g4 d5>/2 | <g4 c5>/1 ||
+2: <g4 c5>/2 <g4 c5>/2 | <f4 c5>/2 <f4 b4>/2 | <e4 c5>/1 ||
+3: c3/2_"Basse fondamentale." a2/2{7}_"A" | d3/2{7}_"B" g2/2{7}_"C" | c3/1="Notte tonique" ||

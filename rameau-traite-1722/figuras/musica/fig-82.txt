@@ -1,0 +1,3 @@
+# p. 155: mesures à quatre temps où chaque temps vaut trois Nottes égales; alturas aproximadas
+staff 1 G2 hideclef=1
+1: o:f5/1. !G2 !k1b |i $o=4,m=12/2,k=1b f5/2_"Tres lent." c5/2 c5/2 a4/2 bb4/2 c5/2 g4/2 a4/2 bb4/2 c5/2 a4/2 f4/2 || o:a4/2. !G2 !k3# |i $o=4,m=12/4,k=3# a4/4_"Lent." f#5/4 f#5/4 e5/4 e5/4 d5/4 c#5/4 d5/4 e5/4 f#5/4 b4/4 b4/4 || sb o:g5/4. !G2 !k1# |i $o=4,m=12/8,k=1# [g4/8_"Gay." a4/8 b4/8] [g5/8 g5/8 f#5/8] [g5/8 e5/8 d5/8] [g5/8 g5/8 g5/8] || o:b4/8. !G2 !k4# |i $o=4,m=12/16,k=4# [e5/16_"Vite." e5/16 e5/16] [c#5/16 b4/16 g#4/16] [f#4/16 g#4/16 a4/16] [b4/16 c#5/16 e5/16] ||

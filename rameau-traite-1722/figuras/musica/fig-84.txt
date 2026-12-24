@@ -1,0 +1,3 @@
+# p. 156: mesures à quatre temps inégaux; alturas aproximadas
+staff 1 G2 hideclef=1
+1: o:c5/1 o:c5/2 !G2 |i $o=4,m=6/2 c5/1_"Lentement." d5/2 d5/1 c5/2 || o:d5/2 o:d5/4 !G2 !k3# |i $o=4,m=6/4,k=3# d5/2_"Mouvement de Loure." a4/4 d5/2 f#5/4 | e5/2 d5/4 d5/2. || sb o:e5/4 o:e5/8 !G2 !k2# |i $o=4,m=6/8,k=2# e5/4_"Gay." b4/8 c#5/4 b4/8 || o:f5/8 o:f5/16 !G2 !k1b |i $o=4,m=6/16,k=1b f5/8_"Vite." [d5/16] [c5/8 bb4/16] ||
